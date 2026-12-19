@@ -1,0 +1,77 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:resource_name",
+ "creation": "2025-01-30 15:19:11.260167",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "resource_name",
+  "resource_type",
+  "unit",
+  "column_break_uvpc",
+  "rate",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "unit",
+   "fieldtype": "Link",
+   "label": "Unit",
+   "options": "Hns Analytics Master"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Amount",
+   "precision": "2"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "label": "Rate",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_uvpc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "resource_name",
+   "fieldtype": "Data",
+   "label": "Resource Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "resource_type",
+   "fieldtype": "Link",
+   "label": "Resource Type",
+   "options": "Hns Analytics Master"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-31 11:47:11.996204",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Task Resources",
+ "naming_rule": "By fieldname",
+ "owner": "hns.rajeev@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

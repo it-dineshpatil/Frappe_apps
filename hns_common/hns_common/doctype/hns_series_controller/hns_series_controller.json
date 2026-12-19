@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "autoname": "format:{doctype_name}-{series}",
+ "creation": "2024-05-02 13:43:00.445718",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "hns_domain",
+  "doctype_name",
+  "series",
+  "column_break_z1z9",
+  "add_days",
+  "back_days",
+  "print_format",
+  "section_break_fsjl",
+  "user",
+  "section_break_uygg",
+  "conditions"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "doctype_name",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Doctype Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "series",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Series",
+   "no_copy": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_z1z9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "add_days",
+   "fieldtype": "Int",
+   "label": "Add Days"
+  },
+  {
+   "fieldname": "back_days",
+   "fieldtype": "Int",
+   "label": "Back Days"
+  },
+  {
+   "fieldname": "section_break_fsjl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Table",
+   "label": "User",
+   "options": "Hns Series Lock User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "label": "Print Format",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "section_break_uygg",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Table",
+   "label": "Conditions",
+   "options": "Hns Series Controller Conditions"
+  },
+  {
+   "fieldname": "hns_domain",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hns Domain",
+   "options": "Hns Domain Master"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-10-01 13:25:22.465347",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Series Controller",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

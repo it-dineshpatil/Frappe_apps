@@ -1,0 +1,193 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2023-07-18 16:51:39.613550",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "section_break_xsaxb",
+  "employee_code",
+  "employee_name",
+  "date",
+  "time",
+  "column_break_5qca8",
+  "mode",
+  "face_recongnized",
+  "face_id",
+  "column_break_scd11",
+  "new_party",
+  "party",
+  "new_party_name",
+  "column_break_4qmqu",
+  "call_category",
+  "image_url",
+  "image",
+  "section_break_ubsga",
+  "meeting_notes",
+  "section_break_v2ycx",
+  "lattitude",
+  "column_break_1seos",
+  "longitude"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "naming_series"
+  },
+  {
+   "fieldname": "section_break_xsaxb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "employee_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee Code",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_5qca8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "label": "Mode",
+   "options": "IN\nOUT"
+  },
+  {
+   "fieldname": "face_recongnized",
+   "fieldtype": "Select",
+   "label": "Face Recongnized",
+   "options": "True\nFalse"
+  },
+  {
+   "depends_on": "eval:doc.face_recongnized == 'True'",
+   "fieldname": "face_id",
+   "fieldtype": "Data",
+   "label": "Face ID"
+  },
+  {
+   "fieldname": "column_break_scd11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_party",
+   "fieldtype": "Select",
+   "label": "New Party",
+   "options": "True\nFalse"
+  },
+  {
+   "depends_on": "eval:doc.new_party == 'False'",
+   "fieldname": "party",
+   "fieldtype": "Link",
+   "label": "Party",
+   "options": "Customer"
+  },
+  {
+   "depends_on": "eval:doc.new_party == 'True'",
+   "fieldname": "new_party_name",
+   "fieldtype": "Data",
+   "label": "New Party Name"
+  },
+  {
+   "fieldname": "column_break_4qmqu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "call_category",
+   "fieldtype": "Select",
+   "label": "Call Category",
+   "options": "Marketing\nService\nAdministrative\nOther"
+  },
+  {
+   "fieldname": "section_break_ubsga",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "meeting_notes",
+   "fieldtype": "Small Text",
+   "label": "Meeting Notes"
+  },
+  {
+   "fieldname": "section_break_v2ycx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lattitude",
+   "fieldtype": "Float",
+   "label": "Lattitude"
+  },
+  {
+   "fieldname": "column_break_1seos",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "label": "Longitude"
+  },
+  {
+   "fetch_from": "employee_code.employee_name",
+   "fetch_if_empty": 1,
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "image_url",
+   "fieldtype": "Attach Image",
+   "label": "image_url"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Image",
+   "label": "image",
+   "options": "image_url"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:08.201238",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Visit Management",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

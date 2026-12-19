@@ -1,0 +1,182 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-06-27 16:17:26.118406",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "mode",
+  "doc_type",
+  "category",
+  "docname",
+  "item",
+  "batch",
+  "warehouse",
+  "scan_barcode",
+  "column_break_ymua",
+  "print_format",
+  "stock_qty",
+  "print_copy_same_as_qty",
+  "print_copy",
+  "qty",
+  "add",
+  "label_string",
+  "section_break_sqrm",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Print Format",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "print_copy",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Print Copy"
+  },
+  {
+   "fieldname": "stock_qty",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Stock Qty"
+  },
+  {
+   "fieldname": "column_break_ymua",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_sqrm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "Items",
+   "options": "Hns QR Label Printing Item"
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "label": "Mode",
+   "options": "\nBulk Printing of QR Code\nPurchase/Production\nContainers [Bags]"
+  },
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "label": "Doctype",
+   "link_filters": "[[\"DocType\",\"istable\",\"=\",0],[\"DocType\",\"issingle\",\"=\",0]]",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "docname",
+   "fieldtype": "Dynamic Link",
+   "label": "Docname",
+   "options": "doc_type"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Company",
+   "options": "Company",
+   "read_only": 1
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Qty"
+  },
+  {
+   "fieldname": "label_string",
+   "fieldtype": "Long Text",
+   "label": "Label String",
+   "read_only": 1
+  },
+  {
+   "fieldname": "add",
+   "fieldtype": "Button",
+   "label": "Add"
+  },
+  {
+   "fieldname": "batch",
+   "fieldtype": "Table MultiSelect",
+   "label": "Batch",
+   "options": "Hns Multi Batch List"
+  },
+  {
+   "default": "0",
+   "fieldname": "print_copy_same_as_qty",
+   "fieldtype": "Check",
+   "label": "Print Copy Same as Qty"
+  },
+  {
+   "depends_on": "eval:doc.mode == \"Containers [Bags]\"",
+   "fieldname": "scan_barcode",
+   "fieldtype": "Data",
+   "label": "Scan Barcode",
+   "options": "Barcode"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Containers [Bags]\"",
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Category",
+   "link_filters": "[[\"Hns QR Keyword Multi Master\",\"mode\",\"=\",\"Containers Category\"]]",
+   "options": "Hns QR Keyword Multi Master"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-10-19 15:11:11.642764",
+ "modified_by": "hns.jagruti@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns QR Label Printing Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

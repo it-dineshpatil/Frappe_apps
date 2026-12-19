@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "autoname": "format:{doctype_name}-{attachment_type_name}",
+ "creation": "2024-05-03 10:56:52.128125",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_gysj",
+  "doctype_name",
+  "attachment_type_name",
+  "attachment_category_type",
+  "ismandatory"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_gysj",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "attachment_type_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Attachment Type Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "doctype_name",
+   "fieldtype": "Select",
+   "label": "Doctype Name",
+   "options": "Sales Order\nDelivery Note\nSales Invoice\nPurchase Order\nPurchase Receipt\nPurchase Invoice",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment_category_type",
+   "fieldtype": "Link",
+   "label": "Attachment Category Type",
+   "options": "Hns Attachment Category Template List"
+  },
+  {
+   "default": "0",
+   "fieldname": "ismandatory",
+   "fieldtype": "Check",
+   "label": "IsMandatory "
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-01-02 16:35:48.764721",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Attachment Category Master",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

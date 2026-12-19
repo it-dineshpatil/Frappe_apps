@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2023-09-15 11:44:09.552040",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "from_date",
+  "column_break_v0p2l",
+  "to_date",
+  "ok",
+  "section_break_zrkbl",
+  "update_shipping_item",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "Hns-Ship-"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "fieldname": "column_break_v0p2l",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date"
+  },
+  {
+   "fieldname": "ok",
+   "fieldtype": "Button",
+   "label": "Ok"
+  },
+  {
+   "fieldname": "section_break_zrkbl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "update_shipping_item",
+   "fieldtype": "Table",
+   "label": "Update Shipping Item",
+   "options": "HNS Update Shipping Item"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "HNS Update Shipping Detail",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "HNS Update Shipping Detail",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:19.973535",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "HNS Update Shipping Detail",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,269 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-01-10 16:35:02.000536",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "group",
+  "item_code",
+  "item_name",
+  "gst_hsn_code",
+  "current_stock",
+  "uom",
+  "qty",
+  "rate",
+  "net_rate",
+  "amount",
+  "recqty",
+  "itemid",
+  "description",
+  "column_break_dhnu",
+  "date",
+  "remarks",
+  "add_serial_batch_bundle",
+  "serial_and_batch_bundle",
+  "s_warehouse",
+  "t_warehouse",
+  "valuation_rate",
+  "discount_percentage",
+  "discount_amount",
+  "return_status",
+  "gst_details_section",
+  "igst_rate",
+  "cgst_rate",
+  "sgst_rate",
+  "column_break_e5hm",
+  "igst_amount",
+  "cgst_amount",
+  "sgst_amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "group",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Group",
+   "options": "Item Group"
+  },
+  {
+   "columns": 1,
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item Code",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fetch_from": "item_code.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "current_stock",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Current Stock",
+   "precision": "3"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Qty",
+   "precision": "3",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rate",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Amount",
+   "precision": "3"
+  },
+  {
+   "fieldname": "recqty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "RecQty",
+   "precision": "3"
+  },
+  {
+   "fieldname": "itemid",
+   "fieldtype": "Data",
+   "label": "ItemId",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "serial_and_batch_bundle",
+   "fieldtype": "Data",
+   "label": "Serial and Batch Bundle",
+   "options": "Serial and Batch Bundle"
+  },
+  {
+   "fieldname": "s_warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Source Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "t_warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Target Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "valuation_rate",
+   "fieldtype": "Float",
+   "label": "Valuation Rate",
+   "precision": "3"
+  },
+  {
+   "fieldname": "add_serial_batch_bundle",
+   "fieldtype": "Button",
+   "label": "Add Serial / Batch No"
+  },
+  {
+   "fieldname": "gst_details_section",
+   "fieldtype": "Section Break",
+   "label": "GST Details"
+  },
+  {
+   "fieldname": "igst_rate",
+   "fieldtype": "Float",
+   "label": "IGST Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cgst_rate",
+   "fieldtype": "Float",
+   "label": "CGST Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sgst_rate",
+   "fieldtype": "Float",
+   "label": "SGST Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_e5hm",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "igst_amount",
+   "fieldtype": "Currency",
+   "label": "IGST Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cgst_amount",
+   "fieldtype": "Currency",
+   "label": "CGST Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sgst_amount",
+   "fieldtype": "Currency",
+   "label": "SGST Amount",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fetch_from": "item_code.stock_uom",
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "UOM",
+   "options": "UOM",
+   "reqd": 1
+  },
+  {
+   "fieldname": "discount_percentage",
+   "fieldtype": "Percent",
+   "in_list_view": 1,
+   "label": "Discount (%) on Price List Rate with Margin"
+  },
+  {
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Discount Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_rate",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Net Rate"
+  },
+  {
+   "fieldname": "column_break_dhnu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "return_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Return Status",
+   "options": "Yes\nNo"
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "item_code.gst_hsn_code",
+   "fetch_if_empty": 1,
+   "fieldname": "gst_hsn_code",
+   "fieldtype": "Autocomplete",
+   "label": "HSN/SAC"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text",
+   "label": "Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-11-18 11:04:09.168011",
+ "modified_by": "hns.rinkita@gmail.com",
+ "module": "Hns Common",
+ "name": "Gate Pass InOut Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

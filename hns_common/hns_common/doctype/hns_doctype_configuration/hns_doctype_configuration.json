@@ -1,0 +1,136 @@
+{
+ "actions": [],
+ "creation": "2023-10-09 11:52:14.888850",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ref_doctype",
+  "column_break_4haj9",
+  "disabled",
+  "pdf_name",
+  "page_title_section",
+  "title_formula",
+  "conditions",
+  "column_break_wpkik",
+  "default_view",
+  "example",
+  "search_fields_section",
+  "search_fields"
+ ],
+ "fields": [
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "label": "Document  Type",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_4haj9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Small Text",
+   "label": "Title Conditions"
+  },
+  {
+   "fieldname": "title_formula",
+   "fieldtype": "Data",
+   "label": "Title Formula"
+  },
+  {
+   "fieldname": "page_title_section",
+   "fieldtype": "Section Break",
+   "label": "View Setting"
+  },
+  {
+   "fieldname": "column_break_wpkik",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "search_fields",
+   "fieldtype": "Data",
+   "label": "Search Fields"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval.doc.search_fields != ''",
+   "fieldname": "search_fields_section",
+   "fieldtype": "Section Break",
+   "label": "Search Fields"
+  },
+  {
+   "fieldname": "default_view",
+   "fieldtype": "Select",
+   "label": "Default View",
+   "options": "\nList\nReport\nDashboard\nKanban"
+  },
+  {
+   "fieldname": "example",
+   "fieldtype": "HTML",
+   "label": "Example",
+   "options": "Title Conditions Examples:\\n    <ul>\\n        <li>INV-.{field_name}.</li>\\n</ul>",
+   "read_only": 1
+  },
+  {
+   "fieldname": "pdf_name",
+   "fieldtype": "Data",
+   "label": "PDF Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:15.450209",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Doctype Configuration",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "report": 1,
+   "role": "Support Team",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ref_doctype"
+}

@@ -1,0 +1,50 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-09-09 13:13:20.685445",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_e1rb",
+  "apply_doctype",
+  "insert_after_field"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_e1rb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 6,
+   "fieldname": "apply_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Apply DocType",
+   "no_copy": 1,
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "columns": 4,
+   "fieldname": "insert_after_field",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "label": "Field",
+   "no_copy": 1,
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-09-10 14:55:30.803294",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Global Web Search DocType",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

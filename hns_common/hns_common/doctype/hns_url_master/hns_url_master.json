@@ -1,0 +1,201 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-02-14 11:38:23.731127",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "group",
+  "group_name",
+  "sub_group",
+  "s_group",
+  "sub_group_name",
+  "link_doctype",
+  "link_to",
+  "label",
+  "url",
+  "wiki_url",
+  "allow_user",
+  "allowed_user_data",
+  "allow_role",
+  "allow_role_data",
+  "is_standard",
+  "column_break_bzwo",
+  "disable",
+  "category",
+  "order",
+  "description",
+  "attach",
+  "image"
+ ],
+ "fields": [
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Label"
+  },
+  {
+   "fieldname": "url",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "URL",
+   "mandatory_depends_on": "eval:doc.link_doctype != \"Report\""
+  },
+  {
+   "fieldname": "allow_user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Allow User",
+   "options": "Multi User"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Long Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_bzwo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Disable"
+  },
+  {
+   "fieldname": "attach",
+   "fieldtype": "Attach",
+   "label": "Attach"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Image",
+   "label": "Image",
+   "options": "attach"
+  },
+  {
+   "fieldname": "group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Group",
+   "link_filters": "[[\"Hns Analytics Master\",\"fields\",\"=\",\"group\"]]",
+   "options": "Hns Analytics Master",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sub_group",
+   "fieldtype": "Link",
+   "label": "Sub Group",
+   "options": "Hns Url Sub Group Master",
+   "read_only": 1
+  },
+  {
+   "fieldname": "allowed_user_data",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Allowed User Data",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "group.short_name",
+   "fieldname": "group_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Group Name",
+   "link_filters": "[[\"Hns Analytics Master\",\"fields\",\"=\",\"group\"]]"
+  },
+  {
+   "fetch_from": "s_group.label",
+   "fieldname": "sub_group_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "sub group name"
+  },
+  {
+   "fieldname": "s_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sub Group",
+   "options": "Hns Url Sub Group Master"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "Short Limit\nWeb Link"
+  },
+  {
+   "fieldname": "order",
+   "fieldtype": "Int",
+   "label": "Order"
+  },
+  {
+   "fieldname": "link_doctype",
+   "fieldtype": "Select",
+   "label": "Link Doctype",
+   "options": "\nDocType\nReport"
+  },
+  {
+   "fieldname": "link_to",
+   "fieldtype": "Dynamic Link",
+   "label": "Link To",
+   "options": "link_doctype"
+  },
+  {
+   "fieldname": "allow_role",
+   "fieldtype": "Table MultiSelect",
+   "label": "Allow Role",
+   "options": "User Role"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_standard",
+   "fieldtype": "Check",
+   "label": "Is Standard"
+  },
+  {
+   "fieldname": "allow_role_data",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Allow Role Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "wiki_url",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Wiki URL"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-14 13:35:01.910031",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Url Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "hns.dhruvil@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

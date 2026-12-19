@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "autoname": "field:ref_doctype",
+ "creation": "2023-10-25 13:45:45.536873",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ref_doctype",
+  "enabled",
+  "column_break_rmv1m",
+  "is_standard",
+  "clientscript",
+  "filed_item_section",
+  "field_item"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_break_rmv1m",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_standard",
+   "fieldtype": "Check",
+   "label": "Is Standard"
+  },
+  {
+   "fieldname": "clientscript",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Client Script"
+  },
+  {
+   "description": "<p> The following key pair combination can be used to create your own shortcuts:<br> altKey, ctrlKey, metaKey (windows), shiftKey, TAB,  '0' to '9', 'a' to 'z', 'A' to 'Z' </p>Example:<br> a.altKey &amp;&amp; a.key === 'c'\n<br>\na.[key to be used] &amp;&amp; a.key === ['alphabet or number to be used']",
+   "fieldname": "filed_item_section",
+   "fieldtype": "Section Break",
+   "label": "Filed Details"
+  },
+  {
+   "fieldname": "field_item",
+   "fieldtype": "Table",
+   "options": "Hns Shortcut Item"
+  },
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Doctype",
+   "options": "DocType",
+   "unique": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:15.677761",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Shortcut",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "ref_doctype",
+ "track_changes": 1
+}

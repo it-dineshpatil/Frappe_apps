@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:category",
+ "creation": "2024-10-02 10:58:27.846294",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "abbr",
+  "category",
+  "hns_category_code",
+  "batch_prefix",
+  "repack_prefix",
+  "return_prefix",
+  "disable"
+ ],
+ "fields": [
+  {
+   "fieldname": "category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Category",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "abbr",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Abbr",
+   "read_only": 1,
+   "set_only_once": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "hns_category_code",
+   "fieldtype": "Data",
+   "label": "Hns Category Code"
+  },
+  {
+   "fieldname": "batch_prefix",
+   "fieldtype": "Data",
+   "label": "Batch Prefix",
+   "length": 1
+  },
+  {
+   "fieldname": "repack_prefix",
+   "fieldtype": "Data",
+   "label": "Repack Prefix",
+   "length": 1
+  },
+  {
+   "fieldname": "return_prefix",
+   "fieldtype": "Data",
+   "label": "Return Prefix",
+   "length": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-24 16:49:19.477224",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Item Category",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "category",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "category"
+}

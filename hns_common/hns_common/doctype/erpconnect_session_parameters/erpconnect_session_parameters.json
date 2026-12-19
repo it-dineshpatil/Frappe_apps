@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-09-19 15:45:31.871404",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "module_name",
+  "session_parameter",
+  "parameter_value",
+  "user",
+  "user_list",
+  "role",
+  "role_list"
+ ],
+ "fields": [
+  {
+   "fieldname": "module_name",
+   "fieldtype": "Select",
+   "label": "Module Name",
+   "options": "Contacts\nField Visit"
+  },
+  {
+   "fieldname": "session_parameter",
+   "fieldtype": "Link",
+   "label": "Session Parameter",
+   "options": "ERPConnect Parameters Master"
+  },
+  {
+   "fetch_from": "session_parameter.default_value",
+   "fieldname": "parameter_value",
+   "fieldtype": "Data",
+   "label": "Parameter Value"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Table MultiSelect",
+   "label": "User",
+   "options": "User Rule"
+  },
+  {
+   "fieldname": "role",
+   "fieldtype": "Table MultiSelect",
+   "label": "Role",
+   "options": "User Role"
+  },
+  {
+   "fieldname": "user_list",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "User List"
+  },
+  {
+   "fieldname": "role_list",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "Role List"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-09-21 11:50:47.163835",
+ "modified_by": "hns.jagruti@gmail.com",
+ "module": "Hns Common",
+ "name": "ERPConnect Session Parameters",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "search_fields": "session_parameter, module_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "session_parameter"
+}

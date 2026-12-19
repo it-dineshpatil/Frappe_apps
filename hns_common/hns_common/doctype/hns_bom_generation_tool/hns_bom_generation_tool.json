@@ -1,0 +1,195 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2024-07-09 15:15:33.185167",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_tyi5",
+  "naming_series",
+  "sales_order",
+  "final_item",
+  "amended_from",
+  "column_break_hrca",
+  "customer",
+  "auto_bom",
+  "section_break_npfl",
+  "tna_planner",
+  "tna_base_document_no",
+  "tna_base_document_item",
+  "column_break_igmy",
+  "tna_status",
+  "task",
+  "tna_remark",
+  "tna_end_date",
+  "delay_remark",
+  "manufacture_item_bom_section",
+  "finish_items",
+  "hns_bom_detail_section",
+  "hns_bom_item"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_tyi5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns Bom Generation Tool",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "MBOM-"
+  },
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "description": "Article Code Pick From Sales Order",
+   "fieldname": "final_item",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Final Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "column_break_hrca",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "auto_bom",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Auto BOM",
+   "no_copy": 1
+  },
+  {
+   "fieldname": "section_break_npfl",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "tna_planner",
+   "fieldtype": "Link",
+   "label": "TNA Planner",
+   "options": "TNA Planner"
+  },
+  {
+   "fieldname": "tna_base_document_no",
+   "fieldtype": "Data",
+   "label": "TNA Base Document No"
+  },
+  {
+   "fieldname": "tna_base_document_item",
+   "fieldtype": "Data",
+   "label": " TNA Base Document Item"
+  },
+  {
+   "fieldname": "column_break_igmy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tna_status",
+   "fieldtype": "Select",
+   "label": "TNA Status",
+   "options": "Not Started\nWIP\nPartially Completed\nCompleted"
+  },
+  {
+   "fieldname": "task",
+   "fieldtype": "Select",
+   "label": "Task"
+  },
+  {
+   "fieldname": "tna_remark",
+   "fieldtype": "Data",
+   "label": "TNA Remark"
+  },
+  {
+   "fieldname": "tna_end_date",
+   "fieldtype": "Date",
+   "label": "TNA End Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "delay_remark",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Delay Remark"
+  },
+  {
+   "fieldname": "manufacture_item_bom_section",
+   "fieldtype": "Section Break",
+   "label": "Manufacture Item BOM"
+  },
+  {
+   "fieldname": "finish_items",
+   "fieldtype": "Table",
+   "label": "Manufacture Item BOM",
+   "options": "Hns Bom Finish Item"
+  },
+  {
+   "fieldname": "hns_bom_detail_section",
+   "fieldtype": "Section Break",
+   "label": "Hns Bom Detail"
+  },
+  {
+   "fieldname": "hns_bom_item",
+   "fieldtype": "Table",
+   "label": "Hns Bom Item",
+   "options": "Hns Bom Item"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "link_doctype": "BOM",
+   "link_fieldname": "custom_reference_document"
+  }
+ ],
+ "modified": "2024-07-25 16:25:09.190488",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Bom Generation Tool",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

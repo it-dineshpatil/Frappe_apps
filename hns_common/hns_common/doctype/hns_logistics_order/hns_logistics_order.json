@@ -1,0 +1,228 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2024-07-23 12:30:25.868301",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ofs3",
+  "naming_series",
+  "custom_hns_fiscal",
+  "transporter",
+  "truck_no",
+  "driver_name",
+  "rate",
+  "amount",
+  "column_break_lbdp",
+  "company",
+  "dispatch_date",
+  "tonnage",
+  "km",
+  "city",
+  "order_section",
+  "quotation_details",
+  "plan_section",
+  "items",
+  "plan_items",
+  "total_qty",
+  "order_status",
+  "delivery_status",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ofs3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "transporter",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Transporter",
+   "link_filters": "[[\"Supplier\",\"is_transporter\",\"=\",1],[\"Supplier\",\"disabled\",\"=\",0]]",
+   "options": "Supplier",
+   "reqd": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "dispatch_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Dispatch Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "truck_no",
+   "fieldtype": "Data",
+   "label": "Truck No"
+  },
+  {
+   "fieldname": "driver_name",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Driver Name"
+  },
+  {
+   "default": "0",
+   "fieldname": "rate",
+   "fieldtype": "Float",
+   "label": "Rate"
+  },
+  {
+   "default": "0",
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Amount"
+  },
+  {
+   "fieldname": "column_break_lbdp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "km",
+   "fieldtype": "Float",
+   "label": "KM"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "default": "0",
+   "fieldname": "tonnage",
+   "fieldtype": "Float",
+   "label": "Tonnage"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Delivery Plan Detail",
+   "no_copy": 1,
+   "options": "Hns Logistics Order Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "total_qty",
+   "fieldtype": "Float",
+   "label": "Total Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "LGO.-.{custom_hns_fiscal}.-.####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "custom_hns_fiscal",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Hns Fiscal"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns Logistics Order",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "quotation_details",
+   "fieldtype": "Table",
+   "label": "Quotation Details",
+   "no_copy": 1,
+   "options": "Hns Logistics Quotation Details"
+  },
+  {
+   "default": "F",
+   "fieldname": "order_status",
+   "fieldtype": "Select",
+   "label": "Order Status",
+   "no_copy": 1,
+   "options": "F\nT",
+   "read_only": 1
+  },
+  {
+   "fieldname": "plan_items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "no_copy": 1,
+   "options": "Hns Logistics Plan Details"
+  },
+  {
+   "fieldname": "order_section",
+   "fieldtype": "Section Break",
+   "label": "Order Details"
+  },
+  {
+   "fieldname": "plan_section",
+   "fieldtype": "Section Break",
+   "label": "Plan Details"
+  },
+  {
+   "default": "F",
+   "fieldname": "delivery_status",
+   "fieldtype": "Select",
+   "label": "Delivery Status",
+   "options": "F\nT"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "is_child_table": 1,
+   "link_doctype": "Purchase Order Item",
+   "link_fieldname": "custom_hns_logistics_order",
+   "parent_doctype": "Purchase Order",
+   "table_fieldname": "items"
+  }
+ ],
+ "modified": "2026-02-14 13:35:28.528580",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Logistics Order",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

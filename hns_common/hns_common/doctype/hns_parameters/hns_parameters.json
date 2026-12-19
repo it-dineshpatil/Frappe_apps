@@ -1,0 +1,137 @@
+{
+ "actions": [],
+ "autoname": "field:parameter_name",
+ "creation": "2023-11-01 16:38:18.745455",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "parameter_name",
+  "mode",
+  "report_name",
+  "doctype_name",
+  "global_system_name",
+  "column_break_owzn",
+  "description",
+  "parameter_details_section",
+  "parameters",
+  "section_break_hjwq",
+  "company_parameter"
+ ],
+ "fields": [
+  {
+   "fieldname": "parameter_name",
+   "fieldtype": "Data",
+   "label": "Parameter Name",
+   "unique": 1
+  },
+  {
+   "default": "Report",
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "label": "Mode",
+   "options": "Report\nDoctype\nGlobal"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Long Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_owzn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.mode == \"Report\"",
+   "fieldname": "report_name",
+   "fieldtype": "Link",
+   "label": "Report Name",
+   "mandatory_depends_on": "eval:doc.mode == \"Report\"",
+   "options": "Report"
+  },
+  {
+   "depends_on": "eval:doc.mode == \"Doctype\"",
+   "fieldname": "doctype_name",
+   "fieldtype": "Link",
+   "label": "Doctype Name",
+   "mandatory_depends_on": "eval:doc.mode == \"Doctype\"",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "parameter_details_section",
+   "fieldtype": "Section Break",
+   "label": "Parameter Details"
+  },
+  {
+   "fieldname": "parameters",
+   "fieldtype": "Table",
+   "label": "Parameters",
+   "options": "Hns Parameters Item"
+  },
+  {
+   "depends_on": "eval:doc.mode == \"Global\"",
+   "fieldname": "global_system_name",
+   "fieldtype": "Data",
+   "label": "Global System Name",
+   "mandatory_depends_on": "eval:doc.mode == \"Global\"",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "section_break_hjwq",
+   "fieldtype": "Section Break",
+   "hidden": 1
+  },
+  {
+   "fieldname": "company_parameter",
+   "fieldtype": "Table",
+   "hidden": 1,
+   "label": "Company Parameter",
+   "options": "Hns Company Para"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-10-18 18:07:18.790649",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Parameters",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "parameter_name",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "parameter_name",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

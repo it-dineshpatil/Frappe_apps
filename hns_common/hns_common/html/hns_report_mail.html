@@ -1,0 +1,165 @@
+{% if boot.hns_report_header %}
+	{{ boot.hns_report_header }}
+{% else %}
+	{{ subtitle }}
+{% endif %}
+<hr>
+<table class="table table-bordered" style = "margin-top: 0px;">	
+	<thead style = "margin-top: 0px;margin-bottom: 0px;margin-left: 0px;">		
+		<tr>		
+		{% for col in columns %}
+			{% if col.label and col.id != "_check" %}			
+			<th style="padding: 4px !important;text-align: {{ col.align }};"
+				{% if col.minWidth %}
+					style="min-width: {{ col.minWidth }}"
+				{% endif %}
+				{% if col.fieldtype and col.fieldtype in ["Float", "Int","Currency","Check"] %}
+					class="text-right"					
+				{% endif %}
+			>
+			
+			<b style="font-weight: bold;color:black;margin-bottom: 0px;">{{ (col.label) }}</b>			
+		</th>
+			
+			{% endif %}				
+		{% endfor %}
+			
+		</tr>		
+	</thead>
+
+	<tr style="border: 0px;">
+
+	</tr>
+		
+	<tbody>	
+		{% for row in data %}
+			<tr style="height: 5px;padding:4px !important;">
+			{% for col in columns %}
+				{% if col.label and col.id != "_check" %}
+					{% set value = "" %}
+					{% if col.fieldname %}
+						{% set value = row.get(col.get("fieldname")) %}
+					{% else %}
+						{% set value = row.get(col.get("id")) %}
+					{% endif %}
+					{% if value == None %}
+						{% set value = "" %}
+					{% endif %}
+					{% set mdisplay_none = "" %} 					
+					<td 
+						{% if col and row.get("formatter") and "~merge_print_col" in row.formatter %}
+							{% if "-formatter_fld:" in row.formatter %} 
+								{% set mfld = row.formatter.split('-')[2].split(':')[1] %}
+								{% if mfld  %} 
+									{% if mfld == col.fieldname %} 
+										{% if "-formatter_col:" in row.formatter %} 
+											{% set mcol = row.formatter.split('-')[1].split(':')[1] %}
+											{% if mcol %} 
+												colspan={{ mcol }}
+											{% else %}
+												colspan=5
+											{% endif %}
+										{% endif %}
+									{% else%}
+										{% set mdisplay_none = "display: none;" %}
+									{% endif %}
+								{% endif %}
+							{% endif %}
+						{% endif %}	
+						{% if row.get("rep_group_field") %} 
+							{% if row.rep_group_field == col.fieldname %} 
+								colspan="{{ columns | length }}"
+							{% else %}
+								{% set mdisplay_none = "display: none;" %}
+							{% endif %}
+						{% endif %}			
+						{% if col.fieldtype and col.fieldtype in ["Float", "Int","Currency","Check"] %}
+							class="text-right"					
+						{% endif %}																		
+						style="padding:4px !important;{{mdisplay_none}}" {% if row.bold == 1 %} style="font-weight: bold" {% endif %}>
+						{% set mcol_style = "" %}
+						{% set mdisp_hide = "" %}
+						{% if col.get("_index") == 0 %}
+							{% set mcol_style = "style=padding-left:{{ cint(row.indent) * 2 }}em" %}
+						{% endif %}
+						{% if boot.hns_report_zero_value_hide == "1" %} 
+							{% if value and value =="0" %} 
+								{% set mdisp_hide = "style=display: none;" %}
+							{% else %}
+								{% set mdisp_hide = "style=display: block;" %}								
+							{% endif %} 
+						{% endif %}
+						<span {{mcol_style}} {{mdisp_hide}} >
+							{% if row.get("is_total_row") and col.fieldtype in ["Currency","Float"]  %}
+								{% set format_data = data[0] %}
+							{% else %}
+								{% set format_data = row %}								
+							{% endif %} 	
+							{% if (row.get("is_total_row") and col.get("_index") == 0) %}
+								{{ ("Total") }}
+							{% else %}
+								{% if format_data.get("formatter") %}
+									{{ default_formatter(value,row, col, format_data) }}
+								{% elif col.get("format") %}
+									{{ col.format(value, row, col, format_data) }}
+								{% elif col.get("docfield") %}
+									{{ frappe.format(value, col.docfield) }}
+								{% else %}
+									{{ value }}
+								{% endif %}
+							{% endif %}					
+						</span>						
+					</td>
+				{% endif %}
+			{% endfor %}
+			</tr>
+		{% endfor %}
+	</tbody>
+</table>
+<hr>
+{% if boot.hns_report_footer %}
+	{{ boot.hns_report_footer }}
+{% endif %}
+{% if boot.hns_report_rundate == 1 %}
+	<h6 style="margin-top: 0px !important;margin-bottom: 1px !important;font-weight:400 !important;">Printed On : {{ now_datetime }}</h6>
+{% endif %}	
+{% if boot.hns_report_print_user == 1 %}
+	<h6 style="margin-top: 0px !important;margin-bottom: 1px !important;font-weight:400 !important;">Printed User : {{ boot.user.first_name }}</h6>
+{% endif %}
+{% if boot.hns_report_print_std_filters == 1 %}
+	{% for key,value in filters.items() %}
+		{% if value != None %}
+			<h6 style="margin-top: 0px !important;margin-bottom: 1px !important; font-weight:400 !important;">{{ key }} : {{ value }} </h6>
+		{% endif %}
+	{% endfor %}
+{% endif %}
+{% if title %}
+	{% if boot.hns_report_print_header %}
+		<h6 style="margin-top: 0px !important;margin-bottom: 1px !important;font-weight:400 !important;">Report Name : {{ (title) }}</h6>
+	{% endif %}
+{% endif %}
+<h6><a href="https://www.hnsindia.com" target="blank">Powered By : Hard'n Soft</a></h6>
+<style>
+	hr{
+		margin-top: 0px;margin-bottom: 0px;
+	}
+	
+	.hns_grp_hdr  {
+		position: static !important; /* remove absolute positioning */
+		z-index: auto !important;
+		background: transparent !important;
+		display: block;
+	}
+	.hns_grp_hdr.hidden {
+  		visibility: hidden;
+	}	
+	.table {
+		border-spacing: 0;
+		border-collapse: collapse;
+		width: 100%;
+		max-width:100%;
+	}	
+	.text-right {
+		text-align: right;
+	}
+</style>

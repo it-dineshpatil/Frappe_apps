@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "autoname": "field:sub_transaction_mode",
+ "creation": "2024-06-06 14:36:56.213063",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "doc_type",
+  "sub_transaction_mode",
+  "user",
+  "user_string",
+  "print_format",
+  "column_break_oomo",
+  "location",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "sub_transaction_mode",
+   "fieldtype": "Data",
+   "label": "Sub Transaction Mode",
+   "unique": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Data",
+   "label": "Location"
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Print Format",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Allow User",
+   "options": "Multi User"
+  },
+  {
+   "fieldname": "column_break_oomo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "user_string",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "User String",
+   "read_only": 1
+  },
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Doc Type",
+   "options": "DocType"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:18.834026",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Domain Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

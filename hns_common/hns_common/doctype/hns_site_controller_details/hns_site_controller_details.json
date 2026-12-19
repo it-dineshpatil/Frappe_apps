@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-06-27 11:41:18.394909",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "action_mode",
+  "column_break_vrgi",
+  "activation_date",
+  "section_break_gzog",
+  "message_1",
+  "delay_1",
+  "message_2",
+  "delay_2",
+  "message_3",
+  "delay_3",
+  "section_break_nuwz",
+  "action_remark",
+  "status",
+  "delay"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "action_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Action Mode",
+   "options": "Display\nWarn\nBlock"
+  },
+  {
+   "fieldname": "column_break_vrgi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "activation_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Activation Date"
+  },
+  {
+   "fieldname": "section_break_gzog",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 3,
+   "fieldname": "message_1",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Message 1"
+  },
+  {
+   "columns": 1,
+   "fieldname": "delay_1",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Delay 1"
+  },
+  {
+   "fieldname": "message_2",
+   "fieldtype": "Small Text",
+   "label": "Message 2"
+  },
+  {
+   "fieldname": "delay_2",
+   "fieldtype": "Int",
+   "label": "Delay 2"
+  },
+  {
+   "fieldname": "message_3",
+   "fieldtype": "Small Text",
+   "label": "Message 3"
+  },
+  {
+   "fieldname": "delay_3",
+   "fieldtype": "Int",
+   "label": "Delay 3"
+  },
+  {
+   "fieldname": "section_break_nuwz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Active\nDeactive\nHold"
+  },
+  {
+   "columns": 3,
+   "fieldname": "action_remark",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Action Remark"
+  },
+  {
+   "fieldname": "delay",
+   "fieldtype": "Int",
+   "label": "Delay"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-06-27 12:30:47.023275",
+ "modified_by": "hns.rinkita@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Site Controller Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

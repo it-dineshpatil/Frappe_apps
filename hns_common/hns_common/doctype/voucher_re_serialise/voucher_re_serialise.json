@@ -1,0 +1,116 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-12 17:03:10.175130",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "doc_type",
+  "series",
+  "entry_type",
+  "sub_transaction_mode",
+  "column_break_vsvu",
+  "from_date",
+  "to_date",
+  "from_vno",
+  "to_vno",
+  "section_break_bsvr",
+  "update_voucher"
+ ],
+ "fields": [
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "label": "Doc Type",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_vsvu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "series",
+   "fieldtype": "Select",
+   "label": "Series"
+  },
+  {
+   "fieldname": "from_vno",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "From Vno"
+  },
+  {
+   "fieldname": "to_vno",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "To Vno"
+  },
+  {
+   "fieldname": "section_break_bsvr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "update_voucher",
+   "fieldtype": "Button",
+   "label": "Update Voucher"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "From Date"
+  },
+  {
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "depends_on": "eval:doc.doc_type == 'Journal Entry'",
+   "fieldname": "entry_type",
+   "fieldtype": "Select",
+   "label": "Entry Type",
+   "options": "\nJournal Entry\nInter Company Journal Entry\nBank Entry\nCash Entry\nCredit Card Entry\nDebit Note\nCredit Note\nContra Entry\nExcise Entry\nWrite Off Entry\nOpening Entry\nDepreciation Entry\nExchange Rate Revaluation\nExchange Gain Or Loss\nDeferred Revenue\nDeferred Expense\nReversal Of ITC\nReclaim of ITC Reversal"
+  },
+  {
+   "depends_on": "eval:doc.doc_type == 'Purchase Invoice'",
+   "fieldname": "sub_transaction_mode",
+   "fieldtype": "Select",
+   "label": "Sub Transaction Mode",
+   "options": "\nInvoice\nDebit Note\nCredit Note\nReturn\nService Invoice"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-07-29 18:10:19.391180",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "Voucher Re-Serialise",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

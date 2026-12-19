@@ -1,0 +1,159 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-06-29 18:48:11.477380",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "company",
+  "hns_doctype",
+  "printing_category",
+  "item",
+  "warehouse",
+  "column_break_ymua",
+  "print_format",
+  "print_copy",
+  "stock_qty",
+  "reference_doc",
+  "qr_suffix",
+  "qr_field",
+  "display",
+  "section_break_sqrm",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "printing_category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Printing Category",
+   "link_filters": "[[\"Hns QR Label Printing Multi Master\",\"mode\",\"=\",\"Print Category Master\"]]",
+   "options": "Hns QR Label Printing Multi Master"
+  },
+  {
+   "fieldname": "item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "depends_on": "eval:doc.hns_doctype == 'Item'",
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "column_break_ymua",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "printing_category.print_format",
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Print Format",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "print_copy",
+   "fieldtype": "Int",
+   "label": "Print Copy"
+  },
+  {
+   "fieldname": "stock_qty",
+   "fieldtype": "Float",
+   "label": "Stock Qty"
+  },
+  {
+   "fieldname": "section_break_sqrm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Hns QR Label Printing Item"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "remember_last_selected_value": 1
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "QPL-"
+  },
+  {
+   "fieldname": "reference_doc",
+   "fieldtype": "Link",
+   "label": "Reference Doc",
+   "options": "Hns QR Label Printing Tool"
+  },
+  {
+   "fieldname": "hns_doctype",
+   "fieldtype": "Link",
+   "label": "Hns Doctype",
+   "link_filters": "[[\"DocType\",\"issingle\",\"=\",0],[\"DocType\",\"istable\",\"=\",0]]",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "qr_field",
+   "fieldtype": "Data",
+   "label": "QR Field",
+   "read_only": 1
+  },
+  {
+   "fieldname": "display",
+   "fieldtype": "Long Text",
+   "label": "Display",
+   "read_only": 1
+  },
+  {
+   "fieldname": "qr_suffix",
+   "fieldtype": "Data",
+   "label": "QR Suffix",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-06 10:06:20.809204",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns QR Label Printing Log",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

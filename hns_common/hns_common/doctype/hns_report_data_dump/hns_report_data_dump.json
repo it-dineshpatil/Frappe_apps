@@ -1,0 +1,175 @@
+{
+ "actions": [],
+ "autoname": "HNS-.#######",
+ "creation": "2024-04-27 14:25:05.629709",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "report_name",
+  "user",
+  "run_date",
+  "run_time",
+  "main_field_value",
+  "period",
+  "naming_series",
+  "column_break_ykez",
+  "filter1",
+  "filter2",
+  "filter3",
+  "filter4",
+  "filter5",
+  "record_id",
+  "section_break_bzda",
+  "details",
+  "section_break_cibm",
+  "footer1",
+  "footer_note1"
+ ],
+ "fields": [
+  {
+   "fieldname": "report_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Report Name",
+   "options": "Report"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "User",
+   "options": "User"
+  },
+  {
+   "fieldname": "run_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Run Date"
+  },
+  {
+   "fieldname": "run_time",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Run Time"
+  },
+  {
+   "fieldname": "main_field_value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Main Field Value"
+  },
+  {
+   "fieldname": "period",
+   "fieldtype": "Data",
+   "label": "Period"
+  },
+  {
+   "fieldname": "column_break_ykez",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "filter1",
+   "fieldtype": "Data",
+   "label": "Filter1"
+  },
+  {
+   "fieldname": "filter2",
+   "fieldtype": "Data",
+   "label": "Filter2"
+  },
+  {
+   "fieldname": "filter3",
+   "fieldtype": "Data",
+   "label": "Filter3"
+  },
+  {
+   "fieldname": "filter4",
+   "fieldtype": "Data",
+   "label": "Filter4"
+  },
+  {
+   "fieldname": "filter5",
+   "fieldtype": "Data",
+   "label": "Filter5"
+  },
+  {
+   "fieldname": "record_id",
+   "fieldtype": "Data",
+   "label": "Record Id"
+  },
+  {
+   "fieldname": "section_break_bzda",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "label": "Details",
+   "options": "Hns Report Data Dump Details"
+  },
+  {
+   "fieldname": "section_break_cibm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "footer1",
+   "fieldtype": "Data",
+   "label": "Footer1"
+  },
+  {
+   "fieldname": "footer_note1",
+   "fieldtype": "Small Text",
+   "label": "Footer Note1"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "Mrep.######"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:15.058163",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Report Data Dump",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

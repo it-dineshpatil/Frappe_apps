@@ -1,0 +1,82 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-21 15:27:53.137374",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_b3hf",
+  "item_id",
+  "item_name",
+  "uom",
+  "qty",
+  "delivery_plan_id",
+  "plan_item_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_b3hf",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "item_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item_id.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "Item Name",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item_id.stock_uom",
+   "fetch_if_empty": 1,
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "UOM",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "delivery_plan_id",
+   "fieldtype": "Link",
+   "label": "Delivery Plan ID",
+   "no_copy": 1,
+   "options": "Hns Delivery Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "plan_item_id",
+   "fieldtype": "Data",
+   "label": "Plan Item ID",
+   "no_copy": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-11-08 18:49:45.083755",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Logistics Plan Details",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

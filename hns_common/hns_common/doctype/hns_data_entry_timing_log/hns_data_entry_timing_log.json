@@ -1,0 +1,170 @@
+{
+ "actions": [],
+ "creation": "2024-04-10 15:40:41.760710",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "creation_date",
+  "user_id",
+  "document_type",
+  "document_sub_type",
+  "document_number",
+  "column_break_rblz",
+  "time_diff_hms",
+  "total_qty",
+  "total_pcs",
+  "start_time",
+  "end_time",
+  "column_break_eeeg",
+  "previous_entry",
+  "this_entry",
+  "time_diff_seconds",
+  "time_diff_minutes"
+ ],
+ "fields": [
+  {
+   "fieldname": "creation_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Creation Date"
+  },
+  {
+   "fieldname": "user_id",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "User ID",
+   "options": "User"
+  },
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Document Type",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "document_sub_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Document Sub Type"
+  },
+  {
+   "fieldname": "document_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Document Number"
+  },
+  {
+   "fieldname": "column_break_rblz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "time_diff_hms",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Time Diff HMS"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Total Qty",
+   "precision": "2"
+  },
+  {
+   "fieldname": "total_pcs",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Total Pcs",
+   "precision": "2"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Start Time"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "label": "End Time"
+  },
+  {
+   "fieldname": "column_break_eeeg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_entry",
+   "fieldtype": "Data",
+   "label": "Previous Entry"
+  },
+  {
+   "fieldname": "this_entry",
+   "fieldtype": "Data",
+   "label": "This Entry"
+  },
+  {
+   "fieldname": "time_diff_seconds",
+   "fieldtype": "Float",
+   "label": "Time Difference Seconds",
+   "precision": "0"
+  },
+  {
+   "fieldname": "time_diff_minutes",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Time Difference Minutes",
+   "precision": "2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-11-08 18:53:43.664026",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Data Entry Timing Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_preview_popup": 1,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "document_number"
+}

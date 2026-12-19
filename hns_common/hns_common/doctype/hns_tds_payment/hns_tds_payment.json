@@ -1,0 +1,281 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "TDS-Payment-.######",
+ "creation": "2024-09-28 14:01:11.178927",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "transaction_date",
+  "je_series",
+  "account_type",
+  "column_break_bern",
+  "bank",
+  "multiselect_tds_section",
+  "multi_tds",
+  "tds_sections",
+  "tds_section",
+  "tds_entity",
+  "account",
+  "column_break_plkf",
+  "cheque_no",
+  "cheque_date",
+  "interest_account",
+  "interest_amount",
+  "section_break_iddi",
+  "from_date",
+  "column_break_3u0b",
+  "upto_date",
+  "column_break_gkxx",
+  "btnok",
+  "section_break_wffm",
+  "bsr_code",
+  "column_break_sbko",
+  "tds_challan_no",
+  "column_break_ssdy",
+  "tds_challan_date",
+  "section_break_jcbz",
+  "items",
+  "total_tds_amt",
+  "total_actual_tds_amount",
+  "document_no",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "je_series",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "JE Series",
+   "reqd": 1
+  },
+  {
+   "fieldname": "bank",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Bank",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_plkf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "transaction_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cheque_no",
+   "fieldtype": "Data",
+   "label": "Cheque No",
+   "length": 20,
+   "reqd": 1
+  },
+  {
+   "fieldname": "cheque_date",
+   "fieldtype": "Date",
+   "label": "Cheque Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_iddi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "default": "Today",
+   "fieldname": "upto_date",
+   "fieldtype": "Date",
+   "label": "Upto Date"
+  },
+  {
+   "fieldname": "column_break_3u0b",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.multiselect_tds_section == 0",
+   "fieldname": "tds_section",
+   "fieldtype": "Autocomplete",
+   "label": "TDS Section"
+  },
+  {
+   "fieldname": "btnok",
+   "fieldtype": "Button",
+   "label": "Ok"
+  },
+  {
+   "fieldname": "section_break_jcbz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Items",
+   "options": "Hns TDS Payment Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns TDS Payment",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_bern",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_tds_amt",
+   "fieldtype": "Float",
+   "label": "Total TDS Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "document_no",
+   "fieldtype": "Link",
+   "label": "JE Document No",
+   "length": 20,
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gkxx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "label": "TDS Account",
+   "options": "Account",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tds_entity",
+   "fieldtype": "Select",
+   "label": "TDS Entity"
+  },
+  {
+   "fieldname": "interest_account",
+   "fieldtype": "Link",
+   "label": "Interest Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "interest_amount",
+   "fieldtype": "Float",
+   "label": "Interest Amount",
+   "precision": "2"
+  },
+  {
+   "fieldname": "account_type",
+   "fieldtype": "Select",
+   "label": "Account Type"
+  },
+  {
+   "fieldname": "section_break_wffm",
+   "fieldtype": "Section Break",
+   "label": "TDS Challan Updation"
+  },
+  {
+   "fieldname": "bsr_code",
+   "fieldtype": "Data",
+   "label": "BSR code",
+   "length": 20
+  },
+  {
+   "fieldname": "tds_challan_no",
+   "fieldtype": "Data",
+   "label": "TDS Challan No"
+  },
+  {
+   "fieldname": "tds_challan_date",
+   "fieldtype": "Date",
+   "label": "TDS Challan Date"
+  },
+  {
+   "fieldname": "column_break_sbko",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_ssdy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_actual_tds_amount",
+   "fieldtype": "Float",
+   "label": "Total Actual TDS Amount ",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.multiselect_tds_section == 1",
+   "fieldname": "multi_tds",
+   "fieldtype": "Button",
+   "label": "Multi Select TDS Section"
+  },
+  {
+   "depends_on": "eval:doc.multiselect_tds_section == 1",
+   "fieldname": "tds_sections",
+   "fieldtype": "Data",
+   "label": "TDS Sections",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "multiselect_tds_section",
+   "fieldtype": "Check",
+   "label": "Multi Select TDS Section"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-06-20 11:13:18.713098",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns TDS Payment",
+ "naming_rule": "Expression",
+ "owner": "hns.kajal@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-22 17:05:48.438973",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "customer",
+  "associate_customer_1",
+  "associate_customer_2",
+  "column_break_ekvu",
+  "supplier",
+  "associate_supplier_1",
+  "associate_supplier_2",
+  "section_break_fuzm",
+  "hns_doctype",
+  "column_break_nivu",
+  "voucher_no",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "associate_customer_1",
+   "fieldtype": "Link",
+   "label": "Associate Customer 1",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "associate_customer_2",
+   "fieldtype": "Link",
+   "label": "Associate Customer 2",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "column_break_ekvu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Supplier",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "associate_supplier_1",
+   "fieldtype": "Link",
+   "label": "Associate Supplier 1",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "associate_supplier_2",
+   "fieldtype": "Link",
+   "label": "Associate Supplier 2",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "section_break_fuzm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "hns_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Doctype",
+   "link_filters": "[[\"DocType\",\"istable\",\"=\",0],[\"DocType\",\"issingle\",\"=\",0]]",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "column_break_nivu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "voucher_no",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Voucher No",
+   "options": "hns_doctype"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "HNS Field Extension",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-05-28 12:10:43.509675",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "HNS Field Extension",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

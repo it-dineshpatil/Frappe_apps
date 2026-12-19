@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "autoname": "field:analysis_name",
+ "creation": "2023-09-20 14:08:48.891904",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "analysis_name",
+  "hashtag",
+  "description",
+  "lft",
+  "rgt",
+  "is_group",
+  "old_parent",
+  "parent_doc_analysis_master"
+ ],
+ "fields": [
+  {
+   "fieldname": "analysis_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Analysis Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "hashtag",
+   "fieldtype": "Data",
+   "label": "HashTag"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fieldname": "lft",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Left",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rgt",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Right",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "old_parent",
+   "fieldtype": "Link",
+   "label": "Old Parent",
+   "options": "Doc Analysis Master"
+  },
+  {
+   "fieldname": "parent_doc_analysis_master",
+   "fieldtype": "Link",
+   "label": "Parent Doc Analysis Master",
+   "options": "Doc Analysis Master",
+   "remember_last_selected_value": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_tree": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:08.382950",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Doc Analysis Master",
+ "naming_rule": "By fieldname",
+ "nsm_parent_field": "parent_doc_analysis_master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "analysis_name,description,hashtag",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "analysis_name"
+}

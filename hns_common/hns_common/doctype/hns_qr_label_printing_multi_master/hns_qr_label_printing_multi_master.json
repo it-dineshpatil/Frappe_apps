@@ -1,0 +1,142 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:value",
+ "creation": "2026-06-27 16:05:43.882691",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mode",
+  "value",
+  "qr_value",
+  "qr_suffix",
+  "column_break_wfdu",
+  "print_format",
+  "base_doctype",
+  "qr_mode",
+  "disable",
+  "qr_format_master_section",
+  "print_category_master",
+  "base_qr_mode",
+  "qr_print_format"
+ ],
+ "fields": [
+  {
+   "default": "Print Category Master",
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Mode",
+   "options": "Print Category Master\nQR Format Master"
+  },
+  {
+   "fieldname": "value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Value",
+   "unique": 1
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Print Category Master\"",
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "xxPrint Format",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "column_break_wfdu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Print Category Master\"",
+   "description": "Separated By ^^",
+   "fieldname": "qr_mode",
+   "fieldtype": "Data",
+   "label": "QR Mode"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Print Category Master\"",
+   "fieldname": "qr_value",
+   "fieldtype": "Data",
+   "label": "xxQR Value",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Print Category Master\"",
+   "fieldname": "qr_suffix",
+   "fieldtype": "Data",
+   "label": "QR Suffix",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Print Category Master\"",
+   "fieldname": "base_doctype",
+   "fieldtype": "Link",
+   "label": "Base Doctype ",
+   "options": "DocType"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"QR Format Master\"",
+   "fieldname": "qr_format_master_section",
+   "fieldtype": "Section Break",
+   "label": "QR Format Master"
+  },
+  {
+   "fieldname": "qr_print_format",
+   "fieldtype": "Link",
+   "label": "QR Print Format",
+   "link_filters": "[[\"Print Format\",\"doc_type\",\"=\",\"Hns QR Label Printing Tool\"]]",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "print_category_master",
+   "fieldtype": "Link",
+   "label": "Print Category Master",
+   "options": "Hns QR Label Printing Multi Master"
+  },
+  {
+   "fieldname": "base_qr_mode",
+   "fieldtype": "Data",
+   "label": "Base QR Mode"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-29 12:37:08.201283",
+ "modified_by": "hns.jagruti@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns QR Label Printing Multi Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

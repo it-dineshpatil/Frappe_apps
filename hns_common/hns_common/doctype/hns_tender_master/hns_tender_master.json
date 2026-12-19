@@ -1,0 +1,103 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:tender_no",
+ "creation": "2025-05-22 11:42:38.726202",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tender_no",
+  "tender_date",
+  "column_break_uubb",
+  "account_type",
+  "party",
+  "project",
+  "section_break_unhm",
+  "description",
+  "remark",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "tender_no",
+   "fieldtype": "Data",
+   "label": "Tender No",
+   "unique": 1
+  },
+  {
+   "fieldname": "tender_date",
+   "fieldtype": "Date",
+   "label": "Tender Date"
+  },
+  {
+   "fieldname": "account_type",
+   "fieldtype": "Select",
+   "label": "Account Type",
+   "options": "Customer\nSupplier"
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Dynamic Link",
+   "label": "Party",
+   "options": "account_type"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nClose"
+  },
+  {
+   "fieldname": "column_break_uubb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_unhm",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-22 14:40:57.212572",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Tender Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

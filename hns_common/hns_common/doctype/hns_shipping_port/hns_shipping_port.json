@@ -1,0 +1,100 @@
+{
+ "actions": [],
+ "autoname": "field:port_code",
+ "creation": "2024-03-29 16:15:05.214925",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "port_code",
+  "port_name",
+  "column_break_m2wl",
+  "address",
+  "city",
+  "country"
+ ],
+ "fields": [
+  {
+   "fieldname": "port_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Port Code",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "port_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Port Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Link",
+   "label": "Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "column_break_m2wl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "address.town",
+   "fieldname": "city",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "Address"
+  },
+  {
+   "fetch_from": "city.country",
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "label": "Country",
+   "options": "Address"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-22 18:01:26.789610",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Shipping Port",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "port_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "port_name",
+ "translated_doctype": 1
+}

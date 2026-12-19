@@ -1,0 +1,150 @@
+{
+ "actions": [],
+ "autoname": "field:trbal_name",
+ "creation": "2024-01-22 13:46:52.431826",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "trbal_name",
+  "company",
+  "column_break_erdg",
+  "from_date",
+  "upto_date",
+  "period_code",
+  "column_break_vvbc",
+  "closing_stock_value",
+  "tb_generation_details",
+  "include_provisional",
+  "inactive",
+  "column_break_iwby",
+  "trial_bal_details_section",
+  "trial_bal_detail"
+ ],
+ "fields": [
+  {
+   "fieldname": "trbal_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Trbal Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_erdg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "From Date"
+  },
+  {
+   "fieldname": "upto_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Upto Date"
+  },
+  {
+   "fieldname": "period_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Period Code"
+  },
+  {
+   "fieldname": "column_break_vvbc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "closing_stock_value",
+   "fieldtype": "Data",
+   "label": "Closing Stock Value"
+  },
+  {
+   "fieldname": "tb_generation_details",
+   "fieldtype": "Data",
+   "label": "TB Generation Details"
+  },
+  {
+   "default": "0",
+   "fieldname": "include_provisional",
+   "fieldtype": "Check",
+   "label": "Include Provisional"
+  },
+  {
+   "default": "0",
+   "fieldname": "inactive",
+   "fieldtype": "Check",
+   "label": "Inactive"
+  },
+  {
+   "fieldname": "column_break_iwby",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "trial_bal_details_section",
+   "fieldtype": "Section Break",
+   "label": "Trial Bal Detail Section"
+  },
+  {
+   "fieldname": "trial_bal_detail",
+   "fieldtype": "Table",
+   "label": "Trial Bal Details",
+   "options": "Hns Trial Balance Detail"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:14.699540",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Trial Balance",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "trbal_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "trbal_name"
+}

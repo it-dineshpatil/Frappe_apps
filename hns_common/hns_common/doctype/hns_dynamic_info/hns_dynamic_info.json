@@ -1,0 +1,109 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-25 18:08:42.787297",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_xavb",
+  "hns_ref_doc",
+  "hns_ref_date",
+  "field_1",
+  "field_2",
+  "field_3",
+  "field_4",
+  "field_5",
+  "field_6",
+  "field_7",
+  "field_8",
+  "field_9"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_xavb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "columns": 3,
+   "fieldname": "field_1",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 1"
+  },
+  {
+   "fieldname": "hns_ref_doc",
+   "fieldtype": "Data",
+   "in_preview": 1,
+   "is_virtual": 1,
+   "label": "Reference Doc",
+   "options": "hns_ref_doctype"
+  },
+  {
+   "fieldname": "field_2",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 2"
+  },
+  {
+   "fieldname": "field_3",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 3"
+  },
+  {
+   "fieldname": "field_4",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 4"
+  },
+  {
+   "fieldname": "field_5",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 5"
+  },
+  {
+   "fieldname": "field_6",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 6"
+  },
+  {
+   "fieldname": "field_7",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 7"
+  },
+  {
+   "fieldname": "field_8",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 8"
+  },
+  {
+   "fieldname": "field_9",
+   "fieldtype": "Data",
+   "is_virtual": 1,
+   "label": "Field 9"
+  },
+  {
+   "fieldname": "hns_ref_date",
+   "fieldtype": "Date",
+   "is_virtual": 1,
+   "label": "Doc Date"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-07-29 11:12:04.330530",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Dynamic Info",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

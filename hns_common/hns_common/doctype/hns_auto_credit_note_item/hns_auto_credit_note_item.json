@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-10-14 15:48:11.046045",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "invoice_date",
+  "invoice_no",
+  "bill_no",
+  "bill_date",
+  "rounded_total",
+  "gst_amount",
+  "taxable_value",
+  "creditnote_amount",
+  "days"
+ ],
+ "fields": [
+  {
+   "fieldname": "invoice_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Invoice Date"
+  },
+  {
+   "fieldname": "invoice_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Invoice No",
+   "length": 50
+  },
+  {
+   "fieldname": "bill_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bill No",
+   "length": 50
+  },
+  {
+   "fieldname": "bill_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Bill Date"
+  },
+  {
+   "fieldname": "rounded_total",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rounded Total"
+  },
+  {
+   "fieldname": "gst_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Gst Amount"
+  },
+  {
+   "fieldname": "taxable_value",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Taxable Value"
+  },
+  {
+   "fieldname": "creditnote_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "CreditNote Amount"
+  },
+  {
+   "fieldname": "days",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Days"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-05-04 16:20:02.305522",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Auto Credit Note Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

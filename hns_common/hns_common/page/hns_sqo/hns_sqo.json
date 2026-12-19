@@ -1,0 +1,23 @@
+{
+ "content": null,
+ "creation": "2025-08-14 11:57:58.291305",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-14 11:57:58.291305",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "hns-sqo",
+ "owner": "Administrator",
+ "page_name": "hns-sqo",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Hns Supplier Quotation Comparison"
+}

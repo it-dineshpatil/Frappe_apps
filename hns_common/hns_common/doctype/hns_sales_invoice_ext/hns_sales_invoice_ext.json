@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:Sales Invoice-{ref_voucher}",
+ "creation": "2025-11-04 15:31:27.190925",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ref_voucher",
+  "micro_dimensions_section",
+  "custom_hns_dim_account",
+  "custom_hns_dim_employee",
+  "custom_hns_dim_department",
+  "column_break_2edn",
+  "custom_hns_dim_vehicle",
+  "custom_hns_dim_premise"
+ ],
+ "fields": [
+  {
+   "fieldname": "micro_dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Micro Dimensions"
+  },
+  {
+   "fieldname": "custom_hns_dim_account",
+   "fieldtype": "Link",
+   "label": "Account Hns Dimension",
+   "options": "Hns Dim Account Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_employee",
+   "fieldtype": "Link",
+   "label": "Employee Hns Dimension",
+   "options": "Hns Dim Employee Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_department",
+   "fieldtype": "Link",
+   "label": "Department Hns Dimension",
+   "options": "Hns Dim Department Master"
+  },
+  {
+   "fieldname": "column_break_2edn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "custom_hns_dim_vehicle",
+   "fieldtype": "Link",
+   "label": "Vehicle Hns Dimension",
+   "options": "Hns Dim Vehicle Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_premise",
+   "fieldtype": "Link",
+   "label": "Premise Hns Dimension",
+   "options": "Hns Dim Premise Master"
+  },
+  {
+   "fieldname": "ref_voucher",
+   "fieldtype": "Data",
+   "label": "Voucher",
+   "read_only": 1,
+   "set_only_once": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-24 10:42:19.498320",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Sales Invoice Ext",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

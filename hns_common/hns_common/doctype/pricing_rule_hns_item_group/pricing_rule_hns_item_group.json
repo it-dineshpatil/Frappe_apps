@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "creation": "2024-10-19 16:04:38.870099",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "hns_item_group",
+  "uom",
+  "group_name"
+ ],
+ "fields": [
+  {
+   "depends_on": "eval:parent.apply_on == 'Item Code'",
+   "fieldname": "hns_item_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Hns Item Group",
+   "options": "Hns Item Group",
+   "search_index": 1
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "UOM",
+   "options": "UOM"
+  },
+  {
+   "fetch_from": "hns_item_group.group_name",
+   "fieldname": "group_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "is_virtual": 1,
+   "label": "Group Name"
+  }
+ ],
+ "grid_page_length": 50,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-04-14 16:28:42.648311",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Pricing Rule Hns Item Group",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

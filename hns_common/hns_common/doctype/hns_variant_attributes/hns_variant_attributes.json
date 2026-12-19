@@ -1,0 +1,168 @@
+{
+ "actions": [],
+ "creation": "2026-03-30 16:06:04.221744",
+ "default_view": "List",
+ "doctype": "DocType",
+ "document_type": "Other",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "attribute",
+  "attribute_value",
+  "field_type",
+  "option",
+  "filter",
+  "short_field",
+  "item_field",
+  "column_break_czvr",
+  "from_range",
+  "to_range",
+  "increment",
+  "prefix",
+  "sufix",
+  "depends_on",
+  "column_break_pqti",
+  "mandatory",
+  "column_break",
+  "with_space",
+  "count",
+  "construction"
+ ],
+ "fields": [
+  {
+   "fieldname": "attribute",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Attribute"
+  },
+  {
+   "fieldname": "attribute_value",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Attribute value"
+  },
+  {
+   "fieldname": "field_type",
+   "fieldtype": "Select",
+   "label": "Field Type",
+   "options": "Data\nLink\nSelect\nFloat\nInt"
+  },
+  {
+   "depends_on": "eval: doc.field_type===\"Link\" || doc.field_type===\"Select\"",
+   "description": "For Select: newline-separated choices; for Link: the target DocType name (e.g. Quality Master).",
+   "fieldname": "option",
+   "fieldtype": "Small Text",
+   "label": "option"
+  },
+  {
+   "depends_on": "eval: doc.field_type===\"Link\"",
+   "description": "JSON filter to restrict Link results \u2014 e.g. {\"docfield\": \"fieldname\", \"docfield\": \"fieldname\"} or array format [[\"field\",\"=\",\"value\"]].",
+   "fieldname": "filter",
+   "fieldtype": "Small Text",
+   "label": "Filter"
+  },
+  {
+   "description": "Fieldname in the linked DocType whose value replaces {Attribute} in Item Name series (e.g. item_name).",
+   "fieldname": "item_field",
+   "fieldtype": "Data",
+   "ignore_user_permissions": 1,
+   "label": "Item Field"
+  },
+  {
+   "fieldname": "column_break_czvr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "column_break",
+   "fieldtype": "Check",
+   "label": "Column Break"
+  },
+  {
+   "depends_on": "eval: doc.field_type===\"Int\"",
+   "fieldname": "from_range",
+   "fieldtype": "Float",
+   "label": "From Range"
+  },
+  {
+   "depends_on": "eval: doc.field_type===\"Int\"",
+   "fieldname": "to_range",
+   "fieldtype": "Float",
+   "label": "To Range"
+  },
+  {
+   "depends_on": "eval: doc.field_type===\"Int\"",
+   "fieldname": "increment",
+   "fieldtype": "Float",
+   "label": "Increment",
+   "mandatory_depends_on": "eval: doc.from_range || doc.to_range"
+  },
+  {
+   "fieldname": "prefix",
+   "fieldtype": "Data",
+   "label": "Prefix"
+  },
+  {
+   "fieldname": "sufix",
+   "fieldtype": "Data",
+   "label": "Sufix"
+  },
+  {
+   "description": "Attribute name that, when filled, makes this field read-only (used to auto-lock derived fields).",
+   "fieldname": "depends_on",
+   "fieldtype": "Small Text",
+   "label": "Depends On"
+  },
+  {
+   "depends_on": "eval: doc.field_type===\"Link\"",
+   "description": "Fieldname in the linked DocType whose value replaces {Attribute} in Item Code / Short ID series (e.g. description).",
+   "fieldname": "short_field",
+   "fieldtype": "Data",
+   "label": "Short Field"
+  },
+  {
+   "default": "1",
+   "fieldname": "with_space",
+   "fieldtype": "Check",
+   "label": "With Space"
+  },
+  {
+   "default": "0",
+   "description": "You must be add this attribute to Item Series.",
+   "fieldname": "mandatory",
+   "fieldtype": "Check",
+   "label": "Mandatory"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:!doc.construction",
+   "fieldname": "count",
+   "fieldtype": "Check",
+   "label": "Count"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:!doc.count",
+   "fieldname": "construction",
+   "fieldtype": "Check",
+   "label": "Construction"
+  },
+  {
+   "fieldname": "column_break_pqti",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-05-23 13:33:53.552489",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Variant Attributes",
+ "owner": "hardnsoft.yash@gmail.com",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "hash",
+ "creation": "2024-07-29 17:16:27.497779",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_intercompany_transfer",
+  "website",
+  "api_key",
+  "api_secret",
+  "from_company",
+  "to_company",
+  "sort_name",
+  "company"
+ ],
+ "fields": [
+  {
+   "default": "0",
+   "fieldname": "is_intercompany_transfer",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is Intercompany Transfer"
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval:doc.is_intercompany_transfer == 1",
+   "fieldname": "from_company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "From Company",
+   "mandatory_depends_on": "eval:doc.is_intercompany_transfer == 1",
+   "options": "Company"
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval:doc.is_intercompany_transfer == 1",
+   "fieldname": "to_company",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "To Company",
+   "mandatory_depends_on": "eval:doc.is_intercompany_transfer == 1",
+   "options": "Company"
+  },
+  {
+   "columns": 1,
+   "depends_on": "eval:doc.is_intercompany_transfer == 0",
+   "fieldname": "website",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Website",
+   "mandatory_depends_on": "eval:doc.is_intercompany_transfer == 0"
+  },
+  {
+   "depends_on": "eval:doc.is_intercompany_transfer == 0",
+   "fieldname": "api_key",
+   "fieldtype": "Data",
+   "label": "API Key",
+   "mandatory_depends_on": "eval:doc.is_intercompany_transfer == 0"
+  },
+  {
+   "depends_on": "eval:doc.is_intercompany_transfer == 0",
+   "fieldname": "api_secret",
+   "fieldtype": "Data",
+   "label": "API Secret",
+   "mandatory_depends_on": "eval:doc.is_intercompany_transfer == 0"
+  },
+  {
+   "fieldname": "sort_name",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Sort Name"
+  },
+  {
+   "depends_on": "eval:doc.is_intercompany_transfer == 0",
+   "fieldname": "company",
+   "fieldtype": "Data",
+   "label": "Company",
+   "mandatory_depends_on": "eval:doc.is_intercompany_transfer == 0"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-27 16:35:47.319531",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Data Transfer Setting",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "sort_name"
+}

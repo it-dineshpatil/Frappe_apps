@@ -1,0 +1,119 @@
+{
+ "actions": [],
+ "creation": "2024-07-09 13:41:15.005807",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "account",
+  "mode_of_payment",
+  "column_break_ysqt",
+  "payment_type",
+  "from_date",
+  "to_date",
+  "reference_no_less_then_three",
+  "btnok",
+  "section_break_q5zx",
+  "items"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "default": "Today",
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "label": "From Date"
+  },
+  {
+   "default": "Today",
+   "fieldname": "to_date",
+   "fieldtype": "Date",
+   "label": "To Date",
+   "options": "Today"
+  },
+  {
+   "fieldname": "btnok",
+   "fieldtype": "Button",
+   "label": "Ok"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Payment Detail",
+   "options": "Hns Payment Updation Detail"
+  },
+  {
+   "fieldname": "section_break_q5zx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "label": "Bank Account",
+   "link_filters": "[[\"Account\",\"account_type\",\"=\",\"Bank\"]]",
+   "options": "Account"
+  },
+  {
+   "fieldname": "column_break_ysqt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode_of_payment",
+   "fieldtype": "Link",
+   "label": "Mode Of Payment",
+   "options": "Mode of Payment"
+  },
+  {
+   "fieldname": "payment_type",
+   "fieldtype": "Select",
+   "label": "Payment Type",
+   "options": "Receive\nPay"
+  },
+  {
+   "default": "0",
+   "fieldname": "reference_no_less_then_three",
+   "fieldtype": "Check",
+   "label": "Reference No Less Then Three"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-08-05 14:33:41.138221",
+ "modified_by": "hns.isha@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Payment Updation",
+ "owner": "hns.kajal@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

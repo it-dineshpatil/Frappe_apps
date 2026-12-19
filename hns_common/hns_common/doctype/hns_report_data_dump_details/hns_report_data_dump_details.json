@@ -1,0 +1,169 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-04-27 14:18:25.053269",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sort_order",
+  "group",
+  "subgroup",
+  "column_break_xamf",
+  "date1",
+  "date_2",
+  "date_3",
+  "column_break_ckjx",
+  "ref1",
+  "ref2",
+  "ref3",
+  "column_break_hwkn",
+  "rmk1",
+  "rmk2",
+  "rmk3",
+  "column_break_bjli",
+  "val1",
+  "val2",
+  "val3",
+  "val4",
+  "val5",
+  "column_break_azgh",
+  "note1"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "sort_order",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sort Order"
+  },
+  {
+   "fieldname": "group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Group"
+  },
+  {
+   "fieldname": "subgroup",
+   "fieldtype": "Data",
+   "label": "SubGroup"
+  },
+  {
+   "fieldname": "column_break_xamf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "date1",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date1"
+  },
+  {
+   "fieldname": "date_2",
+   "fieldtype": "Date",
+   "label": "Date 2"
+  },
+  {
+   "fieldname": "date_3",
+   "fieldtype": "Date",
+   "label": "Date 3"
+  },
+  {
+   "fieldname": "column_break_ckjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ref1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ref1"
+  },
+  {
+   "fieldname": "ref2",
+   "fieldtype": "Data",
+   "label": "Ref2"
+  },
+  {
+   "fieldname": "ref3",
+   "fieldtype": "Data",
+   "label": "Ref3"
+  },
+  {
+   "fieldname": "column_break_hwkn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "rmk1",
+   "fieldtype": "Data",
+   "label": "Rmk1"
+  },
+  {
+   "fieldname": "rmk2",
+   "fieldtype": "Data",
+   "label": "Rmk2"
+  },
+  {
+   "fieldname": "rmk3",
+   "fieldtype": "Data",
+   "label": "Rmk3"
+  },
+  {
+   "fieldname": "column_break_bjli",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "val1",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Val1"
+  },
+  {
+   "columns": 1,
+   "fieldname": "val2",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Val2"
+  },
+  {
+   "fieldname": "val3",
+   "fieldtype": "Float",
+   "label": "Val3"
+  },
+  {
+   "fieldname": "val4",
+   "fieldtype": "Float",
+   "label": "Val4"
+  },
+  {
+   "fieldname": "val5",
+   "fieldtype": "Float",
+   "label": "Val5"
+  },
+  {
+   "fieldname": "column_break_azgh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "note1",
+   "fieldtype": "Long Text",
+   "label": "Note1"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-04-27 15:32:52.819834",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Report Data Dump Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

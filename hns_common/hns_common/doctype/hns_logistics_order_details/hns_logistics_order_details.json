@@ -1,0 +1,54 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-23 12:37:23.819088",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_h8vr",
+  "dp_no",
+  "qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_h8vr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "dp_no",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Delivery Plan No",
+   "link_filters": "[[\"Hns Delivery Plan\",\"docstatus\",\"=\",\"1\"],[\"Hns Delivery Plan\",\"plan_status\",\"=\",\"F\"]]",
+   "options": "Hns Delivery Plan",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "dp_no.total_qty",
+   "fetch_if_empty": 1,
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Quantity",
+   "read_only": 1,
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-02-24 11:50:42.604970",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Logistics Order Details",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

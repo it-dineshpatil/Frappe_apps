@@ -1,0 +1,159 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-10 15:55:17.610570",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ref_doctype",
+  "ref_docname",
+  "print_format",
+  "printer_name",
+  "local_api",
+  "pdf_url",
+  "orientation",
+  "column_break_qzbd",
+  "status",
+  "file_docname",
+  "printer_port",
+  "server_ip",
+  "port",
+  "print_copys",
+  "device_name",
+  "section_break_9zxx",
+  "error"
+ ],
+ "fields": [
+  {
+   "fieldname": "printer_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Printer Name"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Queued\nPrinted\nError",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ref DocType",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "ref_docname",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Ref DocName",
+   "options": "ref_doctype",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qzbd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "error",
+   "fieldtype": "Code",
+   "label": "Error"
+  },
+  {
+   "fieldname": "pdf_url",
+   "fieldtype": "Data",
+   "label": "URL",
+   "length": 500,
+   "read_only": 1
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Print Format",
+   "options": "Print Format"
+  },
+  {
+   "fieldname": "file_docname",
+   "fieldtype": "Data",
+   "label": "File DocName",
+   "read_only": 1
+  },
+  {
+   "fieldname": "printer_port",
+   "fieldtype": "Data",
+   "label": "Printer Port",
+   "read_only": 1
+  },
+  {
+   "fieldname": "port",
+   "fieldtype": "Data",
+   "label": "Port",
+   "read_only": 1
+  },
+  {
+   "fieldname": "server_ip",
+   "fieldtype": "Data",
+   "label": "Server IP",
+   "read_only": 1
+  },
+  {
+   "fieldname": "device_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Device Name"
+  },
+  {
+   "fieldname": "section_break_9zxx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "print_copys",
+   "fieldtype": "Int",
+   "label": "Print Copys"
+  },
+  {
+   "fieldname": "local_api",
+   "fieldtype": "Data",
+   "label": "Local API"
+  },
+  {
+   "fieldname": "orientation",
+   "fieldtype": "Data",
+   "label": "orientation"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-20 11:46:09.283529",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Printer Job",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

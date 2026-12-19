@@ -1,0 +1,71 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-09-09 13:08:21.063694",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ulxr",
+  "favicon",
+  "shortname",
+  "url",
+  "column_break1",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ulxr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "bold": 1,
+   "columns": 2,
+   "fieldname": "shortname",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "label": "Shortname",
+   "reqd": 1
+  },
+  {
+   "columns": 3,
+   "fieldname": "url",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "URL",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "favicon",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "label": "Favicon",
+   "options": "Google\nAmazon\nFlipkart\nJustDial\nIndiaMart"
+  },
+  {
+   "fieldname": "column_break1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 3,
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-09-30 10:17:55.873282",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Global Web Search Item",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

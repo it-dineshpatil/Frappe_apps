@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:layout_name",
+ "creation": "2025-07-08 13:40:14.909429",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reference_doctype",
+  "output_name",
+  "output_type",
+  "column_break_ivxl",
+  "layout_name",
+  "jrxml_filename",
+  "output_filename",
+  "disable",
+  "section_break_clzg",
+  "sql_query"
+ ],
+ "fields": [
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Doctype",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "layout_name",
+   "fieldtype": "Data",
+   "label": "Layout Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "sql_query",
+   "fieldtype": "Code",
+   "label": "SQL Query",
+   "reqd": 1
+  },
+  {
+   "fieldname": "output_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Output Name",
+   "reqd": 1
+  },
+  {
+   "default": "PDF",
+   "fieldname": "output_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Output Type",
+   "options": "PDF",
+   "reqd": 1
+  },
+  {
+   "fieldname": "jrxml_filename",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "JRXML Filename"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "output_filename",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Output Filename",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ivxl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_clzg",
+   "fieldtype": "Section Break"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-10 13:38:15.886151",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Layout Choice",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

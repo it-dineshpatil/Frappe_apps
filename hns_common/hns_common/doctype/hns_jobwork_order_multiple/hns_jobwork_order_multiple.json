@@ -1,0 +1,464 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2023-05-11 17:23:04.097177",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "naming_series",
+  "supplier",
+  "supplier_name",
+  "column_break_e1ocl",
+  "order_date",
+  "schedule_date",
+  "supplier_warehouse",
+  "column_break_ilaqh",
+  "purchase_order_series",
+  "subcontracting_order_series",
+  "amended_from",
+  "accounting_dimensions_section",
+  "cost_center",
+  "column_break_rmwl",
+  "project",
+  "item_section_section",
+  "service_item",
+  "service_itemname",
+  "column_break_3bkza",
+  "job_quantity",
+  "job_rate",
+  "column_break_gigpz",
+  "finish_item",
+  "finish_itemname",
+  "column_break_hx6yz",
+  "warehouse",
+  "default_bom",
+  "create_bom",
+  "add_item",
+  "section_break_xxvkk",
+  "raw_materials",
+  "section_break_ivixn",
+  "tot_qty",
+  "column_break_flzra",
+  "total_amount",
+  "jobwork_order_multiple_items_section",
+  "items",
+  "section_break_erpi0",
+  "tot_iqty",
+  "column_break_qocus",
+  "total_iamount",
+  "tab_2_tab",
+  "supplier_address",
+  "address_display",
+  "supplier_gstin",
+  "gst_category",
+  "contact_person",
+  "contact_display",
+  "contact_mobile",
+  "contact_email",
+  "column_break_vinr",
+  "shipping_address",
+  "shipping_address_display",
+  "billing_address",
+  "billing_address_display",
+  "company_gstin",
+  "place_of_supply"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Naming Series",
+   "options": "JobOrdM.-.{supplier}.-"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Supplier",
+   "options": "Supplier",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "supplier.supplier_name",
+   "fieldname": "supplier_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Supplier Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_e1ocl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "order_date",
+   "fieldtype": "Date",
+   "label": "Order Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "schedule_date",
+   "fieldtype": "Date",
+   "label": "Required By",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_ilaqh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "supplier_warehouse",
+   "fieldtype": "Link",
+   "label": "Supplier Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fieldname": "purchase_order_series",
+   "fieldtype": "Select",
+   "label": "Purchase Order Series",
+   "reqd": 1
+  },
+  {
+   "fieldname": "subcontracting_order_series",
+   "fieldtype": "Select",
+   "label": " Subcontracting Order Series",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_section_section",
+   "fieldtype": "Section Break",
+   "label": "Item Section"
+  },
+  {
+   "fieldname": "service_item",
+   "fieldtype": "Link",
+   "label": "Service Item",
+   "options": "Item"
+  },
+  {
+   "fetch_from": "service_item.item_name",
+   "fieldname": "service_itemname",
+   "fieldtype": "Data",
+   "label": "Service ItemName",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_3bkza",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "job_quantity",
+   "fieldtype": "Float",
+   "label": "Job Quantity"
+  },
+  {
+   "fieldname": "job_rate",
+   "fieldtype": "Currency",
+   "label": "Job Rate"
+  },
+  {
+   "fieldname": "column_break_gigpz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "finish_item",
+   "fieldtype": "Link",
+   "label": "Finish Item",
+   "options": "Item"
+  },
+  {
+   "fetch_from": "finish_item.item_name",
+   "fieldname": "finish_itemname",
+   "fieldtype": "Data",
+   "label": "Finish ItemName",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_hx6yz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "finish_item.default_bom",
+   "fieldname": "default_bom",
+   "fieldtype": "Link",
+   "ignore_user_permissions": 1,
+   "label": "Default BOM",
+   "options": "BOM"
+  },
+  {
+   "bold": 1,
+   "fieldname": "create_bom",
+   "fieldtype": "Button",
+   "label": "Create BOM"
+  },
+  {
+   "bold": 1,
+   "fieldname": "add_item",
+   "fieldtype": "Button",
+   "label": "Add Item"
+  },
+  {
+   "fieldname": "section_break_xxvkk",
+   "fieldtype": "Section Break",
+   "label": "Row Materials"
+  },
+  {
+   "fieldname": "raw_materials",
+   "fieldtype": "Table",
+   "options": "Hns JobWork Order Multiple Detail"
+  },
+  {
+   "fieldname": "section_break_ivixn",
+   "fieldtype": "Section Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "tot_qty",
+   "fieldtype": "Float",
+   "label": "Total Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_flzra",
+   "fieldtype": "Column Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_amount",
+   "fieldtype": "Float",
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "jobwork_order_multiple_items_section",
+   "fieldtype": "Section Break",
+   "label": "JobWork Order Multiple Items"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "options": "Hns JobWork Order Multiple Items"
+  },
+  {
+   "fieldname": "section_break_erpi0",
+   "fieldtype": "Section Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "tot_iqty",
+   "fieldtype": "Float",
+   "label": "Total Quantity",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_qocus",
+   "fieldtype": "Column Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "total_iamount",
+   "fieldtype": "Float",
+   "label": "Total Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns JobWork Order Multiple",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "accounting_dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Accounting Dimensions"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "fieldname": "column_break_rmwl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "tab_2_tab",
+   "fieldtype": "Tab Break",
+   "label": "Address and Contact"
+  },
+  {
+   "fieldname": "supplier_address",
+   "fieldtype": "Link",
+   "label": "Job Worker Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "address_display",
+   "fieldtype": "Small Text",
+   "label": "Job Worker Address Details",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "supplier_address.gstin",
+   "fieldname": "supplier_gstin",
+   "fieldtype": "Data",
+   "label": "Job Worker GSTIN",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "supplier_address.gst_category",
+   "fieldname": "gst_category",
+   "fieldtype": "Data",
+   "label": "GST Category"
+  },
+  {
+   "fieldname": "contact_person",
+   "fieldtype": "Link",
+   "label": "Job Worker Contact",
+   "options": "Contact"
+  },
+  {
+   "fieldname": "contact_display",
+   "fieldtype": "Small Text",
+   "label": "Contact Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contact_mobile",
+   "fieldtype": "Small Text",
+   "label": "Contact Mobile No",
+   "read_only": 1
+  },
+  {
+   "fieldname": "contact_email",
+   "fieldtype": "Small Text",
+   "label": "Contact Email"
+  },
+  {
+   "fieldname": "column_break_vinr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shipping_address",
+   "fieldtype": "Link",
+   "label": "Company Shipping Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "shipping_address_display",
+   "fieldtype": "Small Text",
+   "label": "Shipping Address Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_address",
+   "fieldtype": "Link",
+   "label": "Company Billing Address",
+   "options": "Address"
+  },
+  {
+   "fieldname": "billing_address_display",
+   "fieldtype": "Small Text",
+   "label": "Billing Address Details",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "billing_address.gstin",
+   "fieldname": "company_gstin",
+   "fieldtype": "Data",
+   "label": "Company GSTIN",
+   "read_only": 1
+  },
+  {
+   "fieldname": "place_of_supply",
+   "fieldtype": "Autocomplete",
+   "label": "Destination of Supply",
+   "options": "01-Jammu and Kashmir\n02-Himachal Pradesh\n03-Punjab\n04-Chandigarh\n05-Uttarakhand\n06-Haryana\n07-Delhi\n08-Rajasthan\n09-Uttar Pradesh\n10-Bihar\n11-Sikkim\n12-Arunachal Pradesh\n13-Nagaland\n14-Manipur\n15-Mizoram\n16-Tripura\n17-Meghalaya\n18-Assam\n19-West Bengal\n20-Jharkhand\n21-Odisha\n22-Chhattisgarh\n23-Madhya Pradesh\n24-Gujarat\n26-Dadra and Nagar Haveli and Daman and Diu\n27-Maharashtra\n29-Karnataka\n30-Goa\n31-Lakshadweep Islands\n32-Kerala\n33-Tamil Nadu\n34-Puducherry\n35-Andaman and Nicobar Islands\n36-Telangana\n37-Andhra Pradesh\n38-Ladakh\n96-Other Countries\n97-Other Territory"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "remember_last_selected_value": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "group": "Purchase",
+   "link_doctype": "Purchase Order",
+   "link_fieldname": "custom_job_work_order_no"
+  },
+  {
+   "group": "Subcontracting",
+   "link_doctype": "Subcontracting Order",
+   "link_fieldname": "custom_job_work_order_no"
+  }
+ ],
+ "modified": "2024-10-24 11:43:20.690215",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns JobWork Order Multiple",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

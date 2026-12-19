@@ -1,0 +1,60 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-25 15:46:16.877967",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "warehouse",
+  "min_stock_day",
+  "min_stock_qty",
+  "max_stock_qty",
+  "non_moving_day"
+ ],
+ "fields": [
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "min_stock_day",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Minimum Stock Day"
+  },
+  {
+   "fieldname": "min_stock_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Minimum Stock Qty"
+  },
+  {
+   "fieldname": "max_stock_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Maximum Stock Qty"
+  },
+  {
+   "fieldname": "non_moving_day",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Non Moving Day"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-10-25 15:49:18.713068",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Item Warehouse",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

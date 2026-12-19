@@ -1,0 +1,59 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"-9MtL4z4nV\",\"type\":\"card\",\"data\":{\"card_name\":\"Hns Ask Gemini Report\",\"col\":4}}]",
+ "creation": "2026-12-05 18:32:04.787932",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Hns Ask Gemini Report",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns Ask Gemini Report",
+   "link_count": 2,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns AI Report Prompt",
+   "link_count": 0,
+   "link_to": "Hns AI Report Prompt",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns AI Report Log",
+   "link_count": 0,
+   "link_to": "Hns AI Report Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-07 12:44:19.107978",
+ "modified_by": "Administrator",
+ "module": "Hns Ask Gemini Report",
+ "name": "Hns Ask Gemini Report",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 60.0,
+ "shortcuts": [],
+ "title": "Hns Ask Gemini Report"
+}

@@ -1,0 +1,201 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:broadcast_title",
+ "creation": "2026-07-01 13:21:32.150055",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "broadcast_title",
+  "recipient_configuration_section",
+  "communication_mode",
+  "base_doctype",
+  "email_ids",
+  "mobile_numbers",
+  "column_break_tkmd",
+  "condition_template",
+  "condition",
+  "total_recipients",
+  "send",
+  "send_whatsapp",
+  "section_break_ugyc",
+  "subject",
+  "body_message",
+  "footer",
+  "column_break_egmg",
+  "message_template",
+  "attachment",
+  "sender_configuration"
+ ],
+ "fields": [
+  {
+   "fieldname": "recipient_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "Recipient Configuration"
+  },
+  {
+   "fieldname": "communication_mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Communication Mode",
+   "options": "E-mail\nWhatsApp",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "base_doctype",
+   "fieldtype": "Link",
+   "label": "Base Doctype",
+   "link_filters": "[[\"DocType\",\"name\",\"in\",[\"Customer\",\"Contact\",\"Supplier\"]]]",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.communication_mode==\"E-mail\"",
+   "fieldname": "email_ids",
+   "fieldtype": "Long Text",
+   "label": "Email IDs",
+   "max_height": "200px"
+  },
+  {
+   "fieldname": "column_break_tkmd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "condition_template",
+   "fieldtype": "Link",
+   "label": "Condition Template",
+   "link_filters": "[[\"HNS Broadcast Multi Master\",\"mode\",\"=\",\"Condition Template Master\"]]",
+   "options": "HNS Broadcast Multi Master"
+  },
+  {
+   "fetch_from": "condition_template.where_condition",
+   "fetch_if_empty": 1,
+   "fieldname": "condition",
+   "fieldtype": "Code",
+   "label": "Condition",
+   "max_height": "200px",
+   "options": "Python"
+  },
+  {
+   "fieldname": "total_recipients",
+   "fieldtype": "Int",
+   "label": "Total Recipients",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.communication_mode==\"E-mail\"",
+   "fieldname": "send",
+   "fieldtype": "Button",
+   "label": "Send"
+  },
+  {
+   "fieldname": "section_break_ugyc",
+   "fieldtype": "Section Break",
+   "label": "Message Configuration"
+  },
+  {
+   "fetch_from": "message_template.subject",
+   "fetch_if_empty": 1,
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "label": "Subject"
+  },
+  {
+   "fetch_from": "message_template.body",
+   "fetch_if_empty": 1,
+   "fieldname": "body_message",
+   "fieldtype": "Text Editor",
+   "label": "Body Message",
+   "max_height": "250px"
+  },
+  {
+   "fetch_from": "message_template.footer",
+   "fetch_if_empty": 1,
+   "fieldname": "footer",
+   "fieldtype": "Small Text",
+   "label": "Footer",
+   "max_height": "200px"
+  },
+  {
+   "fieldname": "column_break_egmg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_if_empty": 1,
+   "fieldname": "message_template",
+   "fieldtype": "Link",
+   "label": "Message Template",
+   "link_filters": "[[\"HNS Broadcast Multi Master\",\"mode\",\"=\",\"Message Template Master\"]]",
+   "options": "HNS Broadcast Multi Master",
+   "reqd": 1
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "Attachment"
+  },
+  {
+   "depends_on": "eval:doc.communication_mode==\"E-mail\"",
+   "fieldname": "sender_configuration",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sender Configuration",
+   "mandatory_depends_on": "eval:doc.communication_mode==\"E-mail\"",
+   "options": "Email Account"
+  },
+  {
+   "fieldname": "broadcast_title",
+   "fieldtype": "Data",
+   "label": "Broadcast Title",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "depends_on": "eval:doc.communication_mode==\"WhatsApp\"",
+   "fieldname": "mobile_numbers",
+   "fieldtype": "Long Text",
+   "label": "Mobile Number's",
+   "max_height": "200px"
+  },
+  {
+   "depends_on": "eval:doc.communication_mode==\"WhatsApp\" ",
+   "fieldname": "send_whatsapp",
+   "fieldtype": "Button",
+   "label": "Send Whatsapp"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-10-17 14:39:27.915719",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "HNS Broadcast Hub",
+ "naming_rule": "By fieldname",
+ "owner": "hns.yuvraj@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "broadcast_title",
+ "track_changes": 1,
+ "track_seen": 1
+}

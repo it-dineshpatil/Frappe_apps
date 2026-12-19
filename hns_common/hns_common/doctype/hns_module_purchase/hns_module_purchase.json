@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-03-13 12:12:49.121615",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "module",
+  "start_date",
+  "end_date",
+  "nos",
+  "column_break_zeop",
+  "add",
+  "edit",
+  "delete",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "module",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Module",
+   "options": "\nM.Fieldvisit\nm.Collection\nm.Task\nm.Support\nm.ESS\nm.GatePass\nm.Visitor\nm.YarnTexturizer\nm.Design"
+  },
+  {
+   "fieldname": "start_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Start Date"
+  },
+  {
+   "fieldname": "end_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "End Date"
+  },
+  {
+   "fieldname": "nos",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Nos"
+  },
+  {
+   "fieldname": "column_break_zeop",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description"
+  },
+  {
+   "fieldname": "add",
+   "fieldtype": "Button",
+   "in_list_view": 1,
+   "label": "Add"
+  },
+  {
+   "fieldname": "delete",
+   "fieldtype": "Button",
+   "in_list_view": 1,
+   "label": "Delete"
+  },
+  {
+   "fieldname": "edit",
+   "fieldtype": "Button",
+   "in_list_view": 1,
+   "label": "Edit"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-09-10 10:58:13.964959",
+ "modified_by": "hns.jagruti@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Module Purchase",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

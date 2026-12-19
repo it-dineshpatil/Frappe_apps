@@ -1,0 +1,78 @@
+<div class="node-card card cursor-pointer node-type-{%= frappe.scrub(doctype) %}" id="{%= id %}" data-parent="{%= parent %}" data-doctype="{%= doctype %}" >
+	<div class="node-meta d-flex flex-row">
+		{% if image %}
+			<div class="mr-3">
+				<span class="avatar node-image" title="{{ name }}">
+					<span class="avatar-frame" src={{image}} style="background-image: url('{{ image }}')"></span>
+				</span>
+			</div>
+		{% endif %}
+		<div>
+			<div class="node-name d-flex flex-row justify-content-between align-items-center mb-1">
+				<div><span class="text-muted ellipsis">{{ name }}</span></div>
+				<div class="align-items-right status-node">
+					{% if status == 1 %}
+						<span class ="status-node submitted">
+							Submitted
+						</span>
+					{% else %}
+						{% if status == 0 %}
+							<span class ="status-node draft">
+								Draft
+							</span>
+						{% else %}
+							<span class ="status-node cancelled">
+								Cancelled
+							</span>
+						{% endif %}
+					{% endif %}
+				</div>
+			</div>
+			<div class="node-info d-flex flex-row justify-content-between align-items-center mb-1">
+				<div class="node-title text-muted ellipsis">
+					{% if title %}
+						Customer :{{ title }}<br>
+					{% endif %}
+					{% if total_qty %}
+						Qty :{{ total_qty }}<br>
+					{% endif %}
+					{% if total %}
+						Amount :{{ total }}<br>
+					{% endif %}
+					{% if date %}
+						Date :{{ date }}<br>
+					{% endif %}
+					{% if doctype == "Payment Entry" %}
+						{% if mode_of_payment %}
+							Payment Mode: {{ mode_of_payment }}
+						{% endif %}
+					{% endif %}
+
+					{% if is_mobile %}
+						&nbsp;{{ connections }} <span class="fa fa-level-down"></span>
+					{% else %}
+						{% if connections > 0 %}
+							{% if connections == 1 %}
+								<span class="node-connections" >Record :{{ connections }}<br></span>
+							{% else %}
+								<span class="node-connections">Records :{{ connections }}<br></span>
+							{% endif %}
+						{% endif %}
+					{% endif %}
+					
+				</div>
+			</div>
+			<div>
+				<div class="btn-sm btn-edit-node d-flex align-items-center">
+					<a class="node-edit-icon">
+						<svg class="es-icon es-line icon-xs icon">
+							<use href="#es-line-edit"></use>
+						</svg>
+					</a>
+					<span class="edit-chart-node text-lg ms-1">{{ __("Edit") }}</span>
+				</div>
+			</div>
+			
+		</div>
+	</div>
+</div>

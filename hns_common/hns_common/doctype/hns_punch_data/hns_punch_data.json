@@ -1,0 +1,326 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2023-08-05 11:17:26.458893",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "section_break_xsaxb",
+  "employee_code",
+  "employee_name",
+  "date",
+  "or_date",
+  "time",
+  "or_time",
+  "column_break_5qca8",
+  "log_type",
+  "face_recongnized",
+  "face_id",
+  "mode",
+  "column_break_scd11",
+  "visit_type",
+  "new_party",
+  "party",
+  "new_party_name",
+  "new_lead",
+  "lead",
+  "new_lead_name",
+  "column_break_4qmqu",
+  "call_category",
+  "summary_id",
+  "project",
+  "employee_checkin_id",
+  "image_url",
+  "image",
+  "section_break_ubsga",
+  "meeting_notes",
+  "section_break_v2ycx",
+  "lattitude",
+  "address",
+  "address_google",
+  "column_break_1seos",
+  "longitude",
+  "source",
+  "imei",
+  "virsionno",
+  "device",
+  "otherinfo",
+  "section_break_fdhn0",
+  "location"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "naming_series"
+  },
+  {
+   "fieldname": "section_break_xsaxb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "employee_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Employee Code",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "employee_code.employee_name",
+   "fetch_if_empty": 1,
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "label": "Employee Name"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "time",
+   "fieldtype": "Time",
+   "in_list_view": 1,
+   "label": "Time",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_5qca8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "label": "mode",
+   "options": "Attendance\nField Work"
+  },
+  {
+   "fieldname": "face_recongnized",
+   "fieldtype": "Select",
+   "label": "Face Recongnized",
+   "options": "True\nFalse"
+  },
+  {
+   "depends_on": "eval:doc.face_recongnized == 'True'",
+   "fieldname": "face_id",
+   "fieldtype": "Data",
+   "label": "Face ID"
+  },
+  {
+   "fieldname": "column_break_scd11",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_party",
+   "fieldtype": "Select",
+   "label": "New Party",
+   "options": "True\nFalse"
+  },
+  {
+   "depends_on": "eval:doc.new_party == 'False'",
+   "fieldname": "party",
+   "fieldtype": "Link",
+   "label": "Party",
+   "options": "Customer"
+  },
+  {
+   "depends_on": "eval:doc.new_party == 'True'",
+   "fieldname": "new_party_name",
+   "fieldtype": "Data",
+   "label": "New Party Name"
+  },
+  {
+   "fieldname": "column_break_4qmqu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "call_category",
+   "fieldtype": "Link",
+   "label": "Call Category",
+   "options": "Call Category"
+  },
+  {
+   "fieldname": "image_url",
+   "fieldtype": "Attach Image",
+   "label": "image_url"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Image",
+   "label": "image",
+   "options": "image_url"
+  },
+  {
+   "fieldname": "section_break_ubsga",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "meeting_notes",
+   "fieldtype": "Small Text",
+   "label": "Meeting Notes"
+  },
+  {
+   "fieldname": "section_break_v2ycx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "lattitude",
+   "fieldtype": "Float",
+   "label": "Lattitude"
+  },
+  {
+   "fieldname": "column_break_1seos",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "longitude",
+   "fieldtype": "Float",
+   "label": "Longitude"
+  },
+  {
+   "fieldname": "log_type",
+   "fieldtype": "Select",
+   "label": "Log Type",
+   "options": "IN\nOUT"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Data",
+   "label": "Source"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "imei",
+   "fieldtype": "Data",
+   "label": "IMEI"
+  },
+  {
+   "fieldname": "virsionno",
+   "fieldtype": "Data",
+   "label": "Version No"
+  },
+  {
+   "fieldname": "device",
+   "fieldtype": "Data",
+   "label": "Device"
+  },
+  {
+   "fieldname": "otherinfo",
+   "fieldtype": "Data",
+   "label": "Other Info"
+  },
+  {
+   "fieldname": "address_google",
+   "fieldtype": "Data",
+   "label": "Google Address"
+  },
+  {
+   "fieldname": "or_date",
+   "fieldtype": "Date",
+   "label": "Original Date"
+  },
+  {
+   "fieldname": "or_time",
+   "fieldtype": "Time",
+   "label": "Original Time"
+  },
+  {
+   "fieldname": "section_break_fdhn0",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Geolocation",
+   "label": "location"
+  },
+  {
+   "fieldname": "visit_type",
+   "fieldtype": "Link",
+   "label": "Visit Type",
+   "options": "Visit Type"
+  },
+  {
+   "fieldname": "new_lead",
+   "fieldtype": "Select",
+   "label": "New Lead",
+   "options": "True\nFalse"
+  },
+  {
+   "fieldname": "lead",
+   "fieldtype": "Link",
+   "label": "Lead",
+   "options": "Lead"
+  },
+  {
+   "fieldname": "new_lead_name",
+   "fieldtype": "Data",
+   "label": "New Lead Name"
+  },
+  {
+   "fieldname": "summary_id",
+   "fieldtype": "Link",
+   "label": "Attendance Summary Id",
+   "options": "HNS Attendance Data Summary"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "label": "Project",
+   "options": "Project"
+  },
+  {
+   "fieldname": "employee_checkin_id",
+   "fieldtype": "Link",
+   "label": "Employee CheckIn",
+   "options": "Employee Checkin"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:14.223699",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Punch Data",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

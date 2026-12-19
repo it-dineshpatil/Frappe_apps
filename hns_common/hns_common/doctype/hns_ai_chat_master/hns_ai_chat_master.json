@@ -1,0 +1,93 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:keyword",
+ "creation": "2025-11-10 17:48:42.016362",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "keyword",
+  "period",
+  "column_break_scry",
+  "ai_agent",
+  "user",
+  "userdata",
+  "section_break_mfoy",
+  "query"
+ ],
+ "fields": [
+  {
+   "fieldname": "keyword",
+   "fieldtype": "Data",
+   "label": "Keyword",
+   "unique": 1
+  },
+  {
+   "fieldname": "period",
+   "fieldtype": "Select",
+   "label": "Period",
+   "options": "\nToday\nYesterday\nThis Week\nThis Month\nLast Week\nLast Month\nLast 3 Month\nLast 6 Month\nThis Year\nLast Year"
+  },
+  {
+   "fieldname": "column_break_scry",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ai_agent",
+   "fieldtype": "Link",
+   "label": "AI Agent",
+   "options": "User"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Table MultiSelect",
+   "label": "User",
+   "options": "User Rule"
+  },
+  {
+   "fieldname": "userdata",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "UserData",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_mfoy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "query",
+   "fieldtype": "Code",
+   "label": "Query"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-12 12:22:58.817394",
+ "modified_by": "hardnsoft.yash@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns AI Chat Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

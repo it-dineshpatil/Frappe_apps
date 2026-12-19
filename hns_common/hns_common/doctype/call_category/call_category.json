@@ -1,0 +1,58 @@
+{
+ "actions": [],
+ "autoname": "field:call_category",
+ "creation": "2024-01-11 16:46:17.242122",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "call_category",
+  "visit_type",
+  "desc"
+ ],
+ "fields": [
+  {
+   "fieldname": "call_category",
+   "fieldtype": "Data",
+   "label": "Call Category",
+   "unique": 1
+  },
+  {
+   "fieldname": "visit_type",
+   "fieldtype": "Link",
+   "label": "Visit Type",
+   "options": "Visit Type"
+  },
+  {
+   "fieldname": "desc",
+   "fieldtype": "Data",
+   "label": "Descritpion"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:19.563426",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Call Category",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

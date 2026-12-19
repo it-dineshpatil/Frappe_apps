@@ -1,0 +1,493 @@
+.btn.btn-hns  {
+    background-color: var(--btn-primary);
+    color: var(--neutral);
+    white-space: nowrap;
+    --icon-stroke: currentColor;
+    --icon-fill-bg: var(--btn-primary);
+}
+
+.btn.btn-hns:active, div#driver-popover-item .driver-popover-footer button.btn-hns:active, div#driver-popover-item .driver-popover-footer button.driver-next-btn:active {
+  color: var(--gray-100) !important;
+  background-color: var(--invert-neutral) !important;
+}
+
+@media screen {
+  .print-format {
+    padding: 0.02in !important;
+  }
+
+}
+
+.dt-cell.report-chk  {
+  background-color: lightsalmon;
+}
+
+
+.hns_grp_hdr  {
+  position:absolute;
+  display:block;
+  z-index:1;
+  background:var(--neutral);
+}
+
+.bell {
+  display: inline-block !important;
+  font-size: 25px !important;
+  -webkit-animation: ring 4s .7s ease-in-out infinite !important;
+  -webkit-transform-origin: 50% 4px !important;
+  -moz-animation: ring 4s .7s ease-in-out infinite !important;
+  -moz-transform-origin: 50% 4px !important;
+  animation: ring 4s .7s ease-in-out infinite !important;
+  transform-origin: 50% 4px !important;
+}
+
+/* Group container */
+// .favourite-group {
+//   margin-bottom: 10px;
+// }
+
+.favourite-group .group-title {
+  font-weight: bold;
+  font-size: 14px;
+  background: var(--control-bg);
+  padding: 4px 6px;
+  border-bottom: 1px solid #ddd;
+  margin-top: 6px;
+}
+
+/* Favourite list items */
+.recent-item.favourite-item {
+  margin: auto;
+  padding: 5px;
+  gap: 10px;
+  // border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+  // max-width: 260px; /* limit dropdown width */
+  // white-space: nowrap; /* force one line */
+  // overflow: hidden; /* hide overflow text */
+  // text-overflow: ellipsis; /* show ... when truncated */
+  max-width: none !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: unset !important;
+}
+
+/* Body text */
+.favourite-body {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  width: 350px;
+}
+
+/* Text that gets ellipsis */
+.message.favourite-item {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 350px;
+  color:#222;
+}
+
+/* Action buttons */
+.favourite-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.favourite-item .btn-edit,
+.favourite-item .btn-delete {
+  background: none !important;
+  color: #555 !important;
+  cursor: pointer;
+}
+
+/* Hover styling */
+.favourite-item:hover {
+  font-weight: bold;
+  background-color: #ffe5e5;
+  transition: all 0.2s ease;
+  color: #c00 !important;
+}
+
+.dropdown-menu.favourite-list.dropdown-menu-right {
+  right: -50px !important;
+  min-width: 400px !important;
+}
+
+ul, #myUL {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#myUL {
+  padding: 6px 8px;
+  font-family: var(--font-stack, "Inter", sans-serif);
+  font-size: 13px;
+}
+/* Level 1 — For Masters */
+#myUL > li > .caret {
+  // background-color: #ffe6ec !important;   /* light pink */
+  // color: #b3003b !important;              /* dark pink text */
+  background-color: #d7ebfa !important;  
+  color: #1b29aa !important;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+/* Level 2 — Groups inside Masters */
+#myUL > li > ul.nested > li > .caret {
+  background-color: #e6ffe6 !important;   /* light green */
+  color: #006600 !important;              /* dark green text */
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+
+.favourite-group {
+  margin: 4px 0;
+  border-radius: 6px;
+  background: #fafafa;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+
+.caret {
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  color: #222;
+  padding: 6px 10px;
+  background: #f4f5f7;
+  border-bottom: 1px solid #e4e5e7;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.caret {
+  background: #f7dede;
+  color: #fa0909;
+}
+
+.caret::before {
+  content: "\25B6"; /* right arrow */
+  color: #666;
+  display: inline-block;
+  margin-right: 8px;
+  transition: transform 0.2s ease;
+}
+
+.caret-down::before {
+  transform: rotate(90deg); /* down arrow */
+}
+
+
+.nested {
+  display: none;
+  padding-left: 18px;
+  background: #fff;
+  border-left: 2px solid #e0e0e0;
+}
+
+.active {
+  display: block;
+}
+
+
+.recent-item.favourite-item:hover {
+  background: #eef4ff;
+  color: #0054a6;
+  font-weight: 600;
+}
+
+
+.favourite-item .btn-edit i,
+.favourite-item .btn-delete i {
+  color: #777;
+  font-size: 13px;
+  transition: color 0.2s ease;
+}
+
+.favourite-item .btn-edit i:hover {
+  color: #007aff;
+}
+
+.favourite-item .btn-delete i:hover {
+  color: #ff4d4f;
+}
+// Hns Html Item Table CSS 
+
+.columns-list { max-height:400px; overflow:auto; }
+.column-row {
+  padding:6px;
+  border:1px solid #eee;
+  border-radius:6px;
+  margin-bottom:6px;
+  background: var(--bg-color);
+}
+.custom-items-wrapper {
+  position: relative;
+  z-index: 1;
+  max-height: 250px;
+  overflow: auto;
+  background: #e6f7ff ; 
+  border: 1px  #d1d8dd;
+  border-radius: 8px;
+}
+.custom-items-wrapper tbody tr:hover td {
+  background: #ffffff;
+}
+.custom-items-wrapper table {
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+  margin: 0;
+  border: none;
+}
+
+.custom-items-wrapper thead th {
+  background: #2490ef; /* ERPNext Blue */
+  color: #ffffff;
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 10;  
+  
+}
+
+.custom-items-wrapper tbody tr td {
+  border-bottom: 1px solid var(--border-color);
+}
+
+.custom-items-wrapper th,
+.custom-items-wrapper td {
+  white-space: nowrap;
+  overflow: hidden;
+  padding: 2px 4px;
+  text-overflow: ellipsis;
+  word-break: break-word;
+  box-sizing: border-box;
+  border-right: 1px solid var(--border-color);
+  color: var(--text-color);
+  vertical-align: middle !important;
+}
+
+/* Sticky columns */
+.sticky-col {
+  position: sticky;
+  background:#e6f7ff;
+  z-index: 5;
+  overflow: hidden;
+}
+
+thead .sticky-col {
+  background: #2490ef;
+  z-index: 6;
+}
+
+/* Serial no */
+.col-sr,
+th.col-sr {
+  text-align: center !important;
+}
+
+/* Force item table text color */
+.custom-items-wrapper td,
+.custom-items-wrapper td * {
+  color: #000000 !important;
+}
+
+
+/* Group marker */
+.column-row[data-group]:not([data-group="0"]) {
+  border-left: 4px solid #d9dadb; /* neutral gray, suits most ERPNext themes */
+}
+
+
+/* Group cell */
+.group-line:first-child {
+  font-weight: 600;
+}
+
+.group-line:last-child {
+  color: var(--text-muted);
+  font-size: 12px;
+}
+/* Top header curve */
+.custom-items-wrapper thead th:first-child {
+  border-top-left-radius: 8px;
+}
+
+.custom-items-wrapper thead th:last-child {
+  border-top-right-radius: 8px;
+}
+
+/* Bottom total row curve */
+.custom-items-wrapper .total-row td:first-child {
+  border-bottom-left-radius: 8px;
+}
+
+.custom-items-wrapper .total-row td:last-child {
+  border-bottom-right-radius: 8px;
+}
+/* Standard numeric & currency alignment */
+.custom-items-wrapper th.text-right,
+.custom-items-wrapper td.text-right,
+.custom-items-wrapper th.currency,
+.custom-items-wrapper td.currency,
+.custom-items-wrapper th.numeric,
+.custom-items-wrapper td.numeric,
+.custom-items-wrapper th[data-fieldtype="Currency"],
+.custom-items-wrapper td[data-fieldtype="Currency"],
+.custom-items-wrapper th[data-fieldtype="Float"],
+.custom-items-wrapper td[data-fieldtype="Float"],
+.custom-items-wrapper th[data-fieldtype="Int"],
+.custom-items-wrapper td[data-fieldtype="Int"],
+.custom-items-wrapper th[data-fieldtype="Percent"],
+.custom-items-wrapper td[data-fieldtype="Percent"] {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+/* Force merged numeric columns to align right */
+.custom-items-wrapper td:has(.group-line.numeric) .group-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.custom-items-wrapper .sticky-col {
+  position: sticky;
+  background: #e6f7ff;
+  z-index: 5;
+}
+/* TOTAL ROW STYLE */
+.custom-items-wrapper .total-row {
+    background: #2490ef !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* FORCE WHITE TEXT FOR EVERYTHING INSIDE TOTAL ROW */
+.custom-items-wrapper .total-row td,
+.custom-items-wrapper .total-row td *,
+.custom-items-wrapper .total-row .numeric,
+.custom-items-wrapper .total-row .group-line {
+    color: #ffffff !important;
+}
+
+/* STOP HOVER COLOR CHANGE */
+.custom-items-wrapper .total-row:hover,
+.custom-items-wrapper .total-row:hover td,
+.custom-items-wrapper .total-row:hover td * {
+    background: #2490ef !important;
+    color: #ffffff !important;
+}
+/* Sticky total row */
+.total-row {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+}
+
+/* sticky cells */
+.total-row td {
+    position: sticky;
+    bottom: 0;
+}
+/* STICKY COLUMN FIX */
+.custom-items-wrapper .total-row .sticky-col {
+    background: #2490ef !important;
+}
+/* Sticky header + sticky column intersection (VERY IMPORTANT) */
+.custom-items-wrapper thead .sticky-col {
+  z-index: 30;
+  background: #2490ef;
+}
+
+/* Animation for the bell icon */
+@keyframes ring {
+  0% { transform: rotate(0); color: red; }
+  5% { transform: rotate(15deg); color: red; }
+  10% { transform: rotate(-15deg); color: red; }
+  15% { transform: rotate(30deg); color: red; }
+  20% { transform: rotate(-30deg); color: red; }
+  25% { transform: rotate(45deg); color: red; }
+  30% { transform: rotate(-45deg); color: green; }
+  35% { transform: rotate(60deg); color: green; }
+  40% { transform: rotate(-60deg); color: green; }
+  45% { transform: rotate(75deg); color: green; }
+  50% { transform: rotate(-75deg); color: green; }
+  55% { transform: rotate(60deg); color: blue; }
+  60% { transform: rotate(-60deg); color: blue; }
+  65% { transform: rotate(45deg); color: blue; }
+  70% { transform: rotate(-45deg); color: blue; }
+  75% { transform: rotate(30deg); color: blue; }
+  80% { transform: rotate(-30deg); color: blue; }
+  85% { transform: rotate(15deg); color: red; }
+  90% { transform: rotate(-15deg); color: red; }
+  95% { transform: rotate(5deg); color: red; }
+  100% { transform: rotate(-5deg); color: red; }
+}
+  
+@-webkit-keyframes ring {
+  0% { -webkit-transform: rotateZ(0); color: red; }
+  5% { -webkit-transform: rotateZ(15deg); color: red; }
+  10% { -webkit-transform: rotateZ(-15deg); color: red; }
+  15% { -webkit-transform: rotateZ(30deg); color: red; }
+  20% { -webkit-transform: rotateZ(-30deg); color: red; }
+  25% { -webkit-transform: rotateZ(45deg); color: red; }
+  30% { -webkit-transform: rotateZ(-45deg); color: green; }
+  35% { -webkit-transform: rotateZ(60deg); color: green; }
+  40% { -webkit-transform: rotateZ(-60deg); color: green; }
+  45% { -webkit-transform: rotateZ(75deg); color: green; }
+  50% { -webkit-transform: rotateZ(-75deg); color: green; }
+  55% { -webkit-transform: rotateZ(60deg); color: blue; }
+  60% { -webkit-transform: rotateZ(-60deg); color: blue; }
+  65% { -webkit-transform: rotateZ(45deg); color: blue; }
+  70% { -webkit-transform: rotateZ(-45deg); color: blue; }
+  75% { -webkit-transform: rotateZ(30deg); color: blue; }
+  80% { -webkit-transform: rotateZ(-30deg); color: blue; }
+  85% { -webkit-transform: rotateZ(15deg); color: red; }
+  90% { -webkit-transform: rotateZ(-15deg); color: red; }
+  95% { -webkit-transform: rotateZ(5deg); color: red; }
+  100% { -webkit-transform: rotateZ(-5deg); color: red; }
+}
+  
+@-moz-keyframes ring {
+  0% { -moz-transform: rotate(0); color: red; }
+  5% { -moz-transform: rotate(15deg); color: red; }
+  10% { -moz-transform: rotate(-15deg); color: red; }
+  15% { -moz-transform: rotate(30deg); color: red; }
+  20% { -moz-transform: rotate(-30deg); color: red; }
+  25% { -moz-transform: rotate(45deg); color: red; }
+  30% { -moz-transform: rotate(-45deg); color: green; }
+  35% { -moz-transform: rotate(60deg); color: green; }
+  40% { -moz-transform: rotate(-60deg); color: green; }
+  45% { -moz-transform: rotate(75deg); color: green; }
+  50% { -moz-transform: rotate(-75deg); color: green; }
+  55% { -moz-transform: rotate(60deg); color: blue; }
+  60% { -moz-transform: rotate(-60deg); color: blue; }
+  65% { -moz-transform: rotate(45deg); color: blue; }
+  70% { -moz-transform: rotate(-45deg); color: blue; }
+  75% { -moz-transform: rotate(30deg); color: blue; }
+  80% { -moz-transform: rotate(-30deg); color: blue; }
+  85% { -moz-transform: rotate(15deg); color: red; }
+  90% { -moz-transform: rotate(-15deg); color: red; }
+  95% { -moz-transform: rotate(5deg); color: red; }
+  100% { -moz-transform: rotate(-5deg); color: red; }
+}
+
+
+
+
+  

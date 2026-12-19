@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-08 17:31:17.232080",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "payment_mode_column",
+  "payment_entry_no",
+  "payment_entry_date",
+  "party",
+  "party_name",
+  "reference_no",
+  "reference_date",
+  "payment_mode",
+  "amount"
+ ],
+ "fields": [
+  {
+   "fieldname": "payment_entry_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Payment Entry No",
+   "options": "Payment Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Party",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Reference No"
+  },
+  {
+   "fieldname": "payment_entry_date",
+   "fieldtype": "Date",
+   "label": "Payment Entry Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Reference Date"
+  },
+  {
+   "fieldname": "payment_mode_column",
+   "fieldtype": "Column Break",
+   "label": "Payment Mode"
+  },
+  {
+   "fieldname": "payment_mode",
+   "fieldtype": "Data",
+   "label": "Payment Mode",
+   "read_only": 1
+  },
+  {
+   "fieldname": "party_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Party Name"
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Float",
+   "label": "Amount",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-05 14:15:36.433018",
+ "modified_by": "hns.isha@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Payment Updation Detail",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,177 @@
+{
+ "actions": [],
+ "autoname": "field:print_format",
+ "creation": "2023-12-12 15:17:00.509041",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "print_format",
+  "doc_type",
+  "child_table",
+  "show_field",
+  "show_field_string",
+  "max_column",
+  "max_row",
+  "group_field",
+  "seprate_tp",
+  "seprate_fill",
+  "seprate_char",
+  "disabled",
+  "voucher",
+  "click_button",
+  "column_break_lssn",
+  "fields",
+  "conditions"
+ ],
+ "fields": [
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "label": "Print Format",
+   "options": "Print Format",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fetch_from": "print_format.doc_type",
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Doc_Type",
+   "options": "DocType",
+   "read_only": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "child_table",
+   "fieldtype": "Link",
+   "label": "Child Table",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "description": "Presss Ctrl+C Key For Show Field value copy in Show Field String",
+   "fieldname": "show_field",
+   "fieldtype": "Select",
+   "label": "Show Field",
+   "length": 500
+  },
+  {
+   "fieldname": "max_column",
+   "fieldtype": "Int",
+   "label": "Max Column",
+   "reqd": 1
+  },
+  {
+   "fieldname": "max_row",
+   "fieldtype": "Int",
+   "label": "Max Row",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "seprate_tp",
+   "fieldtype": "Check",
+   "label": "Seprate TP"
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "depends_on": "eval:doc.seprate_tp",
+   "fieldname": "seprate_fill",
+   "fieldtype": "Select",
+   "label": "Seprate Field"
+  },
+  {
+   "depends_on": "eval:doc.seprate_tp",
+   "fieldname": "seprate_char",
+   "fieldtype": "Data",
+   "label": "Seprate Char",
+   "length": 1
+  },
+  {
+   "fieldname": "voucher",
+   "fieldtype": "Dynamic Link",
+   "label": "Voucher",
+   "options": "doc_type"
+  },
+  {
+   "fieldname": "click_button",
+   "fieldtype": "Button",
+   "label": "Generate"
+  },
+  {
+   "fieldname": "group_field",
+   "fieldtype": "Select",
+   "label": "Group Field"
+  },
+  {
+   "fieldname": "show_field_string",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Show Field String",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_lssn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fields",
+   "fieldtype": "Select",
+   "label": "Trigger Fields"
+  },
+  {
+   "description": "<b style=\"font-size:11px;\">Add condition in simple mariadb query format</b><div style=\"font-size:11px;\">For Example: <br>\nstatus = 'Completed' <br> status = 'Completed' and total_qty &gt; 0</div>\n<b style=\"font-size:11px; color:red;\">Don't put \"and\" at first place</b>",
+   "fieldname": "conditions",
+   "fieldtype": "Small Text",
+   "label": "Conditions"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:18.103355",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Print Format Setting",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

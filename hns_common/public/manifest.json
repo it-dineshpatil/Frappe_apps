@@ -1,0 +1,9 @@
+{
+    "name": "hns_common",
+    "short_name": "hns_common",
+    "start_url": "/hns_common",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "gcm_sender_id": "103953800507"
+  }
+  

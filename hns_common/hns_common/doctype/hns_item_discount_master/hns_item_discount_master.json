@@ -1,0 +1,121 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-05-22 12:09:25.138564",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "hns_group",
+  "column_break_umvj",
+  "hns_subgroup",
+  "column_break_fcsa",
+  "hns_category",
+  "section_break_vtzs",
+  "brand",
+  "column_break_kerv",
+  "disabled",
+  "section_break_jbzy",
+  "discount",
+  "special_discount",
+  "maximum_discount"
+ ],
+ "fields": [
+  {
+   "fieldname": "hns_group",
+   "fieldtype": "Link",
+   "label": "Hns Group",
+   "link_filters": "[[\"Hns Item Group\",\"disable\",\"=\",0]]",
+   "options": "Hns Item Group"
+  },
+  {
+   "fieldname": "column_break_umvj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hns_subgroup",
+   "fieldtype": "Link",
+   "label": "Hns SubGroup",
+   "options": "Hns Item Subgroup"
+  },
+  {
+   "fieldname": "column_break_fcsa",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hns_category",
+   "fieldtype": "Link",
+   "label": "Hns Category",
+   "link_filters": "[[\"Hns Item Category\",\"disable\",\"=\",0]]",
+   "options": "Hns Item Category"
+  },
+  {
+   "fieldname": "section_break_vtzs",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "brand",
+   "fieldtype": "Link",
+   "label": "Brand",
+   "options": "Brand"
+  },
+  {
+   "fieldname": "column_break_kerv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "fieldname": "section_break_jbzy",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "discount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Discount",
+   "reqd": 1
+  },
+  {
+   "fieldname": "maximum_discount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Maximum Discount",
+   "reqd": 1
+  },
+  {
+   "fieldname": "special_discount",
+   "fieldtype": "Float",
+   "label": "Special Discount"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-05-22 16:19:44.527292",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Item Discount Master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

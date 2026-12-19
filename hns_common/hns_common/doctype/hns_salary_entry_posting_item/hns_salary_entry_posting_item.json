@@ -1,0 +1,165 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-02-24 13:55:42.566050",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "employee_name",
+  "salary",
+  "tds",
+  "other_deduction",
+  "loan",
+  "net_paid",
+  "add1",
+  "add2",
+  "add3",
+  "add4",
+  "add5",
+  "deduct1",
+  "deduct2",
+  "deduct3",
+  "deduct4",
+  "deduct5",
+  "remark",
+  "cost_center"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee",
+   "read_only": 1
+  },
+  {
+   "fieldname": "employee_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Employee Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "salary",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Payable Salary",
+   "read_only": 1
+  },
+  {
+   "fieldname": "tds",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "TDS",
+   "read_only": 1
+  },
+  {
+   "fieldname": "other_deduction",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Other Deduction",
+   "read_only": 1
+  },
+  {
+   "fieldname": "loan",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Loan",
+   "read_only": 1
+  },
+  {
+   "fieldname": "net_paid",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Net Paid",
+   "read_only": 1
+  },
+  {
+   "fieldname": "add1",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Add1"
+  },
+  {
+   "fieldname": "add2",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Add2"
+  },
+  {
+   "fieldname": "add3",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Add3"
+  },
+  {
+   "fieldname": "add4",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Add4"
+  },
+  {
+   "fieldname": "add5",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Add5"
+  },
+  {
+   "fieldname": "deduct1",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deduct1"
+  },
+  {
+   "fieldname": "deduct2",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deduct2"
+  },
+  {
+   "fieldname": "deduct3",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deduct3"
+  },
+  {
+   "fieldname": "deduct4",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deduct4"
+  },
+  {
+   "fieldname": "deduct5",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Deduct5"
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "label": "Remark",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-21 15:24:46.169335",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Salary Entry Posting Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

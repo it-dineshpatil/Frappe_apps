@@ -1,0 +1,73 @@
+{
+ "actions": [],
+ "autoname": "field:misc_master_code",
+ "creation": "2024-02-03 18:51:32.428368",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "misc_master_code",
+  "misc_master_name",
+  "column_break_gyks",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "misc_master_code",
+   "fieldtype": "Data",
+   "label": "Misc Master Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "misc_master_name",
+   "fieldtype": "Data",
+   "label": "Misc Master Name "
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_gyks",
+   "fieldtype": "Column Break"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:13.570840",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Misc Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

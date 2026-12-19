@@ -1,0 +1,68 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"FXlxr_0o7A\",\"type\":\"card\",\"data\":{\"card_name\":\"Hns AI Document Process\",\"col\":4}}]",
+ "creation": "2026-12-07 10:34:06.833401",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Hns AI Document Process",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns AI Document Process",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns AI Provider",
+   "link_count": 0,
+   "link_to": "Hns AI Provider",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns AI Document",
+   "link_count": 0,
+   "link_to": "Hns AI Document",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hns AI Prompt",
+   "link_count": 0,
+   "link_to": "Hns AI Prompt",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-07 10:34:28.596998",
+ "modified_by": "Administrator",
+ "module": "Hns AI Document Process",
+ "name": "Hns AI Document Process",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 29.1,
+ "shortcuts": [],
+ "title": "Hns AI Document Process"
+}

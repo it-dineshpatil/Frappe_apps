@@ -1,0 +1,180 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "field:machine_code",
+ "creation": "2023-09-27 18:31:42.328472",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "machine_code",
+  "machine_name",
+  "machine_type",
+  "department",
+  "machine_group",
+  "sort_order",
+  "column_break_ujb9v",
+  "capacity",
+  "rpt",
+  "strk",
+  "brand",
+  "location",
+  "warehouse",
+  "disable",
+  "is_group",
+  "loaded_machine"
+ ],
+ "fields": [
+  {
+   "fieldname": "machine_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Machine Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "machine_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Machine Name"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "column_break_ujb9v",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "machine_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Machine Type",
+   "options": "Jumbo\nLow-Speed(Rapier)\nPower Loom\nYarn\nBeam"
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Department",
+   "options": "Hns Department Master"
+  },
+  {
+   "fieldname": "capacity",
+   "fieldtype": "Float",
+   "label": "Capacity"
+  },
+  {
+   "fieldname": "rpt",
+   "fieldtype": "Float",
+   "label": "RPT"
+  },
+  {
+   "fieldname": "strk",
+   "fieldtype": "Float",
+   "label": "STRK"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "brand",
+   "fieldtype": "Link",
+   "label": "Brand",
+   "options": "Brand"
+  },
+  {
+   "fieldname": "location",
+   "fieldtype": "Link",
+   "label": "Location",
+   "options": "Hns Company Location Master"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "machine_group",
+   "fieldtype": "Link",
+   "label": "Machine Group",
+   "link_filters": "[[\"Machine Master\",\"is_group\",\"=\",1]]",
+   "options": "Machine Master"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Data",
+   "label": "Sort Order",
+   "length": 5
+  },
+  {
+   "default": "0",
+   "fieldname": "loaded_machine",
+   "fieldtype": "Check",
+   "label": "Loaded Machine"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-24 14:22:52.951311",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Machine Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Test",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "machine_code",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

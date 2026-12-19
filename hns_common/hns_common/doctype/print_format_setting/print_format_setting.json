@@ -1,0 +1,44 @@
+{
+ "actions": [],
+ "autoname": "prompt",
+ "creation": "2024-06-06 15:37:41.163416",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "print"
+ ],
+ "fields": [
+  {
+   "fieldname": "print",
+   "fieldtype": "Select",
+   "label": "Print ",
+   "options": "Original\nDuplicate\nTriplicate\nExtra Copy\nExtra Copy 1\nExtra Copy 2"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-25 16:25:19.009592",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common",
+ "name": "Print Format Setting",
+ "naming_rule": "Set by user",
+ "nsm_parent_field": "parent_print_format_setting",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

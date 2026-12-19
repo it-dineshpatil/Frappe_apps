@@ -1,0 +1,101 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_rename": 1,
+ "creation": "2024-10-14 17:09:56.338805",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "tds_payment_no",
+  "tds_account",
+  "tds_section",
+  "column_break_evmt",
+  "bsr_code",
+  "tds_challan_no",
+  "tds_challan_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tds_payment_no",
+   "fieldtype": "Link",
+   "label": "TDS Payment No",
+   "link_filters": "[[\"Hns TDS Payment\",\"docstatus\",\"=\",\"1\"]]",
+   "options": "Hns TDS Payment",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "tds_payment_no.account",
+   "fieldname": "tds_account",
+   "fieldtype": "Data",
+   "label": "TDS Account",
+   "options": "Account",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "tds_payment_no.tds_section",
+   "fieldname": "tds_section",
+   "fieldtype": "Data",
+   "label": "TDS Section",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_evmt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bsr_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BSR code",
+   "length": 20,
+   "reqd": 1
+  },
+  {
+   "fieldname": "tds_challan_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "TDS Challan No",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tds_challan_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "TDS Challan Date",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-05-12 18:17:56.516084",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns TDS Challan Updation",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

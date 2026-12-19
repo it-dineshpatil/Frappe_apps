@@ -1,0 +1,136 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:naming_series",
+ "creation": "2025-03-20 10:43:44.008546",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "audit_type",
+  "reference_doctype",
+  "reference_voucher",
+  "category",
+  "status",
+  "action_remark",
+  "column_break_tzcf",
+  "audit_remark",
+  "details",
+  "raise_to"
+ ],
+ "fields": [
+  {
+   "fieldname": "audit_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Type",
+   "options": "Hns Analytics Master",
+   "reqd": 1
+  },
+  {
+   "fieldname": "audit_remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Remark",
+   "reqd": 1
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Reference Doctype",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_tzcf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "bold": 1,
+   "default": "AUDIT-.FY-.###",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Select",
+   "no_copy": 1,
+   "options": "AUDIT-.FY-.###",
+   "print_hide": 1,
+   "reqd": 1
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Category",
+   "options": "Hns Analytics Master",
+   "reqd": 1
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Pending\nClose\nSuspend"
+  },
+  {
+   "fieldname": "action_remark",
+   "fieldtype": "Long Text",
+   "label": "Action Remark"
+  },
+  {
+   "fieldname": "reference_voucher",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Reference Voucher",
+   "options": "reference_doctype",
+   "reqd": 1
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Long Text",
+   "label": "Details"
+  },
+  {
+   "fieldname": "raise_to",
+   "fieldtype": "Data",
+   "label": "Raise To",
+   "length": 300,
+   "options": "Email",
+   "read_only": 1,
+   "width": "300"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-10 10:09:54.916814",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Audit System",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

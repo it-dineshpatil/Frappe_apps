@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:view_sp_name",
+ "creation": "2025-10-02 17:38:08.689020",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mode",
+  "doctypes",
+  "column_break_vrxu",
+  "view_sp_name",
+  "is_standard",
+  "query_section",
+  "query"
+ ],
+ "fields": [
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Mode",
+   "options": "View\nBrowse\nSP",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "column_break_vrxu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "query_section",
+   "fieldtype": "Section Break",
+   "label": "Query"
+  },
+  {
+   "fieldname": "view_sp_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "View / SP Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "<b>Example View / SP Create and Edit : <br> View : </b> <br>\n        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SELECT\n            si.name AS invoice_id,\n            si.posting_date,\n            si.grand_total,\n            si.outstanding_amount,\n            c.customer_name,\n            c.customer_group<br>\n        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FROM\n            `tabSales Invoice` si <br>\n        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;JOIN\n            `tabCustomer` c ON si.customer = c.name <br>\n        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WHERE\n            si.docstatus = 1 <br> <b><br>SP : </b><br>\nCREATE PROCEDURE procedure_name (IN param1 INT, OUT param2 VARCHAR(50))<br>BEGIN<br>&nbsp;&nbsp;&nbsp;&nbsp;-- Your SQL logic here<br>&nbsp;&nbsp;&nbsp;&nbsp;SELECT CONCAT('Value is: ', param1) INTO param2;<br>END",
+   "fieldname": "query",
+   "fieldtype": "Code"
+  },
+  {
+   "fieldname": "doctypes",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "DocTypes",
+   "link_filters": "[[\"DocType\",\"issingle\",\"=\",0]]",
+   "options": "DocType",
+   "set_only_once": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_standard",
+   "fieldtype": "Check",
+   "label": "Is Standard"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-10-31 11:44:48.226991",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Alter View and SP",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,429 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-06-10 13:46:50.656692",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_rf1p",
+  "mode",
+  "customer_group",
+  "supplier_group",
+  "name_of_the_company",
+  "gstin_no",
+  "gst_register_mail_id",
+  "hns_whatsapp",
+  "tax_category",
+  "gst_category",
+  "column_break_snsz",
+  "gst_register_mobile_no",
+  "msme_no",
+  "tan_no",
+  "pan_no",
+  "doc_ref_id",
+  "billing_address_section",
+  "address_line_1",
+  "address_line_2",
+  "citytown",
+  "stateprovince",
+  "country",
+  "area",
+  "postal_code",
+  "column_break_ldrf",
+  "email_address",
+  "phone",
+  "shipping_address_section",
+  "as_per_billing",
+  "shipping_address_line_1",
+  "shipping_address_line_2",
+  "city",
+  "state",
+  "shipping_country",
+  "shipping_area",
+  "shipping_postal",
+  "column_break_xrrv",
+  "shipping_email",
+  "shipping_phone",
+  "amended_from",
+  "contact_person_1_section",
+  "contact_person_name",
+  "designation",
+  "email_id",
+  "department",
+  "column_break_tfpr",
+  "mobile_no",
+  "landline_no",
+  "contact_person_2_section",
+  "contact_person_name_2",
+  "designation_2",
+  "email_2",
+  "department_2",
+  "column_break_zhyv",
+  "mob_2",
+  "lend_2",
+  "section_break_lvby",
+  "attachment",
+  "all_address"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_rf1p",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mode",
+   "options": "Customer\nSupplier",
+   "reqd": 1
+  },
+  {
+   "fieldname": "name_of_the_company",
+   "fieldtype": "Data",
+   "label": "Name of the Company"
+  },
+  {
+   "fieldname": "gstin_no",
+   "fieldtype": "Data",
+   "label": "GSTIN NO."
+  },
+  {
+   "fieldname": "gst_register_mail_id",
+   "fieldtype": "Data",
+   "label": "GST Register Mail id"
+  },
+  {
+   "fieldname": "column_break_snsz",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gst_register_mobile_no",
+   "fieldtype": "Data",
+   "label": "GST Register Mobile No."
+  },
+  {
+   "fieldname": "msme_no",
+   "fieldtype": "Data",
+   "label": "MSME No."
+  },
+  {
+   "fieldname": "tan_no",
+   "fieldtype": "Data",
+   "label": "TAN No."
+  },
+  {
+   "fieldname": "pan_no",
+   "fieldtype": "Data",
+   "label": "PAN No."
+  },
+  {
+   "fieldname": "billing_address_section",
+   "fieldtype": "Section Break",
+   "label": "Billing Address"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Address Line 1 ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "citytown",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "City/Town ",
+   "options": "City Master",
+   "reqd": 1
+  },
+  {
+   "fieldname": "stateprovince",
+   "fieldtype": "Autocomplete",
+   "label": "State/Province",
+   "mandatory_depends_on": "eval: doc.country == 'India'",
+   "options": "Andaman and Nicobar Islands\nAndhra Pradesh\nArunachal Pradesh\nAssam\nBihar\nChandigarh\nChhattisgarh\nDadra and Nagar Haveli and Daman and Diu\nDelhi\nGoa\nGujarat\nHaryana\nHimachal Pradesh\nJammu and Kashmir\nJharkhand\nKarnataka\nKerala\nLadakh\nLakshadweep Islands\nMadhya Pradesh\nMaharashtra\nManipur\nMeghalaya\nMizoram\nNagaland\nOdisha\nOther Territory\nPuducherry\nPunjab\nRajasthan\nSikkim\nTamil Nadu\nTelangana\nTripura\nUttar Pradesh\nUttarakhand\nWest Bengal"
+  },
+  {
+   "default": "India",
+   "fieldname": "country",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Country ",
+   "options": "Country",
+   "reqd": 1
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Link",
+   "label": "Area",
+   "options": "Area Master"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "column_break_ldrf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "email_address",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "shipping_address_section",
+   "fieldtype": "Section Break",
+   "label": "Shipping Address"
+  },
+  {
+   "default": "0",
+   "fieldname": "as_per_billing",
+   "fieldtype": "Check",
+   "label": "As Per Billing"
+  },
+  {
+   "fieldname": "shipping_address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1 ",
+   "reqd": 1
+  },
+  {
+   "fieldname": "shipping_address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Link",
+   "label": "City/Town ",
+   "options": "City Master",
+   "reqd": 1
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Autocomplete",
+   "label": "State/Province",
+   "mandatory_depends_on": "eval: doc.country == 'India'",
+   "options": "Andaman and Nicobar Islands\nAndhra Pradesh\nArunachal Pradesh\nAssam\nBihar\nChandigarh\nChhattisgarh\nDadra and Nagar Haveli and Daman and Diu\nDelhi\nGoa\nGujarat\nHaryana\nHimachal Pradesh\nJammu and Kashmir\nJharkhand\nKarnataka\nKerala\nLadakh\nLakshadweep Islands\nMadhya Pradesh\nMaharashtra\nManipur\nMeghalaya\nMizoram\nNagaland\nOdisha\nOther Territory\nPuducherry\nPunjab\nRajasthan\nSikkim\nTamil Nadu\nTelangana\nTripura\nUttar Pradesh\nUttarakhand\nWest Bengal"
+  },
+  {
+   "default": "India",
+   "fieldname": "shipping_country",
+   "fieldtype": "Link",
+   "label": "Country ",
+   "options": "Country",
+   "reqd": 1
+  },
+  {
+   "fieldname": "shipping_area",
+   "fieldtype": "Link",
+   "label": "Area",
+   "options": "Area Master"
+  },
+  {
+   "fieldname": "shipping_postal",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "column_break_xrrv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shipping_email",
+   "fieldtype": "Data",
+   "label": "Email Address"
+  },
+  {
+   "fieldname": "shipping_phone",
+   "fieldtype": "Data",
+   "label": "Phone"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns Registration Form",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "contact_person_1_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Person 1"
+  },
+  {
+   "fieldname": "designation",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "column_break_tfpr",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "label": "Mobile No."
+  },
+  {
+   "fieldname": "landline_no",
+   "fieldtype": "Data",
+   "label": "Landline no."
+  },
+  {
+   "fieldname": "contact_person_2_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Person 2"
+  },
+  {
+   "fieldname": "designation_2",
+   "fieldtype": "Data",
+   "label": "Designation"
+  },
+  {
+   "fieldname": "email_2",
+   "fieldtype": "Data",
+   "label": "Email ID"
+  },
+  {
+   "fieldname": "column_break_zhyv",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mob_2",
+   "fieldtype": "Data",
+   "label": "Mobile No."
+  },
+  {
+   "fieldname": "lend_2",
+   "fieldtype": "Data",
+   "label": "Landline no."
+  },
+  {
+   "fieldname": "tax_category",
+   "fieldtype": "Link",
+   "label": "Tax Category",
+   "options": "Tax Category"
+  },
+  {
+   "default": "Unregistered",
+   "fieldname": "gst_category",
+   "fieldtype": "Select",
+   "label": "GST Category",
+   "options": "Registered Regular\nRegistered Composition\nUnregistered\nSEZ\nOverseas\nDeemed Export\nUIN Holders\nTax Deductor\nTax Collector\nInput Service Distributor"
+  },
+  {
+   "fieldname": "section_break_lvby",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.mode=='Customer' ; ",
+   "fieldname": "customer_group",
+   "fieldtype": "Link",
+   "label": "Customer Group",
+   "options": "Customer Group"
+  },
+  {
+   "depends_on": "eval:doc.mode=='Supplier' ; ",
+   "fieldname": "supplier_group",
+   "fieldtype": "Link",
+   "label": "Supplier Group",
+   "options": "Supplier Group"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "doc_ref_id",
+   "fieldtype": "Data",
+   "label": "Doc Ref Id",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "department",
+   "fieldtype": "Data",
+   "label": "Department"
+  },
+  {
+   "fieldname": "department_2",
+   "fieldtype": "Data",
+   "label": "Department"
+  },
+  {
+   "fieldname": "hns_whatsapp",
+   "fieldtype": "Data",
+   "label": "Hns Whatsapp"
+  },
+  {
+   "fieldname": "contact_person_name",
+   "fieldtype": "Data",
+   "label": "Contact Person Name"
+  },
+  {
+   "fieldname": "contact_person_name_2",
+   "fieldtype": "Data",
+   "label": "Contact Person Name"
+  },
+  {
+   "fieldname": "all_address",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "label": "All Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Table",
+   "label": "Attachment",
+   "options": "Hns Doc Attachment"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-09-16 14:29:27.785743",
+ "modified_by": "hns.jagruti@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Registration Form",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

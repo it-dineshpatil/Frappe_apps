@@ -1,0 +1,13 @@
+# frappe -- https://github.com/frappe/frappe is installed via 'bench init'
+# pandas
+# reportlab
+# cups
+# openai
+groq
+pyhanko
+pymupdf
+requests
+pytesseract
+Pillow
+openpyxl
+xlrd

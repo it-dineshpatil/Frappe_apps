@@ -1,0 +1,84 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-29 17:56:46.043884",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "doc_type",
+  "conditions",
+  "limit",
+  "generate_data",
+  "column_break_ikad",
+  "html_cond",
+  "section_break_klch",
+  "data"
+ ],
+ "fields": [
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "label": "DocType",
+   "link_filters": "[[\"DocType\",\"istable\",\"=\",0],[\"DocType\",\"issingle\",\"=\",0]]",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "conditions",
+   "fieldtype": "Small Text",
+   "label": "Conditions"
+  },
+  {
+   "fieldname": "generate_data",
+   "fieldtype": "Button",
+   "label": "Generate Data"
+  },
+  {
+   "fieldname": "data",
+   "fieldtype": "Code",
+   "label": "Data",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_ikad",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "html_cond",
+   "fieldtype": "HTML",
+   "options": "<p><strong>Condition Examples:</strong></p>\n<pre>status='Open' and due_date=nowdate() and total &gt; 40000\n</pre>\n"
+  },
+  {
+   "fieldname": "section_break_klch",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "20",
+   "fieldname": "limit",
+   "fieldtype": "Int",
+   "label": "Limit"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-08-30 13:53:41.459905",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Default Data Generation - Hns Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

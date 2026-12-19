@@ -1,0 +1,84 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:hns_group_code",
+ "creation": "2024-10-02 10:41:53.722391",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "abbr",
+  "group_name",
+  "disable",
+  "stock_planning_section",
+  "stock_detail",
+  "hns_group_code"
+ ],
+ "fields": [
+  {
+   "fieldname": "abbr",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Abbr",
+   "read_only": 1,
+   "set_only_once": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "description": "<pre style=\"margin-top:-15px; margin-bottom: 0px;\">Hns</pre>",
+   "fieldname": "stock_planning_section",
+   "fieldtype": "Section Break",
+   "label": "Stock Planning"
+  },
+  {
+   "fieldname": "stock_detail",
+   "fieldtype": "Table",
+   "label": "Stock Planning Detail",
+   "options": "Hns Item Warehouse"
+  },
+  {
+   "fieldname": "hns_group_code",
+   "fieldtype": "Data",
+   "label": "Hns Group Code",
+   "unique": 1
+  },
+  {
+   "fieldname": "group_name",
+   "fieldtype": "Data",
+   "label": "Group Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-02-12 12:43:19.711509",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Item Group",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "group_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "group_name"
+}

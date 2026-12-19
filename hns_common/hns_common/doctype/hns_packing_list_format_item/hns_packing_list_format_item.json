@@ -1,0 +1,542 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2023-12-12 15:06:22.713366",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "seprate_tp_a",
+  "seprate_hdr_a",
+  "column_a_1",
+  "column_a_2",
+  "column_a_3",
+  "column_a_4",
+  "column_a_5",
+  "column_a_6",
+  "column_a_7",
+  "column_a_8",
+  "column_a_9",
+  "column_a_10",
+  "seprate_tp_b",
+  "seprate_hdr_b",
+  "column_b_1",
+  "column_b_2",
+  "column_b_3",
+  "column_b_4",
+  "column_b_5",
+  "column_b_6",
+  "column_b_7",
+  "column_b_8",
+  "column_b_9",
+  "column_b_10",
+  "seprate_tp_c",
+  "seprate_hdr_c",
+  "column_c_1",
+  "column_c_2",
+  "column_c_3",
+  "column_c_4",
+  "column_c_5",
+  "column_c_6",
+  "column_c_7",
+  "column_c_8",
+  "column_c_9",
+  "column_c_10",
+  "seprate_tp_d",
+  "seprate_hdr_d",
+  "column_d_1",
+  "column_d_2",
+  "column_d_3",
+  "column_d_4",
+  "column_d_5",
+  "column_d_6",
+  "column_d_7",
+  "column_d_8",
+  "column_d_9",
+  "column_d_10",
+  "seprate_tp_e",
+  "seprate_hdr_e",
+  "column_e_1",
+  "column_e_2",
+  "column_e_3",
+  "column_e_4",
+  "column_e_5",
+  "column_e_6",
+  "column_e_7",
+  "column_e_8",
+  "column_e_9",
+  "column_e_10",
+  "seprate_tp_f",
+  "seprate_hdr_f",
+  "column_f_1",
+  "column_f_2",
+  "column_f_3",
+  "column_f_4",
+  "column_f_5",
+  "column_f_6",
+  "column_f_7",
+  "column_f_8",
+  "column_f_9",
+  "column_f_10",
+  "seprate_tp_g",
+  "seprate_hdr_g",
+  "column_g_1",
+  "column_g_2",
+  "column_g_3",
+  "column_g_4",
+  "column_g_5",
+  "column_g_6",
+  "column_g_7",
+  "column_g_8",
+  "column_g_9",
+  "column_g_10"
+ ],
+ "fields": [
+  {
+   "fieldname": "column_a_1",
+   "fieldtype": "Data",
+   "label": "column_a_1"
+  },
+  {
+   "fieldname": "column_a_2",
+   "fieldtype": "Data",
+   "label": "column_a_2"
+  },
+  {
+   "fieldname": "column_a_3",
+   "fieldtype": "Data",
+   "label": "column_a_3"
+  },
+  {
+   "fieldname": "column_a_4",
+   "fieldtype": "Data",
+   "label": "column_a_4"
+  },
+  {
+   "fieldname": "column_a_5",
+   "fieldtype": "Data",
+   "label": "column_a_5"
+  },
+  {
+   "fieldname": "column_a_6",
+   "fieldtype": "Data",
+   "label": "column_a_6"
+  },
+  {
+   "fieldname": "column_a_7",
+   "fieldtype": "Data",
+   "label": "column_a_7"
+  },
+  {
+   "fieldname": "column_a_8",
+   "fieldtype": "Data",
+   "label": "column_a_8"
+  },
+  {
+   "fieldname": "column_a_9",
+   "fieldtype": "Data",
+   "label": "column_a_9"
+  },
+  {
+   "fieldname": "column_a_10",
+   "fieldtype": "Data",
+   "label": "column_a_10"
+  },
+  {
+   "fieldname": "column_b_1",
+   "fieldtype": "Data",
+   "label": "column_b_1"
+  },
+  {
+   "fieldname": "column_b_2",
+   "fieldtype": "Data",
+   "label": "column_b_2"
+  },
+  {
+   "fieldname": "column_b_3",
+   "fieldtype": "Data",
+   "label": "column_b_3"
+  },
+  {
+   "fieldname": "column_b_4",
+   "fieldtype": "Data",
+   "label": "column_b_4"
+  },
+  {
+   "fieldname": "column_b_5",
+   "fieldtype": "Data",
+   "label": "column_b_5"
+  },
+  {
+   "fieldname": "column_b_6",
+   "fieldtype": "Data",
+   "label": "column_b_6"
+  },
+  {
+   "fieldname": "column_b_7",
+   "fieldtype": "Data",
+   "label": "column_b_7"
+  },
+  {
+   "fieldname": "column_b_8",
+   "fieldtype": "Data",
+   "label": "column_b_8"
+  },
+  {
+   "fieldname": "column_b_9",
+   "fieldtype": "Data",
+   "label": "column_b_9"
+  },
+  {
+   "fieldname": "column_b_10",
+   "fieldtype": "Data",
+   "label": "column_b_10"
+  },
+  {
+   "fieldname": "column_c_1",
+   "fieldtype": "Data",
+   "label": "column_c_1"
+  },
+  {
+   "fieldname": "column_c_2",
+   "fieldtype": "Data",
+   "label": "column_c_2"
+  },
+  {
+   "fieldname": "column_c_3",
+   "fieldtype": "Data",
+   "label": "column_c_3"
+  },
+  {
+   "fieldname": "column_c_4",
+   "fieldtype": "Data",
+   "label": "column_c_4"
+  },
+  {
+   "fieldname": "column_c_5",
+   "fieldtype": "Data",
+   "label": "column_c_5"
+  },
+  {
+   "fieldname": "column_c_6",
+   "fieldtype": "Data",
+   "label": "column_c_6"
+  },
+  {
+   "fieldname": "column_c_7",
+   "fieldtype": "Data",
+   "label": "column_c_7"
+  },
+  {
+   "fieldname": "column_c_8",
+   "fieldtype": "Data",
+   "label": "column_c_8"
+  },
+  {
+   "fieldname": "column_c_9",
+   "fieldtype": "Data",
+   "label": "column_c_9"
+  },
+  {
+   "fieldname": "column_c_10",
+   "fieldtype": "Data",
+   "label": "column_c_10"
+  },
+  {
+   "fieldname": "column_d_1",
+   "fieldtype": "Data",
+   "label": "column_d_1"
+  },
+  {
+   "fieldname": "column_d_2",
+   "fieldtype": "Data",
+   "label": "column_d_2"
+  },
+  {
+   "fieldname": "column_d_3",
+   "fieldtype": "Data",
+   "label": "column_d_3"
+  },
+  {
+   "fieldname": "column_d_4",
+   "fieldtype": "Data",
+   "label": "column_d_4"
+  },
+  {
+   "fieldname": "column_d_5",
+   "fieldtype": "Data",
+   "label": "column_d_5"
+  },
+  {
+   "fieldname": "column_d_6",
+   "fieldtype": "Data",
+   "label": "column_d_6"
+  },
+  {
+   "fieldname": "column_d_7",
+   "fieldtype": "Data",
+   "label": "column_d_7"
+  },
+  {
+   "fieldname": "column_d_8",
+   "fieldtype": "Data",
+   "label": "column_d_8"
+  },
+  {
+   "fieldname": "column_d_9",
+   "fieldtype": "Data",
+   "label": "column_d_9"
+  },
+  {
+   "fieldname": "column_d_10",
+   "fieldtype": "Data",
+   "label": "column_d_10"
+  },
+  {
+   "fieldname": "column_e_1",
+   "fieldtype": "Data",
+   "label": "column_e_1"
+  },
+  {
+   "fieldname": "column_e_2",
+   "fieldtype": "Data",
+   "label": "column_e_2"
+  },
+  {
+   "fieldname": "column_e_3",
+   "fieldtype": "Data",
+   "label": "column_e_3"
+  },
+  {
+   "fieldname": "column_e_4",
+   "fieldtype": "Data",
+   "label": "column_e_4"
+  },
+  {
+   "fieldname": "column_e_5",
+   "fieldtype": "Data",
+   "label": "column_e_5"
+  },
+  {
+   "fieldname": "column_e_6",
+   "fieldtype": "Data",
+   "label": "column_e_6"
+  },
+  {
+   "fieldname": "column_e_7",
+   "fieldtype": "Data",
+   "label": "column_e_7"
+  },
+  {
+   "fieldname": "column_e_8",
+   "fieldtype": "Data",
+   "label": "column_e_8"
+  },
+  {
+   "fieldname": "column_e_9",
+   "fieldtype": "Data",
+   "label": "column_e_9"
+  },
+  {
+   "fieldname": "column_e_10",
+   "fieldtype": "Data",
+   "label": "column_e_10"
+  },
+  {
+   "fieldname": "column_f_1",
+   "fieldtype": "Data",
+   "label": "column_f_1"
+  },
+  {
+   "fieldname": "column_f_2",
+   "fieldtype": "Data",
+   "label": "column_f_2"
+  },
+  {
+   "fieldname": "column_f_3",
+   "fieldtype": "Data",
+   "label": "column_f_3"
+  },
+  {
+   "fieldname": "column_f_4",
+   "fieldtype": "Data",
+   "label": "column_f_4"
+  },
+  {
+   "fieldname": "column_f_5",
+   "fieldtype": "Data",
+   "label": "column_f_5"
+  },
+  {
+   "fieldname": "column_f_6",
+   "fieldtype": "Data",
+   "label": "column_f_6"
+  },
+  {
+   "fieldname": "column_f_7",
+   "fieldtype": "Data",
+   "label": "column_f_7"
+  },
+  {
+   "fieldname": "column_f_8",
+   "fieldtype": "Data",
+   "label": "column_f_8"
+  },
+  {
+   "fieldname": "column_f_9",
+   "fieldtype": "Data",
+   "label": "column_f_9"
+  },
+  {
+   "fieldname": "column_f_10",
+   "fieldtype": "Data",
+   "label": "column_f_10"
+  },
+  {
+   "fieldname": "seprate_tp_a",
+   "fieldtype": "Data",
+   "label": "seprate_tp_a",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_tp_b",
+   "fieldtype": "Data",
+   "label": "seprate_tp_b",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_tp_c",
+   "fieldtype": "Data",
+   "label": "seprate_tp_c",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_tp_d",
+   "fieldtype": "Data",
+   "label": "seprate_tp_d",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_tp_e",
+   "fieldtype": "Data",
+   "label": "seprate_tp_e",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_tp_f",
+   "fieldtype": "Data",
+   "label": "seprate_tp_f",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_a",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_a",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_b",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_b",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_c",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_c",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_d",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_d",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_e",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_e",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_f",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_f",
+   "length": 5
+  },
+  {
+   "fieldname": "column_g_2",
+   "fieldtype": "Data",
+   "label": "column_g_2"
+  },
+  {
+   "fieldname": "seprate_tp_g",
+   "fieldtype": "Data",
+   "label": "seprate_tp_g",
+   "length": 5
+  },
+  {
+   "fieldname": "seprate_hdr_g",
+   "fieldtype": "Data",
+   "label": "seprate_hdr_g",
+   "length": 5
+  },
+  {
+   "fieldname": "column_g_1",
+   "fieldtype": "Data",
+   "label": "column_g_1"
+  },
+  {
+   "fieldname": "column_g_3",
+   "fieldtype": "Data",
+   "label": "column_g_3"
+  },
+  {
+   "fieldname": "column_g_4",
+   "fieldtype": "Data",
+   "label": "column_g_4"
+  },
+  {
+   "fieldname": "column_g_5",
+   "fieldtype": "Data",
+   "label": "column_g_5"
+  },
+  {
+   "fieldname": "column_g_6",
+   "fieldtype": "Data",
+   "label": "column_g_6"
+  },
+  {
+   "fieldname": "column_g_7",
+   "fieldtype": "Data",
+   "label": "column_g_7"
+  },
+  {
+   "fieldname": "column_g_8",
+   "fieldtype": "Data",
+   "label": "column_g_8"
+  },
+  {
+   "fieldname": "column_g_9",
+   "fieldtype": "Data",
+   "label": "column_g_9"
+  },
+  {
+   "fieldname": "column_g_10",
+   "fieldtype": "Data",
+   "label": "column_g_10"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-05-02 13:21:35.809931",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Packing List Format Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

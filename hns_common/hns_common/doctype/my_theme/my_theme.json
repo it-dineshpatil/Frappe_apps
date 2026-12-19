@@ -1,0 +1,282 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:user",
+ "creation": "2025-09-22 15:02:37.991099",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "user",
+  "theme_main_tab",
+  "body_section",
+  "body_background_color",
+  "main_body_content_box_background_color",
+  "navbar_section",
+  "navbar_color",
+  "navbar_text_color",
+  "sidebar_section",
+  "sidebar_background_color",
+  "sidebar_text_color",
+  "buttons_tab",
+  "primary_button_section",
+  "button_background_color",
+  "button_text_color",
+  "button_hover_background_color",
+  "button_hover_text_color",
+  "accent_color",
+  "secondary_button_section",
+  "secondary_button_background_color",
+  "secondary_button_text_color",
+  "secondary_button_hover_background_color",
+  "secondary_button_hover_text_color",
+  "table_tab",
+  "table_head_section",
+  "table_head_background_color",
+  "table_head_text_color",
+  "table_body_section",
+  "table_body_background_color",
+  "table_body_text_color",
+  "input_tab",
+  "input_section",
+  "input_background_color",
+  "input_border_color",
+  "input_text_color",
+  "input_label_color"
+ ],
+ "fields": [
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "theme_main_tab",
+   "fieldtype": "Tab Break",
+   "label": "General Theme"
+  },
+  {
+   "fieldname": "body_section",
+   "fieldtype": "Section Break",
+   "label": "Page & Content"
+  },
+  {
+   "default": "#F4F6F9",
+   "fieldname": "body_background_color",
+   "fieldtype": "Color",
+   "label": "Page Background Color"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "main_body_content_box_background_color",
+   "fieldtype": "Color",
+   "label": "Content Box Background Color"
+  },
+  {
+   "fieldname": "navbar_section",
+   "fieldtype": "Section Break",
+   "label": "Navbar"
+  },
+  {
+   "default": "#51c6ea",
+   "fieldname": "navbar_color",
+   "fieldtype": "Color",
+   "label": "Navbar Background Color"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "navbar_text_color",
+   "fieldtype": "Color",
+   "label": "Navbar Text & Icon Color"
+  },
+  {
+   "fieldname": "sidebar_section",
+   "fieldtype": "Section Break",
+   "label": "Sidebar"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "sidebar_background_color",
+   "fieldtype": "Color",
+   "label": "Sidebar Background Color"
+  },
+  {
+   "default": "#343a40",
+   "fieldname": "sidebar_text_color",
+   "fieldtype": "Color",
+   "label": "Sidebar Text Color"
+  },
+  {
+   "fieldname": "buttons_tab",
+   "fieldtype": "Tab Break",
+   "label": "Buttons"
+  },
+  {
+   "fieldname": "primary_button_section",
+   "fieldtype": "Section Break",
+   "label": "Primary Button"
+  },
+  {
+   "default": "#51c6ea",
+   "fieldname": "button_background_color",
+   "fieldtype": "Color",
+   "label": "Background Color"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "button_text_color",
+   "fieldtype": "Color",
+   "label": "Text Color"
+  },
+  {
+   "default": "#e67e22",
+   "fieldname": "button_hover_background_color",
+   "fieldtype": "Color",
+   "label": "Hover Background Color"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "button_hover_text_color",
+   "fieldtype": "Color",
+   "label": "Hover Text Color"
+  },
+  {
+   "default": "#e67e22",
+   "fieldname": "accent_color",
+   "fieldtype": "Color",
+   "label": "Accent Color (Used in focus/hover states for various elements)"
+  },
+  {
+   "fieldname": "secondary_button_section",
+   "fieldtype": "Section Break",
+   "label": "Secondary Button"
+  },
+  {
+   "default": "#F8F9FA",
+   "fieldname": "secondary_button_background_color",
+   "fieldtype": "Color",
+   "label": "Background Color"
+  },
+  {
+   "default": "#343a40",
+   "fieldname": "secondary_button_text_color",
+   "fieldtype": "Color",
+   "label": "Text Color"
+  },
+  {
+   "default": "#e67e22",
+   "fieldname": "secondary_button_hover_background_color",
+   "fieldtype": "Color",
+   "label": "Hover Background Color"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "secondary_button_hover_text_color",
+   "fieldtype": "Color",
+   "label": "Hover Text Color"
+  },
+  {
+   "fieldname": "table_tab",
+   "fieldtype": "Tab Break",
+   "label": "Table"
+  },
+  {
+   "fieldname": "table_head_section",
+   "fieldtype": "Section Break",
+   "label": "Table Header"
+  },
+  {
+   "default": "#E9ECEF",
+   "fieldname": "table_head_background_color",
+   "fieldtype": "Color",
+   "label": "Header Background Color"
+  },
+  {
+   "default": "#343a40",
+   "fieldname": "table_head_text_color",
+   "fieldtype": "Color",
+   "label": "Header Text Color"
+  },
+  {
+   "fieldname": "table_body_section",
+   "fieldtype": "Section Break",
+   "label": "Table Body"
+  },
+  {
+   "default": "#FFFFFF",
+   "fieldname": "table_body_background_color",
+   "fieldtype": "Color",
+   "label": "Body Background Color"
+  },
+  {
+   "default": "#343a40",
+   "fieldname": "table_body_text_color",
+   "fieldtype": "Color",
+   "label": "Body Text Color"
+  },
+  {
+   "fieldname": "input_tab",
+   "fieldtype": "Tab Break",
+   "label": "Inputs"
+  },
+  {
+   "fieldname": "input_section",
+   "fieldtype": "Section Break",
+   "label": "Input Fields"
+  },
+  {
+   "default": "#F8F9FA",
+   "fieldname": "input_background_color",
+   "fieldtype": "Color",
+   "label": "Background Color"
+  },
+  {
+   "default": "#E9ECEF",
+   "fieldname": "input_border_color",
+   "fieldtype": "Color",
+   "label": "Border Color"
+  },
+  {
+   "default": "#343a40",
+   "fieldname": "input_text_color",
+   "fieldtype": "Color",
+   "label": "Text Color"
+  },
+  {
+   "default": "#343a40",
+   "fieldname": "input_label_color",
+   "fieldtype": "Color",
+   "label": "Label Color"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-22 17:00:14.875691",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "My Theme",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

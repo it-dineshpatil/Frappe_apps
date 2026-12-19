@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:bin_code",
+ "creation": "2025-11-06 15:37:18.116649",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "is_transit",
+  "bin_code",
+  "bin_name",
+  "warehouse",
+  "transit_wh",
+  "disable",
+  "bin_suffix"
+ ],
+ "fields": [
+  {
+   "fieldname": "bin_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bin Code",
+   "no_copy": 1,
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "bin_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Bin Name"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "bin_suffix",
+   "fieldtype": "Data",
+   "label": "xBin Suffix",
+   "length": 4
+  },
+  {
+   "default": "0",
+   "fieldname": "is_transit",
+   "fieldtype": "Check",
+   "label": "Is Transit"
+  },
+  {
+   "fieldname": "transit_wh",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Transit WH"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-07-14 16:31:27.623326",
+ "modified_by": "hns.vikramp@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Bin Location Master",
+ "naming_rule": "By fieldname",
+ "owner": "hns.komal@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

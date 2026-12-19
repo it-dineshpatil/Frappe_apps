@@ -1,0 +1,72 @@
+{
+ "actions": [],
+ "autoname": "field:locality_name",
+ "creation": "2024-05-13 12:03:21.575318",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "locality_name",
+  "city",
+  "disable"
+ ],
+ "fields": [
+  {
+   "fieldname": "locality_name",
+   "fieldtype": "Data",
+   "label": "Locality Name",
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "City Master"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-04-03 12:23:02.711841",
+ "modified_by": "hns.ashishr@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Locality Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

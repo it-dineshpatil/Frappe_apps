@@ -1,0 +1,271 @@
+{
+ "actions": [],
+ "autoname": "field:code",
+ "creation": "2023-10-10 18:44:24.363450",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "mode",
+  "document_type",
+  "apply_to",
+  "docevent",
+  "message_type",
+  "is_child",
+  "child_doctype",
+  "child_field",
+  "event_field",
+  "enabled",
+  "is_standard",
+  "apply_onload",
+  "disable_save",
+  "column_break_z51d4",
+  "display_field",
+  "insert_after",
+  "font_size",
+  "color",
+  "background_color",
+  "section_break_a2na4",
+  "message",
+  "section_break_suy3",
+  "data_query",
+  "json_base_parameter",
+  "css",
+  "sample",
+  "clientscript",
+  "code"
+ ],
+ "fields": [
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Doctype",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "event_field",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Event Field",
+   "mandatory_depends_on": "eval: doc.show_message == 0"
+  },
+  {
+   "default": "13",
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "font_size",
+   "fieldtype": "Int",
+   "label": "Font Size"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "is_standard",
+   "fieldtype": "Check",
+   "label": "Is Standard"
+  },
+  {
+   "fieldname": "column_break_z51d4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Information Display\"&& doc.apply_to != \"Lst\"",
+   "fieldname": "display_field",
+   "fieldtype": "Select",
+   "label": "Display Field",
+   "mandatory_depends_on": "eval: doc.show_message == 0",
+   "options": "\ncustom_html_display_1\ncustom_html_display_2\ncustom_html_display_3\ncustom_html_display_4\ncustom_html_display_5\ncustom_html_display_6\ncustom_html_display_7\ncustom_html_display_8\ncustom_html_display_9\ncustom_html_display_10\ncustom_html_display_11\ncustom_html_display_12\ncustom_html_display_13\ncustom_html_display_14\ncustom_html_display_15\ncustom_html_display_16\ncustom_html_display_17\ncustom_html_display_18\ncustom_html_display_19\ncustom_html_display_20\ncustom_list_display_1\ncustom_list_display_2\ncustom_list_display_3\ncustom_list_display_4\ncustom_list_display_5"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Information Display\" && doc.apply_to != \"Lst\"",
+   "fieldname": "insert_after",
+   "fieldtype": "Autocomplete",
+   "label": "Insert After",
+   "mandatory_depends_on": "eval: doc.mode == \"Information Display\""
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "color",
+   "fieldtype": "Color",
+   "label": "Font Color"
+  },
+  {
+   "default": "#dcedfc",
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "background_color",
+   "fieldtype": "Color",
+   "label": "Background Color"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Block/Show with Message\"",
+   "fieldname": "section_break_a2na4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "data_query",
+   "fieldtype": "Code",
+   "label": "Data Query",
+   "reqd": 1
+  },
+  {
+   "fieldname": "clientscript",
+   "fieldtype": "Data",
+   "label": "Client Script",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.is_child == 1",
+   "fieldname": "child_doctype",
+   "fieldtype": "Link",
+   "label": "Child DocType",
+   "mandatory_depends_on": "eval:doc.is_child == 1",
+   "options": "DocType"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.apply_to == \"Form\"",
+   "fieldname": "is_child",
+   "fieldtype": "Check",
+   "label": "Is Child"
+  },
+  {
+   "fieldname": "code",
+   "fieldtype": "Data",
+   "label": "Code",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "json_base_parameter",
+   "fieldtype": "Small Text",
+   "label": "Json Base Parameter"
+  },
+  {
+   "fieldname": "sample",
+   "fieldtype": "HTML"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.mode == \"Information Display\" && doc.apply_to == \"Form\" && doc.apply_to != \"Lst\"",
+   "fieldname": "apply_onload",
+   "fieldtype": "Check",
+   "label": "Apply Onload"
+  },
+  {
+   "default": "Validate",
+   "depends_on": "eval: doc.mode == \"Block/Show with Message\"",
+   "fieldname": "docevent",
+   "fieldtype": "Select",
+   "label": "DocEvent",
+   "options": "Insert\nValidate\nSave\nSubmit\nCancel\nDelete"
+  },
+  {
+   "depends_on": "eval: doc.mode == \"Block/Show with Message\"",
+   "fieldname": "message",
+   "fieldtype": "Long Text",
+   "label": "Message"
+  },
+  {
+   "default": "Message",
+   "depends_on": "eval: doc.mode == \"Block/Show with Message\"",
+   "fieldname": "message_type",
+   "fieldtype": "Select",
+   "label": "Message Type",
+   "options": "Message\nBlock\nConfirmation"
+  },
+  {
+   "default": "Form",
+   "depends_on": "eval: doc.mode == \"Information Display\"",
+   "fieldname": "apply_to",
+   "fieldtype": "Autocomplete",
+   "label": "Apply To",
+   "mandatory_depends_on": "eval: doc.show_message == 0",
+   "options": "[{\"label\":\"Form\",\"value\":\"Form\"},{\"label\":\"Quick Form\",\"value\":\"Quick Form\"},{\"label\":\"List\",\"value\":\"Lst\"}]"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval: doc.mode == \"Information Display\" && doc.apply_to == \"Quick Form\" && doc.apply_to != \"Lst\"",
+   "fieldname": "disable_save",
+   "fieldtype": "Check",
+   "label": "Disable Save"
+  },
+  {
+   "fieldname": "section_break_suy3",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "child_field",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Child Field"
+  },
+  {
+   "default": "Information Display",
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "label": "Mode",
+   "options": "Information Display\nBlock/Show with Message"
+  },
+  {
+   "fieldname": "css",
+   "fieldtype": "Code",
+   "label": "Css",
+   "options": "CSS"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-02 15:33:53.447939",
+ "modified_by": "hns.isha@gmail.com",
+ "module": "Hns Common",
+ "name": "HNS Info Display",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

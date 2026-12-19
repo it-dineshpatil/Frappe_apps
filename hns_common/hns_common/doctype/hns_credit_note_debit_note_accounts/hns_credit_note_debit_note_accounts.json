@@ -1,0 +1,200 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-01-25 13:42:08.099156",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "invoice_doc",
+  "invoice_no",
+  "invoice_amount",
+  "outstanding_amount",
+  "party",
+  "column_break_cipg",
+  "total_add_less",
+  "invoice_discount_per",
+  "billing_cycle_date",
+  "subtransaction_mode",
+  "section_break_rfq4",
+  "mode_1",
+  "item_1",
+  "amount_1",
+  "qty_1",
+  "additional_discount",
+  "column_break_ruaw",
+  "warehouse_1",
+  "account_1",
+  "invoice_1_series",
+  "remark_1",
+  "add"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "invoice_no",
+   "fieldtype": "Dynamic Link",
+   "in_list_view": 1,
+   "label": "Invoice No",
+   "options": "invoice_doc"
+  },
+  {
+   "fetch_from": "invoice_no.grand_total",
+   "fieldname": "invoice_amount",
+   "fieldtype": "Float",
+   "label": "Invoice Amount",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "amount_1",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Rate",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "default": "CNote",
+   "fieldname": "mode_1",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mode",
+   "options": "CNote\nDNote\nAdjustment"
+  },
+  {
+   "fieldname": "total_add_less",
+   "fieldtype": "Float",
+   "label": "Total Add Less",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "account_1",
+   "fieldtype": "Link",
+   "label": "Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "remark_1",
+   "fieldtype": "Data",
+   "label": "Remark"
+  },
+  {
+   "columns": 2,
+   "fieldname": "item_1",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "invoice_1_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Invoice Series"
+  },
+  {
+   "columns": 1,
+   "fetch_from": "invoice_no.outstanding_amount",
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Outstanding Amount",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "default": "1",
+   "fieldname": "qty_1",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Qty",
+   "precision": "2"
+  },
+  {
+   "fetch_from": "invoice_no.additional_discount_percentage",
+   "fieldname": "invoice_discount_per",
+   "fieldtype": "Float",
+   "label": "Invoice Discount Percentage",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "depends_on": "eval:doc.mode_1=='GR'",
+   "fieldname": "warehouse_1",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "column_break_cipg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rfq4",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_ruaw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "invoice_doc",
+   "fieldtype": "Select",
+   "label": "Invoice Doc",
+   "options": "\nSales Invoice\nPurchase Invoice",
+   "read_only": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "add",
+   "fieldtype": "Button",
+   "in_list_view": 1,
+   "label": "Add"
+  },
+  {
+   "columns": 1,
+   "fieldname": "additional_discount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Additional Discount"
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "label": "Party",
+   "read_only": 1
+  },
+  {
+   "fieldname": "billing_cycle_date",
+   "fieldtype": "Date",
+   "label": "Billing Cycle Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "subtransaction_mode",
+   "fieldtype": "Data",
+   "label": "Subtransaction Mode",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-05-20 15:39:22.483427",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Credit Note Debit Note Accounts",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

@@ -1,0 +1,485 @@
+/* .standard-sidebar-section{
+        background-color:blue;
+    } */
+
+@media (min-width: 768px) {
+    .standard-sidebar-section{
+        width:200px !important;
+    }
+  /* Styles applied to all devices with a viewport width of 768px or more */
+}
+
+@media (max-width: 600px) {
+    .standard-sidebar-section{
+        width:100px !important;
+    }
+  /* Styles applied to all devices with a viewport width of 600px or less */
+}
+
+
+
+
+[data-theme=erpnext_professional] {
+    --primary-color: #51c6ea;      /* Bright Cyan (from Navbar) */
+    --background-color: #F4F6F9;   /* Very Light Gray (for page background) */
+    --card-bg: #FFFFFF;            /* Pure White (for cards and widgets) */
+    --navbar-footer-bg: #51c6ea;   /* Bright Cyan (explicitly for Navbar) */
+
+    --accent-color: #e67e22;       /* A warm orange for hover/accent, provides good contrast */
+    --text-color: #343a40;         /* Dark Gray (for main text) */
+    --text-color-light: #6c757d;   /* Muted Gray (for secondary text) */
+    --table-header-bg: #E9ECEF;    /* Light Gray (for table headers and borders) */
+    --secondary-color: #F8F9FA;    /* Off-white (used for secondary buttons/elements) */
+    
+    /* --- UI Properties --- */
+    --transition: all 0.3s ease;
+    --border-radius: 6px;          /* Slightly softer corners */
+    --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07); /* Subtle shadow for depth */
+
+    /* --- Frappe specific overrides --- */
+    --primary: var(--primary-color);
+    --bg-color: var(--background-color);
+    --fg-color: var(--card-bg);
+    --border-color: var(--table-header-bg);
+}
+
+
+
+[data-theme=erpnext_professional] * {
+    box-sizing: border-box;
+    transition: var(--transition);
+}
+
+[data-theme=erpnext_professional] body {
+    background-color: var(--background-color) !important;
+    color: var(--text-color) !important;
+    font-family: 'Inter', sans-serif; /* Modern font */
+    line-height: 1.6;
+}
+
+
+/* 
+--------------------------------------------------------------------------------
+ PART 4: NAVBAR
+--------------------------------------------------------------------------------
+*/
+[data-theme=erpnext_professional] .navbar {
+    background-color: var(--navbar-footer-bg) !important;
+    padding: 1rem 2rem;
+    box-shadow: var(--box-shadow);
+}
+
+
+
+[data-theme=erpnext_professional] .navbar-nav svg {
+    fill: #FFFFFF !important;
+}
+
+
+
+[data-theme=erpnext_professional] #navbar-breadcrumbs li a {
+    color: #FFFFFF !important;
+    font-weight: 500;
+}
+
+[data-theme=erpnext_professional] #navbar-breadcrumbs li a::before {
+    content: '›';
+    margin-right: 8px;
+    color: #FFFFFF;
+}
+
+
+
+[data-theme=erpnext_professional] .input-group.search-bar.text-muted {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border-radius: var(--border-radius);
+    padding: 2px;
+}
+
+[data-theme=erpnext_professional] .input-group.search-bar.text-muted .form-control{
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+    border: none !important;
+}
+ 
+[data-theme=erpnext_professional] .input-group.search-bar.text-muted .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+
+[data-theme=erpnext_professional] .btn-reset.nav-link span {
+    color: #FFFFFF !important;
+}
+
+/* [data-theme=erpnext_professional] .btn-reset.nav-link span svg {
+    stroke: #da0c0c !important;
+    
+} */
+
+/* 
+--------------------------------------------------------------------------------
+ PART 5: MENUBAR (SIDEBAR)
+--------------------------------------------------------------------------------
+*/
+[data-theme=erpnext_professional] .standard-sidebar-item {
+    border-radius: var(--border-radius);
+    margin-bottom: 5px;
+}
+
+[data-theme=erpnext_professional] .standard-sidebar .standard-sidebar-item:not(.selected) a {
+    color: var(--text-color) !important;
+}
+
+[data-theme=erpnext_professional] .desk-sidebar-item.standard-sidebar-item.selected, 
+[data-theme=erpnext_professional] .desk-sidebar-item.standard-sidebar-item.selected span {
+    background-color: var(--primary-color) !important;
+    color: #FFFFFF !important;
+}
+
+[data-theme=erpnext_professional] .desk-sidebar-item.standard-sidebar-item:hover, 
+[data-theme=erpnext_professional] .desk-sidebar-item.standard-sidebar-item:hover span {
+    background-color: var(--accent-color) !important;
+    color: #FFFFFF !important;
+}
+
+/* 
+--------------------------------------------------------------------------------
+ PART 6: BUTTONS
+--------------------------------------------------------------------------------
+*/
+[data-theme=erpnext_professional] .btn-primary, 
+[data-theme=erpnext_professional] .btn-primary:active {
+    background-color: var(--primary-color) !important;
+    color: #FFFFFF !important;
+    border-radius: var(--border-radius);
+    padding: 8px 16px;
+    font-weight: 500;
+    border: none;
+}
+
+[data-theme=erpnext_professional] .btn-primary:hover {
+    background-color: var(--accent-color) !important;
+    border-color: var(--accent-color) !important;
+}
+
+[data-theme=erpnext_professional] .btn.btn-default, 
+[data-theme=erpnext_professional] .btn.btn-default:active, 
+[data-theme=erpnext_professional] .btn.btn-secondary {
+    background-color: var(--secondary-color) !important;
+    color: var(--text-color) !important;
+    border-radius: var(--border-radius);
+    border: 1px solid var(--table-header-bg);
+}
+
+[data-theme=erpnext_professional] .btn.btn-default:hover, 
+[data-theme=erpnext_professional] .btn.btn-secondary:hover {
+    background-color: var(--accent-color) !important;
+    color: #FFFFFF !important;
+    border-color: var(--accent-color);
+}
+
+[data-theme=erpnext_professional] .btn.btn-default svg, 
+[data-theme=erpnext_professional] .btn.btn-secondary svg {
+    stroke: var(--text-color) !important;
+    fill: var(--text-color) !important;
+}
+
+[data-theme=erpnext_professional] .btn.btn-default:hover svg, 
+[data-theme=erpnext_professional] .btn.btn-secondary:hover svg {
+    stroke: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+
+/* 
+--------------------------------------------------------------------------------
+ PART 7: MAIN CONTENT & CARDS
+--------------------------------------------------------------------------------
+*/
+[data-theme=erpnext_professional] .content.page-container, 
+[data-theme=erpnext_professional] .page-head {
+    background-color: var(--background-color) !important;
+    
+}
+
+[data-theme=erpnext_professional] .layout-main-section, 
+[data-theme=erpnext_professional] .row.form-section.card-section.visible-section {
+    background-color: var(--card-bg) !important;
+    border-radius: var(--border-radius) !important;
+    box-shadow: var(--box-shadow);
+    padding: 1.5rem;
+    border: 1px solid var(--table-header-bg);
+}
+
+[data-theme=erpnext_professional] .page-form.flex, 
+[data-theme=erpnext_professional] .widget {
+    background-color: var(--card-bg) !important;
+    border-radius: var(--border-radius);
+}
+
+/* 
+--------------------------------------------------------------------------------
+ PART 8: TABLES & LIST VIEW
+--------------------------------------------------------------------------------
+*/
+[data-theme=erpnext_professional] .list-row-head {
+    background-color: var(--table-header-bg) !important;
+    font-weight: 600;
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+
+[data-theme=erpnext_professional] .list-row-head .list-header-subject {
+    color: var(--text-color) !important;
+}
+
+[data-theme=erpnext_professional] .list-row {
+    background-color: var(--card-bg) !important;
+    color: var(--text-color) !important;
+    border-bottom: 1px solid var(--table-header-bg);
+}
+[data-theme=erpnext_professional] .list-row:hover {
+    background-color: var(--secondary-color) !important;
+}
+
+/* 
+--------------------------------------------------------------------------------
+ PART 9: WIDGETS
+--------------------------------------------------------------------------------
+*/
+[data-theme=erpnext_professional] .widget.number-widget-box {
+    background-color: var(--card-bg) !important;
+    border: 1px solid var(--table-header-bg) !important;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    box-shadow: var(--box-shadow);
+}
+
+[data-theme=erpnext_professional] .widget-head, 
+[data-theme=erpnext_professional] .widget-label, 
+[data-theme=erpnext_professional] .widget-title, 
+[data-theme=erpnext_professional] .widget-body, 
+[data-theme=erpnext_professional] .widget-content div.number {
+    color: var(--text-color) !important;
+}
+
+/* 
+--------------------------------------------------------------------------------
+ PART 10: RESPONSIVE ADJUSTMENTS
+--------------------------------------------------------------------------------
+*/
+@media (max-width: 992px) {
+    [data-theme=erpnext_professional] .navbar {
+        padding: 1rem;
+    }
+    [data-theme=erpnext_professional] .layout-main-section {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    [data-theme=erpnext_professional] .navbar-brand {
+        font-size: 1.2rem;
+    }
+    [data-theme=erpnext_professional] .btn-primary, 
+    [data-theme=erpnext_professional] .btn.btn-default {
+        padding: 6px 12px;
+    }
+    [data-theme=erpnext_professional] .for-login {
+        padding: 1.5rem;
+    }
+    [data-theme=erpnext_professional] .login-content.page-card {
+        width: 100% !important;
+        padding: 1rem !important;
+    }
+}
+
+
+
+
+/* 1. Input field ko icon ke liye taiyar karein */
+[data-theme=erpnext_professional] .input-group.search-bar.text-muted .form-control {
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='rgba(255,255,255,0.7)' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='feather feather-search'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'%3E%3C/line%3E%3C/svg%3E") !important;
+    
+    background-repeat: no-repeat !important;
+    background-position: 12px center !important; /* Left se 12px door aur vertically center */
+
+    padding-left: 40px !important; /* Icon (16px) + Space (24px) */
+}
+
+/* 2. HTML wale original icon ko chhupa dein (Hide) kyunki humne use background mein daal diya hai */
+[data-theme=erpnext_professional] .input-group.search-bar.text-muted .search-icon {
+    display: none !important;
+}
+
+
+/* --- A. Form Layout & Sections --- */
+[data-theme=erpnext_professional] .form-layout {
+    padding: 24px;
+}
+
+[data-theme=erpnext_professional] .section-head {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-heading);
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+
+
+[data-theme=erpnext_professional] .frappe-control .form-control[data-fieldtype="Select"] {
+    height: 36px; /* Match the height of other input fields */
+    padding-top: 0;
+    padding-bottom: 0;
+    -webkit-appearance: none; /* Removes default OS styling on select */
+    -moz-appearance: none;
+    appearance: none;
+}
+
+[data-theme=erpnext_professional] .frappe-control .control-input-wrapper {
+    position: relative;
+}
+
+
+/* --- D. Labels --- */
+[data-theme=erpnext_professional] .frappe-control .control-label {
+    color: var(--text-color);
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+/* --- Styling the Required Field Asterisk (*) --- */
+[data-theme=erpnext_professional] .control-label.reqd::after {
+    content: " *" !important;     /* Ensure the asterisk is always shown */
+    color: #E53E3E !important;     /* A modern, bright red color */
+    font-weight: 600 !important;   /* Make it slightly bold */
+    font-size: 1.1em;              /* Make it a tiny bit larger than the label text */
+    position: relative;
+    top: 1px;                      /* Adjust vertical alignment if needed */
+}
+
+/* --- C. Styling Form Tabs --- */
+[data-theme=erpnext_professional] .form-tabs-list {
+    /* This adds the grey line at the very bottom of the tab container. */
+    border-bottom: 1px solid var(--border-color) !important;
+    margin-bottom: 10px !important; /* Creates space below the tabs */
+}
+
+/* [data-theme=erpnext_professional] .form-tabs-list .form-tabs .nav-item .nav-link.active {
+    font-weight: 600;
+    border-bottom: 2px solid #E53E3E !important; /* ही लाइन बदला */
+    /* color: var(--text-color); /* जर टेक्स्टचा रंग बदलायचा नसेल तर हा ठेवू शकता */
+    /* padding-bottom: 9px; आवश्यकतेनुसार ऍडजस्ट करा */
+/* } */ */ */
+
+
+
+
+
+/* This styles the individual tab links (Details, Payments, etc.) */
+[data-theme=erpnext_professional] .form-tabs-list .nav-item {
+    padding: 4px 0; /* Add a little vertical space */
+    margin-right: 28px; /* Space between each tab item */
+    border-bottom: 2px solid transparent; /* This is the indicator line, invisible by default */
+    margin-bottom: -1px; /* This is a trick to make our bottom border overlap the container's border */
+}
+
+
+
+
+/* SELECTOR: Targets the .form-control class which is on all inputs, textareas, and selects. */
+
+[data-theme=erpnext_professional] .form-control {
+    background-color: #F8F9FA !important; /* The light grey background */
+    border: 1px solid transparent !important; /* Invisible border by default */
+    border-radius: 6px !important;
+    height: 38px;
+    box-shadow: none !important;
+    transition: all 0.2s ease-in-out !important; /* Smooth animation */
+}
+
+/* This style applies ONLY when you CLICK any input */
+[data-theme=erpnext_professional] .form-control:focus {
+    background-color: #FFFFFF !important;
+    border: 1px solid #1bc4f7 !important; /* Your theme's primary blue color */
+    /* box-shadow: none !important; */
+    box-shadow: 0 0 10px rgba(81, 198, 234, 0.6) !important;
+}
+
+
+
+/* --- 1. MAIN FORM CARD --- */
+/* This targets the main container of the form and makes it a "card". */
+[data-theme=erpnext_professional] .form-layout {
+    background-color: var(--card-bg) !important; /* White background */
+    border: 1px solid #E2E8F0 !important;      /* Light grey border, same as Lazy Ledgers */
+    border-radius: 8px !important;              /* Rounded corners */
+    padding: 24px !important;                   /* Inner spacing */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06) !important; /* Subtle shadow */
+}
+
+
+
+/* --- 1. Main Sidebar Container --- */
+[data-theme=erpnext_professional] .body-sidebar {
+    background-color: solid #FFFFF1 !important;
+    border-right: 2px solid #e2e8f0 !important;
+    border-left: 2px solid rgb(0, 191, 255);
+    /* width: 240px !important; */
+    
+}
+
+
+/* Aur jab sidebar collapsed ho, icon ko center mein align karo */
+[data-theme=erpnext_professional] body:not(.sidebar-expanded) .standard-sidebar-item .item-anchor {
+    padding: 1px 0 !important;
+    display: flex;
+    /* justify-content: center; Center the icon horizontally */
+    align-items: center;    /* Center the icon vertically */
+}
+[data-theme=erpnext_professional] .standard-sidebar-section {
+    width: 100% !important;
+    background-color: transparent !important;
+}
+
+
+/* This is the CORRECT selector for the text and icon wrapper */
+[data-theme=erpnext_professional] .sidebar-item-label {
+    color: #4A5568 !important; /* Default text color: Dark Grey */
+    font-weight: 500 !important;
+    font-size: 14px !important;
+}
+
+
+
+/* --- 3. Hover Effect (for inactive items) --- */
+[data-theme=erpnext_professional] .standard-sidebar-item:not(.active):hover a.item-anchor {
+    background-color: #faf8f8 !important; /* Light grey background on the link */
+    
+}
+
+/* --- Hover Effect for INACTIVE items (Light Blue background, Blue Text/Icon, like Lazy Ledgers) --- */
+/* Target the item-anchor for hover effect */
+[data-theme=erpnext_professional] .standard-sidebar-item:not(.active):hover .item-anchor {
+    background-color: #e7f3ff !important; /* Light blue background on hover */
+    /* border-left: 4px solid #51c6ea !important; /*Blue border on hover */
+}
+
+/* Hover text color for INACTIVE items */
+[data-theme=erpnext_professional] .standard-sidebar-item:not(.active):hover .sidebar-item-label {
+    color: #51c6ea !important; /* Blue text on hover */
+}
+
+/* Hover icon stroke/fill color for INACTIVE items */
+[data-theme=erpnext_professional] .standard-sidebar-item:not(.active):hover .sidebar-item-icon svg {
+    stroke: #51c6ea !important; /* Blue icon stroke on hover */
+    fill: none !important;
+}
+
+
+
+[data-theme=erpnext_professional] .standard-sidebar-item.active-sidebar {
+    border: 2px solid var(--primary-color) !important; 
+    box-shadow: 0 0 10px rgba(81, 198, 234, 0.6) !important;
+}   

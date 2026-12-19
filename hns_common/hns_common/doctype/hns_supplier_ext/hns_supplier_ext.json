@@ -1,0 +1,115 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{ref_doctype}-{ref_voucher}",
+ "creation": "2025-11-05 16:26:38.831970",
+ "default_view": "List",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "ref_doctype",
+  "column_break_td7p",
+  "ref_voucher",
+  "micro_dimensions_section",
+  "custom_hns_dim_account",
+  "custom_hns_dim_employee",
+  "custom_hns_dim_department",
+  "custom_hns_dim_sales_order",
+  "column_break_2edn",
+  "custom_hns_dim_vehicle",
+  "custom_hns_dim_premise"
+ ],
+ "fields": [
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "label": "Doctype",
+   "options": "DocType",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "column_break_td7p",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "ref_voucher",
+   "fieldtype": "Dynamic Link",
+   "label": "Voucher",
+   "options": "ref_doctype",
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "micro_dimensions_section",
+   "fieldtype": "Section Break",
+   "label": "Micro Dimensions"
+  },
+  {
+   "fieldname": "custom_hns_dim_account",
+   "fieldtype": "Link",
+   "label": "Account Hns Dimension",
+   "options": "Hns Dim Account Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_employee",
+   "fieldtype": "Link",
+   "label": "Employee Hns Dimension",
+   "options": "Hns Dim Employee Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_department",
+   "fieldtype": "Link",
+   "label": "Department Hns Dimension",
+   "options": "Hns Dim Department Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_sales_order",
+   "fieldtype": "Link",
+   "label": "HNS Dim Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "column_break_2edn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "custom_hns_dim_vehicle",
+   "fieldtype": "Link",
+   "label": "Vehicle Hns Dimension",
+   "options": "Hns Dim Vehicle Master"
+  },
+  {
+   "fieldname": "custom_hns_dim_premise",
+   "fieldtype": "Link",
+   "label": "Premise Hns Dimension",
+   "options": "Hns Dim Premise Master"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-11-05 16:28:39.722996",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Supplier Ext",
+ "naming_rule": "Expression",
+ "owner": "hns.komal@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

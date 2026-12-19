@@ -1,0 +1,95 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{company}-{year_code}",
+ "creation": "2025-08-07 11:50:31.019933",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_cv9w",
+  "company",
+  "column_break_ssea",
+  "year_code",
+  "section_break_kopc",
+  "share_details",
+  "total_share",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_cv9w",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "column_break_ssea",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "year_code",
+   "fieldtype": "Link",
+   "label": "Year Code",
+   "options": "Fiscal Year"
+  },
+  {
+   "fieldname": "section_break_kopc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "share_details",
+   "fieldtype": "Table",
+   "label": "Share Details",
+   "options": "Hns Profit Share Item"
+  },
+  {
+   "fieldname": "total_share",
+   "fieldtype": "Float",
+   "label": "Total Share",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hns Profit Share",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-08 14:44:11.245535",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Profit Share",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

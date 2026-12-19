@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-18 12:24:56.937143",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "company",
+  "document_type",
+  "override_existing",
+  "column_break_ibgo",
+  "party",
+  "voucher_no",
+  "update_detail",
+  "section_break_urwv",
+  "data_info"
+ ],
+ "fields": [
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "label": "Document Type",
+   "options": "DocType"
+  },
+  {
+   "default": "0",
+   "fieldname": "override_existing",
+   "fieldtype": "Check",
+   "label": "Override Existing"
+  },
+  {
+   "fieldname": "column_break_ibgo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "party",
+   "fieldtype": "Link",
+   "label": "Party",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "voucher_no",
+   "fieldtype": "Dynamic Link",
+   "label": "Voucher No",
+   "options": "document_type"
+  },
+  {
+   "fieldname": "update_detail",
+   "fieldtype": "Button",
+   "label": "Update Detail"
+  },
+  {
+   "fieldname": "section_break_urwv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "data_info",
+   "fieldtype": "HTML"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2024-10-18 17:04:07.873075",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Micro Dimension Updation Tool - Hns Tool",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

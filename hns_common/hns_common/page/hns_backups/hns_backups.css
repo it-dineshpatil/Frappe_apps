@@ -1,0 +1,34 @@
+.download-backups {
+	font-size: var(--text-base);
+}
+
+.download-backup-card {
+	display: block;
+	text-decoration: none;
+	margin-bottom: var(--margin-lg);
+}
+
+.download-backup-card:hover {
+	box-shadow: var(--shadow-md);
+	text-decoration: none;
+}
+
+.db-backup {
+    background-color: #c2d4f6; 
+}
+
+.json-backup {
+    background-color: #3c964d38; 
+}
+
+.private-backup {
+    background-color: #ffe5e5; 
+}
+
+.public-backup {
+    background-color: #e8590f57; 
+}
+
+/* #e416a336 pink */
+/* #0fe8c85c green */
+/* #c2d4f6 blue */

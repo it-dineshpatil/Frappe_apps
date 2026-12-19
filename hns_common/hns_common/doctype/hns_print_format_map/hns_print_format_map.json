@@ -1,0 +1,68 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:print_format",
+ "creation": "2025-08-06 13:25:45.137471",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "doc_type",
+  "print_format",
+  "multi_company",
+  "hns_company"
+ ],
+ "fields": [
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "label": "DocType",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "label": "Print Format",
+   "options": "Print Format",
+   "unique": 1
+  },
+  {
+   "fieldname": "multi_company",
+   "fieldtype": "Table MultiSelect",
+   "label": "Company",
+   "options": "Hns Company"
+  },
+  {
+   "fieldname": "hns_company",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Hns Company"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-06 13:34:13.640228",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Print Format Map",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

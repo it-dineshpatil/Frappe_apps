@@ -1,0 +1,94 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-27 16:05:45.060454",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "document",
+  "ref_date",
+  "ref_amount",
+  "attachment_header",
+  "ref_doc_no",
+  "doc_type",
+  "ref_qty",
+  "docname"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "docname",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "DocName"
+  },
+  {
+   "columns": 1,
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "label": "Document Type",
+   "options": "Hns Analytics Master"
+  },
+  {
+   "columns": 1,
+   "fieldname": "document",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "Attachment Link"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ref_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Ref Date"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ref_amount",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Ref Amount",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ref_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Ref Qty",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ref_doc_no",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ref Doc No"
+  },
+  {
+   "columns": 3,
+   "fieldname": "attachment_header",
+   "fieldtype": "Data",
+   "label": "Attachment Header",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-01 15:46:19.913619",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Doc Attachment",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

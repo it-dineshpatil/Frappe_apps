@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:GWS-{base_doctype}-{base_field}",
+ "creation": "2024-09-09 12:10:25.412248",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_etiz",
+  "base_doctype",
+  "base_field",
+  "details",
+  "doctypes"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_etiz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "bold": 1,
+   "fieldname": "base_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "DocType",
+   "link_filters": "[[\"DocType\",\"issingle\",\"=\",0]]",
+   "no_copy": 1,
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "label": "Details",
+   "options": "Hns Global Web Search Item"
+  },
+  {
+   "fieldname": "doctypes",
+   "fieldtype": "Table",
+   "label": "DocTypes",
+   "options": "Hns Global Web Search DocType"
+  },
+  {
+   "bold": 1,
+   "fieldname": "base_field",
+   "fieldtype": "Autocomplete",
+   "label": "Base Field",
+   "no_copy": 1,
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-09-13 17:44:49.019504",
+ "modified_by": "hns.nakibgarana@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns Global Web Search",
+ "naming_rule": "Expression",
+ "owner": "hns.nakibgarana@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

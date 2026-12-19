@@ -1,0 +1,37 @@
+.table-container {
+    width: 100%;
+    overflow-x: auto;  
+    display: block;
+}
+
+#quotation_table {
+    border-collapse: collapse;
+    table-layout: fixed; 
+    width: max-content;   
+    min-width: 800px;
+}
+
+#quotation_table thead th {
+    background-color: #afd8ef;
+    font-weight: bold;
+    text-align: center;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+#quotation_table td, 
+#quotation_table th {
+    border: 1px solid #ddd;
+    padding: 3px;
+    word-wrap: break-word;
+    text-align: center;
+    font-size: small;
+}
+
+#quotation_table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+#quotation_table tr:hover {
+    background-color: #f1f1f1;
+}

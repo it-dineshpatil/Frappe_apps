@@ -1,0 +1,94 @@
+{
+ "actions": [],
+ "creation": "2026-06-10 16:30:31.158861",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "client_details_tab",
+  "live_site",
+  "column_break_e7vs",
+  "qc_site",
+  "section_break_pkpc",
+  "client_code",
+  "app_and_module_list",
+  "column_break_7g3n",
+  "client_name",
+  "role_for_attachment_remove"
+ ],
+ "fields": [
+  {
+   "fieldname": "live_site",
+   "fieldtype": "Data",
+   "label": "Live Site"
+  },
+  {
+   "fieldname": "column_break_e7vs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "qc_site",
+   "fieldtype": "Data",
+   "label": "QC Site"
+  },
+  {
+   "fieldname": "section_break_pkpc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "client_code",
+   "fieldtype": "Data",
+   "label": "Client Code"
+  },
+  {
+   "fieldname": "column_break_7g3n",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "client_name",
+   "fieldtype": "Data",
+   "label": "Client Name"
+  },
+  {
+   "fieldname": "client_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Client Details"
+  },
+  {
+   "fieldname": "app_and_module_list",
+   "fieldtype": "Long Text",
+   "label": "App and Module List"
+  },
+  {
+   "description": "Define Role for Allow User to Remove Attachment After Submit on Document\n<br>\nEg :- Rol 1, Role 2, etc ..",
+   "fieldname": "role_for_attachment_remove",
+   "fieldtype": "Data",
+   "label": "Role For Attachment Remove"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-10-03 12:26:09.658820",
+ "modified_by": "hns.rinkita@gmail.com",
+ "module": "Hns Common",
+ "name": "Hns System Parameter",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

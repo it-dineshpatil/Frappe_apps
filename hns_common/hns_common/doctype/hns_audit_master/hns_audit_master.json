@@ -1,0 +1,134 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-04-07 12:54:59.875238",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mode",
+  "create_allowed_user",
+  "create_allowed_user_list",
+  "show_allowed_user",
+  "show_allowed_user_list",
+  "client_script_id",
+  "column_break_nwyp",
+  "reference_doctype",
+  "action_allowed_user",
+  "action_allowed_user_list",
+  "status_allowed_user",
+  "status_allowed_user_list",
+  "disabled"
+ ],
+ "fields": [
+  {
+   "fieldname": "mode",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Mode",
+   "options": "Access Control"
+  },
+  {
+   "fieldname": "create_allowed_user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Query Allowed User",
+   "options": "Multi User"
+  },
+  {
+   "fieldname": "create_allowed_user_list",
+   "fieldtype": "Data",
+   "label": "Create Allowed User List",
+   "read_only": 1,
+   "width": "500"
+  },
+  {
+   "fieldname": "show_allowed_user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Show Allowed User",
+   "options": "Multi User"
+  },
+  {
+   "fieldname": "show_allowed_user_list",
+   "fieldtype": "Data",
+   "label": "Show Allowed User List",
+   "read_only": 1,
+   "width": "500"
+  },
+  {
+   "fieldname": "column_break_nwyp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Reference Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "action_allowed_user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Action Allowed User",
+   "options": "Multi User"
+  },
+  {
+   "fieldname": "action_allowed_user_list",
+   "fieldtype": "Data",
+   "label": "Action Allowed User List",
+   "read_only": 1,
+   "width": "500"
+  },
+  {
+   "fieldname": "status_allowed_user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Status Allowed User",
+   "options": "Multi User"
+  },
+  {
+   "fieldname": "status_allowed_user_list",
+   "fieldtype": "Data",
+   "label": "Status Allowed User List",
+   "read_only": 1,
+   "width": "500"
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "label": "Disabled"
+  },
+  {
+   "fieldname": "client_script_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Client Script ID",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-07-28 10:44:48.099461",
+ "modified_by": "Administrator",
+ "module": "Hns Common",
+ "name": "Hns Audit Master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
