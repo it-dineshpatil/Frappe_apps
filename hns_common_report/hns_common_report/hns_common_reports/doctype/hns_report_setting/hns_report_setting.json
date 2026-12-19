@@ -1,0 +1,210 @@
+{
+ "actions": [],
+ "autoname": "field:report",
+ "creation": "2024-01-22 12:17:05.153293",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "report",
+  "report_filter_field",
+  "section_break_ltzz",
+  "header",
+  "footer_details_section",
+  "footer",
+  "section_break_jbzh",
+  "print_run_date_time",
+  "print_user_in_footer",
+  "custom_html_template",
+  "group_wise_page_break",
+  "group_name",
+  "column_break_7bvc",
+  "print_report_header",
+  "print_standard_filters_in_footer",
+  "print_filters_in_header_except_checkbox",
+  "zero_value_hide",
+  "disable",
+  "section_break_sfdv",
+  "report_html",
+  "generate_default_template",
+  "section_break_og7w",
+  "hns_report_custom_filters"
+ ],
+ "fields": [
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "report",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Report",
+   "options": "Report",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Eg:- \n<h6>Company : .{filt_company}.<br>\n\tPeriod : .{filt_fdat}. To .{filt_tdat}.<br>\n\tCustomer: .{[\"hns_name\",\"filt_customer\"]}.<br>\n\tAddress: .{[\"hns_pty_address\",\"filt_customer\"]}.<br>\n\tMobile: .{[\"Customer\",\"filt_customer\",\"mobile_no\"]}.\n</h6>",
+   "fieldname": "report_filter_field",
+   "fieldtype": "Select",
+   "label": "Report Filter Field"
+  },
+  {
+   "fieldname": "section_break_ltzz",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_in_quick_entry": 1,
+   "fieldname": "header",
+   "fieldtype": "Code",
+   "label": "Header",
+   "options": "JS"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:doc.footer",
+   "fieldname": "footer_details_section",
+   "fieldtype": "Section Break",
+   "label": "Footer Details"
+  },
+  {
+   "fieldname": "footer",
+   "fieldtype": "Code",
+   "label": "Footer",
+   "options": "JS"
+  },
+  {
+   "fieldname": "section_break_jbzh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "print_run_date_time",
+   "fieldtype": "Check",
+   "label": "Print Run Date Time"
+  },
+  {
+   "default": "1",
+   "fieldname": "print_user_in_footer",
+   "fieldtype": "Check",
+   "label": "Print User in Footer"
+  },
+  {
+   "default": "0",
+   "fieldname": "custom_html_template",
+   "fieldtype": "Check",
+   "label": "Custom HTML Template"
+  },
+  {
+   "default": "0",
+   "fieldname": "group_wise_page_break",
+   "fieldtype": "Check",
+   "label": "Group Wise Page Break"
+  },
+  {
+   "depends_on": "eval:doc.group_wise_page_break",
+   "fieldname": "group_name",
+   "fieldtype": "Data",
+   "label": "Group Name"
+  },
+  {
+   "fieldname": "column_break_7bvc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "print_report_header",
+   "fieldtype": "Check",
+   "label": "Print Report Header"
+  },
+  {
+   "default": "1",
+   "fieldname": "print_standard_filters_in_footer",
+   "fieldtype": "Check",
+   "label": "Print Standard Filters in Footer"
+  },
+  {
+   "default": "0",
+   "fieldname": "print_filters_in_header_except_checkbox",
+   "fieldtype": "Check",
+   "label": "Print Filters in Header Except CheckBox"
+  },
+  {
+   "default": "1",
+   "fieldname": "zero_value_hide",
+   "fieldtype": "Check",
+   "label": "Zero Value Hide"
+  },
+  {
+   "default": "0",
+   "fieldname": "disable",
+   "fieldtype": "Check",
+   "label": "Disable"
+  },
+  {
+   "fieldname": "section_break_sfdv",
+   "fieldtype": "Section Break"
+  },
+  {
+   "depends_on": "eval:doc.custom_html_template",
+   "fieldname": "report_html",
+   "fieldtype": "Code",
+   "label": "HTML",
+   "options": "Jinja"
+  },
+  {
+   "depends_on": "eval:doc.custom_html_template",
+   "fieldname": "generate_default_template",
+   "fieldtype": "Button",
+   "label": "Generate Default Template"
+  },
+  {
+   "fieldname": "section_break_og7w",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "hns_report_custom_filters",
+   "fieldtype": "Table",
+   "label": "Hns Report Custom Filters",
+   "options": "Hns Report Custom Filters"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-22 16:51:28.690272",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Report Setting",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

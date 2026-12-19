@@ -1,0 +1,104 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-05-22 11:36:37.832775",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_wmj6",
+  "base_doctype",
+  "report_mode",
+  "field_list",
+  "where_cond",
+  "group_by",
+  "order_by",
+  "reference_field_list",
+  "ask_company"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_wmj6",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "base_doctype",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": " Base Doctype",
+   "options": "DocType"
+  },
+  {
+   "description": "If you have to set fields of your choice then write them as:\nposting_date,credit,debit",
+   "fieldname": "field_list",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Field List"
+  },
+  {
+   "description": "Provide where condition i.e. in format of sql e.g.\nposting_date >= '2026-04-01' and (customer = 'xyz' or customer like '%abc%')",
+   "fieldname": "where_cond",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Where Condition"
+  },
+  {
+   "description": "grouping of data in sql, e.g. posting_date,customer",
+   "fieldname": "group_by",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Group by"
+  },
+  {
+   "description": "Sorting option / sequence e.g. customer,posting_date",
+   "fieldname": "order_by",
+   "fieldtype": "Data",
+   "label": "Order by"
+  },
+  {
+   "fieldname": "report_mode",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Report Mode"
+  },
+  {
+   "description": "If you have to set fields of your choice then write them as:\nposting_date,credit,debit",
+   "fieldname": "reference_field_list",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Reference Field List"
+  },
+  {
+   "default": "0",
+   "description": "<small>Tick if you want to be asked for the company name. Leave unchecked if you want merged company Report</small>",
+   "fieldname": "ask_company",
+   "fieldtype": "Check",
+   "label": "Ask Company"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-06-05 18:46:13.059237",
+ "modified_by": "sailesh.khawani@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Waba Parameter Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

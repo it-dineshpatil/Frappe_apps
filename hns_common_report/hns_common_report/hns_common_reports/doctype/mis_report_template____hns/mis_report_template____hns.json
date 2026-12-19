@@ -1,0 +1,122 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "creation": "2024-08-02 17:26:18.177615",
+ "description": "MIS",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "report_name",
+  "report_header",
+  "column_break_yusdb",
+  "description",
+  "column_break_sbmq",
+  "max_big_columns",
+  "max_med_columns",
+  "max_small_columns",
+  "column_break_oyax",
+  "big_column_width",
+  "med_column_width",
+  "small_column_width",
+  "section_break_wjq0",
+  "details"
+ ],
+ "fields": [
+  {
+   "fieldname": "report_name",
+   "fieldtype": "Data",
+   "label": "Report Name"
+  },
+  {
+   "fieldname": "report_header",
+   "fieldtype": "Data",
+   "label": "Report Header"
+  },
+  {
+   "fieldname": "column_break_yusdb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "column_break_sbmq",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "max_big_columns",
+   "fieldtype": "Data",
+   "label": "Max Big Columns"
+  },
+  {
+   "fieldname": "max_med_columns",
+   "fieldtype": "Data",
+   "label": "Max Med Columns"
+  },
+  {
+   "fieldname": "max_small_columns",
+   "fieldtype": "Data",
+   "label": " Max Small Columns"
+  },
+  {
+   "fieldname": "column_break_oyax",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "big_column_width",
+   "fieldtype": "Data",
+   "label": "Big Column Width"
+  },
+  {
+   "fieldname": "med_column_width",
+   "fieldtype": "Data",
+   "label": "Med Column Width"
+  },
+  {
+   "fieldname": "small_column_width",
+   "fieldtype": "Data",
+   "label": " Small Column Width"
+  },
+  {
+   "fieldname": "section_break_wjq0",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "label": "Details",
+   "options": "MIS Report Template Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-06 14:39:54.892629",
+ "modified_by": "hns.banerjee@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "MIS Report Template  - Hns",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "search_fields": "report_name",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "report_name",
+ "translated_doctype": 1
+}

@@ -1,0 +1,338 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-01 12:07:25.662589",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ledger_type",
+  "ledger_group",
+  "account_type",
+  "account",
+  "party_type",
+  "party",
+  "debit",
+  "credit",
+  "posting_date",
+  "document_status",
+  "against",
+  "voucher_type",
+  "voucher_subtype",
+  "voucher_no",
+  "remarks",
+  "is_cancelled",
+  "srno",
+  "invoice_details",
+  "tds_details",
+  "item_details",
+  "gl_details",
+  "running_balance",
+  "int_rate",
+  "days",
+  "interest",
+  "fiscal_year",
+  "is_opening",
+  "gl_entry_no",
+  "cost_center",
+  "debit_in_account_currency",
+  "credit_in_account_currency",
+  "account_currency",
+  "against_voucher_type",
+  "against_voucher",
+  "is_advance",
+  "custom_hns_dim_account",
+  "custom_hns_dim_employee",
+  "custom_hns_dim_department",
+  "custom_hns_dim_vehical",
+  "custom_hns_dim_premise",
+  "custom_hns_dim_vehicle",
+  "custom_hns_qty",
+  "custom_hns_dim_sales_order",
+  "custom_hns_doc_remarks",
+  "custom_hns_notes",
+  "custom_hns_domain",
+  "custom_hns_sub_transaction_mode"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "ledger_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Ledger Type"
+  },
+  {
+   "columns": 1,
+   "fieldname": "ledger_group",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Ledger Group"
+  },
+  {
+   "columns": 1,
+   "fieldname": "account_type",
+   "fieldtype": "Data",
+   "label": "Account Type"
+  },
+  {
+   "columns": 1,
+   "fieldname": "account",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account"
+  },
+  {
+   "columns": 1,
+   "fieldname": "party_type",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Party Type"
+  },
+  {
+   "columns": 1,
+   "fieldname": "party",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Party"
+  },
+  {
+   "columns": 1,
+   "fieldname": "debit",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Debit",
+   "precision": "2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "credit",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "credit"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "document_status",
+   "fieldtype": "Data",
+   "label": "Document Status"
+  },
+  {
+   "fieldname": "against",
+   "fieldtype": "Data",
+   "label": "Against"
+  },
+  {
+   "fieldname": "voucher_type",
+   "fieldtype": "Data",
+   "label": "Voucher Type"
+  },
+  {
+   "fieldname": "voucher_subtype",
+   "fieldtype": "Data",
+   "label": "Voucher Subtype"
+  },
+  {
+   "fieldname": "voucher_no",
+   "fieldtype": "Data",
+   "label": "Voucher No"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "is_cancelled",
+   "fieldtype": "Data",
+   "label": "Is Cancelled"
+  },
+  {
+   "fieldname": "srno",
+   "fieldtype": "Data",
+   "label": "srno"
+  },
+  {
+   "fieldname": "invoice_details",
+   "fieldtype": "Small Text",
+   "label": "Invoice Details"
+  },
+  {
+   "fieldname": "tds_details",
+   "fieldtype": "Data",
+   "label": "TDS Details"
+  },
+  {
+   "fieldname": "item_details",
+   "fieldtype": "Small Text",
+   "label": "Item Details"
+  },
+  {
+   "fieldname": "gl_details",
+   "fieldtype": "Small Text",
+   "label": "GL Details"
+  },
+  {
+   "fieldname": "running_balance",
+   "fieldtype": "Float",
+   "label": "Running Balance",
+   "precision": "2"
+  },
+  {
+   "fieldname": "int_rate",
+   "fieldtype": "Float",
+   "label": "Interest Rate"
+  },
+  {
+   "fieldname": "days",
+   "fieldtype": "Int",
+   "label": "Days"
+  },
+  {
+   "fieldname": "interest",
+   "fieldtype": "Float",
+   "label": "Interest",
+   "precision": "2"
+  },
+  {
+   "fieldname": "fiscal_year",
+   "fieldtype": "Data",
+   "label": "Fiscal Year"
+  },
+  {
+   "fieldname": "is_opening",
+   "fieldtype": "Data",
+   "label": "Is Opening"
+  },
+  {
+   "fieldname": "gl_entry_no",
+   "fieldtype": "Data",
+   "label": "GL Entry No"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Data",
+   "label": "Cost Center"
+  },
+  {
+   "fieldname": "debit_in_account_currency",
+   "fieldtype": "Currency",
+   "label": "Debit in Account Currency"
+  },
+  {
+   "fieldname": "credit_in_account_currency",
+   "fieldtype": "Currency",
+   "label": "Credit in Account Currency"
+  },
+  {
+   "fieldname": "account_currency",
+   "fieldtype": "Data",
+   "label": "Account Currency"
+  },
+  {
+   "fieldname": "against_voucher_type",
+   "fieldtype": "Data",
+   "label": "Against Voucher Type"
+  },
+  {
+   "fieldname": "against_voucher",
+   "fieldtype": "Data",
+   "label": "Against Voucher"
+  },
+  {
+   "fieldname": "is_advance",
+   "fieldtype": "Data",
+   "label": "Is Aadvance"
+  },
+  {
+   "fieldname": "custom_hns_dim_account",
+   "fieldtype": "Data",
+   "label": "Hns Dim Account"
+  },
+  {
+   "fieldname": "custom_hns_dim_employee",
+   "fieldtype": "Data",
+   "label": "Hns Dim Employee"
+  },
+  {
+   "fieldname": "custom_hns_dim_department",
+   "fieldtype": "Data",
+   "label": "Hns Dim Department"
+  },
+  {
+   "fieldname": "custom_hns_dim_vehical",
+   "fieldtype": "Data",
+   "label": "Hns Dim Vehical"
+  },
+  {
+   "fieldname": "custom_hns_dim_premise",
+   "fieldtype": "Data",
+   "label": "Hns Dim Premise"
+  },
+  {
+   "fieldname": "custom_hns_dim_vehicle",
+   "fieldtype": "Data",
+   "label": "Hns Dim Vehicle"
+  },
+  {
+   "fieldname": "custom_hns_qty",
+   "fieldtype": "Data",
+   "label": "Hns Qty"
+  },
+  {
+   "fieldname": "custom_hns_dim_sales_order",
+   "fieldtype": "Data",
+   "label": "Hns Dim Sales Order"
+  },
+  {
+   "fieldname": "custom_hns_doc_remarks",
+   "fieldtype": "Data",
+   "label": "Hns Doc Remarks"
+  },
+  {
+   "fieldname": "custom_hns_notes",
+   "fieldtype": "Data",
+   "label": "Hns Notes"
+  },
+  {
+   "fieldname": "custom_hns_domain",
+   "fieldtype": "Data",
+   "label": "Hns Domain"
+  },
+  {
+   "fieldname": "custom_hns_sub_transaction_mode",
+   "fieldtype": "Data",
+   "label": "Hns sub Transaction Mode"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-10-02 16:46:01.255613",
+ "modified_by": "hns.banerjee@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Multi Ledger Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

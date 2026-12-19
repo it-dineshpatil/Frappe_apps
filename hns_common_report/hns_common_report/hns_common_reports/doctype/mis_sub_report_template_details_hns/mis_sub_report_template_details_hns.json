@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-02 17:13:16.173055",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sort_order",
+  "field_name",
+  "column_break_50x0i",
+  "column_label",
+  "column_name",
+  "column_decimals",
+  "column_mode",
+  "column_description"
+ ],
+ "fields": [
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Data",
+   "label": "Sort Order"
+  },
+  {
+   "fieldname": "field_name",
+   "fieldtype": "Small Text",
+   "label": "Field Name"
+  },
+  {
+   "fieldname": "column_break_50x0i",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_label",
+   "fieldtype": "Data",
+   "label": "Column Label"
+  },
+  {
+   "fieldname": "column_name",
+   "fieldtype": "Select",
+   "label": "Column Name",
+   "options": "small_col1\nmed_col1\nbig_col1\nsmall_col2\nmed_col2\nbig_col2\nsmall_col3\nmed_col3\nbig_col3\nsmall_col4\nmed_col4\nbig_col4\nsmall_col5\nsmall_col6\nsmall_col7\nsmall_col8\nsmall_col9\nsmall_col10"
+  },
+  {
+   "fieldname": "column_decimals",
+   "fieldtype": "Int",
+   "label": "Column Decimals"
+  },
+  {
+   "fieldname": "column_mode",
+   "fieldtype": "Select",
+   "label": "Column Mode ",
+   "options": "1st Pass\n2nd Pass"
+  },
+  {
+   "fieldname": "column_description",
+   "fieldtype": "Data",
+   "label": "Column Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-03-13 11:52:44.763051",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "MIS Sub Report Template Details Hns",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

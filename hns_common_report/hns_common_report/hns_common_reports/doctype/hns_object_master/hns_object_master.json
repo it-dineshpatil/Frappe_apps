@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{document_type}-{object_type}",
+ "creation": "2024-08-02 16:05:02.877567",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "document_type",
+  "object_type",
+  "column_break_rdkc",
+  "document_object_combo",
+  "section_break_hrqk",
+  "description",
+  "document_type_copy"
+ ],
+ "fields": [
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Document Type",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "fieldname": "object_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Object Type",
+   "options": "Fields\nPreset Filters\nChild Tables",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_rdkc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "document_object_combo",
+   "fieldtype": "Data",
+   "label": "Document Object Combo"
+  },
+  {
+   "fieldname": "section_break_hrqk",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "document_type_copy",
+   "fieldtype": "Table",
+   "label": "Document Object Details",
+   "options": "Hns Object Master Details"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-02 16:40:26.873838",
+ "modified_by": "hns.banerjee@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Object Master",
+ "naming_rule": "Expression",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

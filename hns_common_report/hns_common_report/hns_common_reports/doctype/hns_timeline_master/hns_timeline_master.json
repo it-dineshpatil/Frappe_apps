@@ -1,0 +1,69 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:doc_type",
+ "creation": "2026-02-24 05:48:15.358023",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_n2hr",
+  "doc_type",
+  "select_fields",
+  "where_condition"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_n2hr",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "doc_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "DocType",
+   "options": "DocType",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Note <br>\n====<br>\n-Alias :<br>\n\"a\" is child doctype e.g. Sales Order Item.<br>\n\"b\" is header doctype  e.g. Sales Order<br>\n\"c\" is Item Master  .<br>\n\"d\" is Customer Master. <br>\n-Static filters:<br>\n{mfilt_company} e.g. and b.company in ({mfilt_company})  .<br>\n{mfilt_cust} e.g. and b.custom_party in ({mfilt_cust}) .<br>\n{mfilt_fdat} e.g. and b.posting_date&gt;= '{mfilt_fdat}' .<br>\n{mfilt_tdat} e.g. and b.posting_date&lt;= '{mfilt_tdat}' .<br>",
+   "fieldname": "where_condition",
+   "fieldtype": "Small Text",
+   "label": " Where Condition"
+  },
+  {
+   "description": "NOTE:- Always use to add same number of columns in all Timeline Masteres.\nNo need to write only select  fields without SELECT, just add fields with comma:\ne.g. name as id, date_format(b.transaction_date,'%d-%b-%y') fmt_date , b.transaction_date, (case when Customer_name is not null then customer_name else '' end) as party_name,sum(amount)",
+   "fieldname": "select_fields",
+   "fieldtype": "Small Text",
+   "label": "Select Text"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-02-24 18:24:44.098795",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Timeline Master",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

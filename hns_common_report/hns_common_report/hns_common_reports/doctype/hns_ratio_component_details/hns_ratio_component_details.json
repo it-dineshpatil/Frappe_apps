@@ -1,0 +1,114 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-04-01 12:41:45.275338",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_ijje",
+  "main_group",
+  "ratio_account",
+  "amount_type",
+  "num__denom",
+  "account_group",
+  "account_description",
+  "sub_group"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_ijje",
+   "fieldtype": "Section Break"
+  },
+  {
+   "description": "<small>The Group of Accounts as wanted in the Ratio </small>",
+   "fieldname": "main_group",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Ratio Group",
+   "link_filters": "[[\"Hns Ratio Multi Masters\",\"master_mode\",\"=\",\"Component Groups Master\"]]",
+   "options": "Hns Ratio Multi Masters"
+  },
+  {
+   "description": "<small>The group as per the COA</small>",
+   "fieldname": "ratio_account",
+   "fieldtype": "Link",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "GL Account",
+   "options": "Account"
+  },
+  {
+   "default": "Closing Balance",
+   "description": "<small>Closing Balance for Assets/Liabilities<br>\nPeriod Balance for Income/Expenses... Etc\n</small>",
+   "fieldname": "amount_type",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Amount Type",
+   "options": "Opening Balance\nOpening Debit\nOpening Credit\nPeriod Balance\nPeriod Debit\nPeriod Credit\nClosing Balance\nClosing Debit\nClosing Credit"
+  },
+  {
+   "default": "Numerator",
+   "fieldname": "num__denom",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Num / Denom",
+   "options": "Numerator\nDenominator",
+   "width": "1"
+  },
+  {
+   "fieldname": "account_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "COA Group",
+   "link_filters": "[[\"Account\",\"is_group\",\"=\",1]]",
+   "options": "Account"
+  },
+  {
+   "fetch_from": "ratio_account.account_name",
+   "fetch_if_empty": 1,
+   "fieldname": "account_description",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Account Description"
+  },
+  {
+   "fieldname": "sub_group",
+   "fieldtype": "Data",
+   "in_filter": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Sub Group"
+  }
+ ],
+ "grid_page_length": 51,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-01 12:41:45.275338",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Ratio Component Details",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 21,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

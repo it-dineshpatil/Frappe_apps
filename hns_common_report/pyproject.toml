@@ -1,0 +1,25 @@
+[project]
+name = "hns_common_report"
+authors = [
+    { name = "HNS", email = "hns.alpesh@gmail.com"}
+]
+description = "Hns Common Reports"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    "groq~=1.0.0",
+    "playwright~=1.64.1",
+    "cron-descriptor>=2.1.0,<3.0.0"
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=15.0.0,<16.0.0"
+
+# These dependencies are only installed when developer mode is enabled
+[tool.bench.dev-dependencies]
+# package_name = "~=1.1.0"

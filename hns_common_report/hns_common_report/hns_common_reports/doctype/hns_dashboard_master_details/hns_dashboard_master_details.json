@@ -1,0 +1,291 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-23 14:30:53.409849",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "card_styling_column",
+  "no_of_lines",
+  "card_width",
+  "card_height",
+  "favicon",
+  "css",
+  "url_link",
+  "column_break_bcep",
+  "primary_line",
+  "primary_period",
+  "primary_date_fld",
+  "primary_factor",
+  "primary_days",
+  "column_break_gfzn",
+  "secondary_line",
+  "secondary_period",
+  "secondary_date_fld",
+  "secondary_factor",
+  "secondary_days",
+  "column_break_qxih",
+  "primary_data",
+  "secondary_data",
+  "third_data",
+  "card_id",
+  "tooltip_dashboard",
+  "section_break_rleg",
+  "primary_query",
+  "secondary_query",
+  "section_break_nmoc",
+  "tabular_data",
+  "third_factor",
+  "group_by",
+  "order_by",
+  "third_line",
+  "primary_parameter",
+  "secondary_parameters"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "no_of_lines",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "No of Lines",
+   "options": "1\n2\n3\n4"
+  },
+  {
+   "columns": 1,
+   "fieldname": "card_width",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Card Width",
+   "options": "3\n4\n5\n6\n7\n8\n9\n10\n11\n12"
+  },
+  {
+   "columns": 1,
+   "fieldname": "card_height",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Card Height",
+   "options": "50\n75\n100\n125\n150\n175\n200\n250\nDynamic"
+  },
+  {
+   "fieldname": "favicon",
+   "fieldtype": "Select",
+   "label": "Favicon",
+   "options": "fa fa-bank\nfa fa-car\nfa fa-rocket\nfa fa-gift\nfa fa-address-book\nfa fa-bar-chart\nfa fa-calendar\nfa fa-calculator\nfa fa-bell\nfa fa-shopping-cart\nfa fa-shopping-bag\nfa fa-truck"
+  },
+  {
+   "columns": 1,
+   "fieldname": "css",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Css",
+   "options": "Hns CSS Master"
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "url_link",
+   "fieldtype": "Data",
+   "label": "Url Link",
+   "length": 1000
+  },
+  {
+   "fieldname": "column_break_bcep",
+   "fieldtype": "Column Break",
+   "label": "Main Line Details"
+  },
+  {
+   "columns": 1,
+   "fieldname": "primary_line",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Primary Line"
+  },
+  {
+   "fieldname": "primary_period",
+   "fieldtype": "Link",
+   "label": "Primary Period",
+   "options": "Hns Period Master"
+  },
+  {
+   "columns": 1,
+   "default": "posting_date",
+   "fieldname": "primary_date_fld",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Primary Date Fld"
+  },
+  {
+   "default": "1",
+   "fieldname": "primary_factor",
+   "fieldtype": "Float",
+   "label": "Primary Factor",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_gfzn",
+   "fieldtype": "Column Break",
+   "label": "Second Line Details"
+  },
+  {
+   "fieldname": "secondary_line",
+   "fieldtype": "Data",
+   "label": "Secondary Line"
+  },
+  {
+   "fieldname": "secondary_period",
+   "fieldtype": "Link",
+   "label": "Secondary Period",
+   "options": "Hns Period Master"
+  },
+  {
+   "columns": 1,
+   "default": "posting_date",
+   "fieldname": "secondary_date_fld",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Secondary Date Fld"
+  },
+  {
+   "default": "1",
+   "fieldname": "secondary_factor",
+   "fieldtype": "Float",
+   "label": "Secondary Factor",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_qxih",
+   "fieldtype": "Column Break",
+   "label": "Number Card Data - Auto Populated"
+  },
+  {
+   "default": "0",
+   "fieldname": "primary_data",
+   "fieldtype": "Data",
+   "label": "Primary Data"
+  },
+  {
+   "fieldname": "secondary_data",
+   "fieldtype": "Data",
+   "label": "Secondary Data"
+  },
+  {
+   "fieldname": "third_data",
+   "fieldtype": "Data",
+   "label": "Third Data"
+  },
+  {
+   "fieldname": "card_id",
+   "fieldtype": "Data",
+   "label": "Card Id"
+  },
+  {
+   "description": "<p>Allowed functions:\n</p><ul>\n<li>frappe.session</li>\n<li>frappe.utils.now_datetime</li>\n<li>frappe.utils.get_datetime</li>\n<li>frappe.utils.add_to_date</li>\n<li>frappe.utils.now</li>\n</ul>\n<p style=\"color:red;\">How to use function in Query</p>\n<p>company : select * from `tabSales Invoice` where company='{frappe.defaults.get_user_default(\"company\")}'</p>\n<p>frappe.session.user : select * from `tabSales Invoice` where owner='{frappe.session.user}'</p>\n<p>boot : select * from `tabSales Invoice` where custom_hns_fiscal='{boot.get(\"df_fiscal_year\")}'</p>\n<p>today() : select * from `tabSales Invoice` where posting_date &lt;= '{today()}'</p>\n\n",
+   "fieldname": "section_break_rleg",
+   "fieldtype": "Section Break",
+   "label": "Queries to Fetch Data"
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "primary_query",
+   "fieldtype": "Long Text",
+   "label": "Primary Query"
+  },
+  {
+   "depends_on": "eval:parent.dashboard_type == \"Number Cards\"",
+   "fieldname": "secondary_query",
+   "fieldtype": "Long Text",
+   "label": "Secondary Query"
+  },
+  {
+   "fieldname": "section_break_nmoc",
+   "fieldtype": "Section Break",
+   "label": "Data For List - Auto Populated"
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "tabular_data",
+   "fieldtype": "Code",
+   "label": "Tabular Data",
+   "no_copy": 1
+  },
+  {
+   "default": "1",
+   "description": "1 for Average and 100 for %",
+   "fieldname": "third_factor",
+   "fieldtype": "Float",
+   "label": "Third Factor",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "card_styling_column",
+   "fieldtype": "Column Break",
+   "label": "Card Styling "
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "group_by",
+   "fieldtype": "Data",
+   "label": "Group By"
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "order_by",
+   "fieldtype": "Data",
+   "label": "Order By"
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "primary_days",
+   "fieldtype": "Float",
+   "label": "Primary Days",
+   "precision": "2"
+  },
+  {
+   "depends_on": "eval:parent.developer_flds == \"1\"",
+   "fieldname": "secondary_days",
+   "fieldtype": "Float",
+   "label": "Secondary Days",
+   "precision": "2"
+  },
+  {
+   "fieldname": "third_line",
+   "fieldtype": "Data",
+   "label": "Third Line"
+  },
+  {
+   "fieldname": "tooltip_dashboard",
+   "fieldtype": "Link",
+   "label": "Tooltip Dashboard",
+   "link_filters": "[[\"Hns Dashboard Master\",\"dashboard_type\",\"=\",\"Table\"]]",
+   "options": "Hns Dashboard Master"
+  },
+  {
+   "description": "e.g. Decimals=2~UOM='Rs'",
+   "fieldname": "primary_parameter",
+   "fieldtype": "Small Text",
+   "label": "Primary Parameter"
+  },
+  {
+   "description": "e.g. Decimals=2~UOM='Rs'",
+   "fieldname": "secondary_parameters",
+   "fieldtype": "Small Text",
+   "label": "Secondary Parameter"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-02-27 14:52:29.303728",
+ "modified_by": "hns.nishapatel@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Dashboard Master Details",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

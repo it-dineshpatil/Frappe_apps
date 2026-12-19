@@ -1,0 +1,182 @@
+{% if report.raw_data.hns_report_header %}
+	{{ report.raw_data.hns_report_header }}
+{% } else { %}	
+	{{ subtitle }}
+{% endif %}
+
+<hr>
+<table class="table table-bordered" style = "margin-top: 0px;">	
+	<thead style = "margin-top: 0px;margin-bottom: 0px;margin-left: 0px;">		
+		{% var show_date_header = false; %}
+        {% for col in columns %}
+            {% if col.label && col.label.split('~').length > 1 %}
+                {% show_date_header = true; %}
+            {% endif %}
+        {% endfor %}
+        
+        <tr {% if not show_date_header %}style="display:none"{% endif %}>
+    	<th></th>
+            {% var prev_col = null; %}
+            {% var counts = {}; %}
+            {% for (var i = 0; i < columns.length; i++) { %}
+                {% var c = columns[i]; %}
+                {% if (c.ar_index == 0 && c.label) { %}
+                    {% var header = c.label.split('~')[0]; %}
+                    {% if (!counts[header]) { %}
+                        {% counts[header] = 0; %}
+                    {% } %}
+                    {% counts[header]++; %}
+                {% } %}
+            {% } %}
+            {% for col in columns %}
+                {% if col.ar_index == 0 && col.label && col.label.split('~').length > 1 %}
+                    {% var current_col = col.label.split('~')[0]; %}
+                    {% if prev_col !== current_col %}
+                        <th colspan="{{ counts[current_col] }}" style="text-align:center;color:black;padding:4px !important;">
+                            <b>{{ current_col }}</b>
+                        </th>
+                    {% endif %}
+                    {% var prev_col = current_col; %}
+                {% endif %}
+            {% endfor %}
+        </tr>
+		<tr>		
+		{% for col in columns %}
+			{% if col.name && col._id !== "_check" %}	
+			<th style="padding: 4px !important;text-align: {{ col.align }};"
+				{% if col.minWidth %}
+					style="min-width: {{ col.minWidth }}"
+				{% endif %}
+				{% if col.docfield && frappe.model.is_numeric_field(col.docfield) %}
+					class="text-right"					
+				{% endif %}
+			>
+			
+			<b style="font-weight: bold; color:black; margin-bottom: 0px;">
+			    {% if col.label && col.label.split('~').length > 1 %}
+                    {{ col.label.split('~')[1] }}
+                {% else %}
+                    {{ col.name }}
+                {% endif %}</b>		
+		</th>
+			
+			{% endif %}				
+		{% endfor %}
+			
+		</tr>	
+	</thead>
+	<tr style="border: 0px;">
+
+	</tr>
+		
+	<tbody>
+		{% for row in data %}
+			<tr style="height: 5px;padding:4px !important;">
+			{% for col in columns %}
+				{% if col.name && col._id !== "_check" %}
+					{% var value = col.fieldname ? row[col.fieldname] : row[col.id] %}
+					{% var longest_word = cstr(value).split(' ').reduce((longest, word) => word.length > longest.length ? word : longest, ''); %}
+					{% var mdisplay_none = "" %}
+					<td
+						{% if col && row.formatter !==  undefined && row.formatter.includes("~merge_print_col") %}
+							{% if row.formatter.includes("-formatter_fld:") %}
+								{% var mfld = row.formatter.split('-')[2].split(':')[1] %}
+								{% if mfld  %}
+									{% if mfld == col.fieldname %}
+										{% if row.formatter.includes("-formatter_col:") %}
+											{% var mcol = row.formatter.split('-')[1].split(':')[1] %}
+											colspan={{ mcol ? mcol:5}}
+										{% endif %}
+									{% else%}
+										{% mdisplay_none = "display: none;" %}
+									{% endif %}
+								{% endif %}
+							{% endif %}
+						{% endif %}
+						{% if col.fieldname[0] == "A" && row.row_type == "h1" %}
+							{% var mcross = row[col.fieldname + "_colspan"] %}
+    						{% if mcross %}
+    						    colspan={{ mcross}}
+    						    {% mdisplay_none = "text-align:center;" %}
+                            {% else %}
+								{% if !value %}
+                                	{% mdisplay_none = "display: none;" %}
+								{% endif %}
+    						{% endif %}
+						{% endif %}						
+						{% if row["rep_group_field"] %} 
+							{% if row["rep_group_field"] == col.fieldname %} 
+								colspan = {{ columns.length }}
+							{% else %}
+								{% mdisplay_none = "display: none;" %}
+							{% endif %}
+						{% endif %}						
+						style="padding:4px !important;{{mdisplay_none}}" {% if row.bold == 1 %} style="font-weight: bold" {% endif %} {% if longest_word.length > 45 %} class="overflow-wrap-anywhere" {% endif %}>
+						<span {% if col._index == 0 %} style="padding-left: {%= cint(row.indent) * 2 %}em" {% endif %} {% if report.raw_data.hns_report_zero_value_hide == 1 %} {% if value %} style="display: block;" {% } else { %} style="display: none;" {% endif %} {% endif %}>
+							{% format_data = row.is_total_row && ["Currency", "Float"].includes(col.fieldtype) ? data[0] : row %}
+							{% if (row.is_total_row && col._index == 0) { %}
+								{{ __("Total") }}
+							{% } else { %}
+								{{
+									col.formatter
+										? col.formatter(row._index, col._index, value, col, format_data, true)
+										: col.format
+											? col.format(value, row, col, format_data)
+											: col.docfield
+												? frappe.format(value, col.docfield)
+												: value
+								}}
+							{% } %}
+						</span>
+					</td>
+				{% endif %}
+			{% endfor %}
+			</tr>
+		{% endfor %}
+	</tbody>
+</table>
+<hr>
+{% if report.raw_data.hns_report_footer %}
+	{{ report.raw_data.hns_report_footer }}
+{% endif %}
+{% if report.raw_data.hns_report_rundate == "1" %}
+	<h6 style="height: 5px;padding:4px !important;">Printed On : {%= frappe.datetime.str_to_user(frappe.datetime.get_datetime_as_string()) %}</h6>
+{% endif %}	
+{% if report.raw_data.hns_report_print_user == "1" %}
+	<h6 style="height: 5px;padding:4px !important;">Printed User : {%= frappe.boot.user.first_name %}</h6>
+{% endif %}
+{% if report.raw_data.hns_report_print_std_filters == "1" %}
+	{% for r in report.filters %}
+		{% if r.value !== null %}
+			{% var value = ["filters."]+[r.fieldname] %}			
+			{% if r.value == filters[r.fieldname] %}
+				{% if report.raw_data.hns_report_print_filters_except_checkbox == "0" %}
+						{% if r.fieldtype == "Date" %}
+							<h6 style="height: 5px;padding:4px !important;">{{ r.label }} : {{ frappe.format(r.value, {'fieldtype': 'Date'}) }} </h6>
+						{% } else { %}
+						<h6 style="height: 5px;padding:4px !important;">{{ r.label }} : {{ r.value }} </h6>
+						{% endif %}
+				{% } else { %}
+					{% if r.fieldtype !== "Check" %}
+						{% if r.fieldtype == "Date" %}
+						<h6 style="height: 5px;padding:4px !important;">{{ r.label }} : {{ frappe.format(r.value, {'fieldtype': 'Date'}) }} </h6>
+						{% } else { %}
+						<h6 style="height: 5px;padding:4px !important;">{{ r.label }} : {{ r.value }} </h6>
+						{% endif %}
+					{% endif %}
+				{% endif %}
+			{% endif %}
+		{% endif %}
+	{% endfor %}
+{% endif %}
+{% if title %}
+{% if report.raw_data.hns_report_print_header %}
+<h6>Report Name : {{ __(title) }}</h6>
+{% endif %}
+{% endif %}
+<br><h6><a href="https://www.hnsindia.com" target="blank">Powered By : Hard'n Soft</a></h6>
+<style>
+	hr{
+		margin-top: 0px;margin-bottom: 0px;
+	}
+</style>

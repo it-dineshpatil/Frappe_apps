@@ -1,0 +1,94 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:css_code",
+ "creation": "2024-07-23 14:55:24.824275",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "color_tone",
+  "theme_category",
+  "color_depth_number",
+  "css_text",
+  "css_code",
+  "sort_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "color_tone",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Color Tone",
+   "options": "Red\nBlue\nYellow\nBlack\nWhite\nPink\nOrange\nGreen\nBrown\nPurple\nCyan\nMagenta\nCustom\nOther\nMisc",
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "theme_category",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Theme Category",
+   "options": "Light\nDark\nPastel",
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "color_depth_number",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Color Depth Number",
+   "options": "1\n2\n3\n4\n5\n6\n7\n8",
+   "reqd": 1,
+   "set_only_once": 1
+  },
+  {
+   "fieldname": "css_text",
+   "fieldtype": "Small Text",
+   "label": "Css Text"
+  },
+  {
+   "fieldname": "css_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Css Code",
+   "unique": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "sort_order",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sort Order"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-07-28 12:30:57.478836",
+ "modified_by": "hns.banerjee@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns CSS Master",
+ "naming_rule": "By fieldname",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

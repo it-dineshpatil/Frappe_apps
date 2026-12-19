@@ -1,0 +1,117 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-02 17:17:58.721635",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "mis_sub_report_name",
+  "base_document",
+  "from_condition",
+  "report_type",
+  "report_options",
+  "date_field",
+  "column_break_bogq",
+  "group_by",
+  "order_by",
+  "having_condition",
+  "section_break_n2lc",
+  "report_fields"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "mis_sub_report_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "MIS Sub Report Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "base_document",
+   "fieldtype": "Link",
+   "label": "Base Document",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "from_condition",
+   "fieldtype": "Small Text",
+   "label": "From Condition",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "report_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Report Type",
+   "options": "Summary\nDetailed\nGroup",
+   "reqd": 1
+  },
+  {
+   "fieldname": "report_options",
+   "fieldtype": "Small Text",
+   "label": "Report Options"
+  },
+  {
+   "fieldname": "date_field",
+   "fieldtype": "Data",
+   "label": "Date Field"
+  },
+  {
+   "fieldname": "column_break_bogq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "group_by",
+   "fieldtype": "Data",
+   "label": "Group By"
+  },
+  {
+   "fieldname": "order_by",
+   "fieldtype": "Data",
+   "label": "Order By"
+  },
+  {
+   "fieldname": "having_condition",
+   "fieldtype": "Data",
+   "label": "Having Condition"
+  },
+  {
+   "fieldname": "section_break_n2lc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "report_fields",
+   "fieldtype": "Table",
+   "label": "Report Fields",
+   "options": "MIS Sub Report Template Details Hns"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-03 12:19:33.622086",
+ "modified_by": "hns.banerjee@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "MIS Sub Report Template Hns",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "mis_sub_report_name",
+ "translated_doctype": 1
+}

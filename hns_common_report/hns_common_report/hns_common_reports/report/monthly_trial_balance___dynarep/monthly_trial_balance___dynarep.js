@@ -1,0 +1,103 @@
+// Copyright (c) 2025, HNS and contributors
+// For license information, please see license.txt
+
+frappe.query_reports["Monthly Trial Balance - DynaRep"] = {
+	"filters": [
+
+		{
+			"fieldname": "company",
+			"label": __("Company"),
+			"fieldtype": "Link",
+			"options": "Company",
+			"default": frappe.defaults.get_user_default("Company")
+		},
+		{
+			"fieldname": "fiscal_year",
+			"label": __("Fiscal Year"),
+			"fieldtype": "Link",
+			"reqd":1,
+			"options": "Fiscal Year",
+			"default":"",
+			"on_change": function () {
+				let fiscal_year = frappe.query_report.get_filter_value('fiscal_year');
+				if (fiscal_year) {
+					frappe.call({
+						method: "frappe.client.get",
+						args: {
+							doctype: "Fiscal Year",
+							name: fiscal_year
+						},
+						callback: function (r) {
+							if (r.message) {
+								let year_start_date = r.message.year_start_date;
+								let year_end_date = r.message.year_end_date;
+								frappe.query_report.set_filter_value('from_date', year_start_date);
+								frappe.query_report.set_filter_value('to_date', year_end_date);
+							}
+						}
+					});
+				}
+			}
+		},
+		{
+			"fieldname": "from_date",
+			"label": __("From Date"),
+			"fieldtype": "Date",
+			"hidden":1
+		},
+		{
+			"fieldname": "to_date",
+			"label": __("To Date"),
+			"fieldtype": "Date",
+			"hidden":1
+		},
+		{
+			fieldname: "report_filter",
+			label: "Report",
+			fieldtype: "Select",
+			options:['Profit and Loss', 'Balance Sheet'],
+			default: ""
+	
+		},
+		{
+			fieldname: "filt_repo_choice",
+			label: "Select Grouping For Chart",
+			fieldtype: "Autocomplete",
+			options: hns.report.get_report_choice_options(),
+			reqd: 1
+	},
+],
+// onload: function (report) {
+// 	hns.report.report_choice(report,"filt_repo_choice")
+// },
+// formatter:function(value, row, column, data, default_formatter){
+// 	return hns.report.default_formatter(value, row, column, data, default_formatter);
+// }
+	onload: function (report) {
+
+    	hns.report.report_choice(report,"filt_repo_choice")
+        const filters = [
+            { fieldname: 'company', message: 'Company' },
+            { fieldname: 'from_date', message: 'From Date' },
+            { fieldname: 'to_date', message: 'To date' },
+            { fieldname: 'fiscal_year', message: 'Fiscal Year' },
+            { fieldname: 'report_filter', message: 'Report'},
+            { fieldname: 'filt_limit', message: 'Limit'},
+            { fieldname: 'filt_repo_choice', message: 'Report Choice' },
+            { fieldname: 'filt_repo_type', message: 'Select Report Type' },
+           
+        ];
+        
+        filters.forEach(filter => {
+            let f = report.get_filter(filter.fieldname);
+            if (f && f.$wrapper) {
+                f.$wrapper.find('.custom-label').remove();
+                $('<div class="custom-label" style="font-size:11px;">' + filter.message + '</div>').appendTo(f.$wrapper);
+            }
+        });
+    },
+    formatter:function(value, row, column, data, default_formatter){
+        return hns.report.default_formatter(value, row, column, data, default_formatter);
+    }
+
+};

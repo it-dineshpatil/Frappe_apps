@@ -1,0 +1,148 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-22 15:54:15.036820",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "label",
+  "fieldtype",
+  "fieldname",
+  "condition",
+  "query_fieldname",
+  "default",
+  "reqd",
+  "hidden",
+  "disabled",
+  "ignore_report_filters",
+  "width",
+  "column_break_3ley",
+  "options",
+  "on_change",
+  "get_data"
+ ],
+ "fields": [
+  {
+   "columns": 2,
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "fieldtype",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Type",
+   "options": "Link\nDate\nMultiSelectList\nSelect\nAutocomplete\nCheck\nData\nFloat\nInt\nDatetime\nTime",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "fieldname",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Name",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "reqd",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Mandatory"
+  },
+  {
+   "columns": 1,
+   "fieldname": "options",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Options",
+   "mandatory_depends_on": "eval:doc.fieldtype == \"Link\"  || doc.fieldtype == \"Select\" || doc.fieldtype == \"Autocomplete\""
+  },
+  {
+   "columns": 1,
+   "fieldname": "default",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Default"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "hidden",
+   "fieldtype": "Check",
+   "label": "Hidden"
+  },
+  {
+   "description": "<b>Example : </b>\n<br>\nfrappe.query_report.set_filter_value(\"status\", \"Pending\");",
+   "fieldname": "on_change",
+   "fieldtype": "Small Text",
+   "label": "On Change"
+  },
+  {
+   "description": "<b>Example :  </b>\n<br>\nreturn frappe.db.get_link_options(\"Cost Center\", txt, { <br>\n    &emsp; company: frappe.query_report.get_filter_value(\"company\"),<br>\n});",
+   "fieldname": "get_data",
+   "fieldtype": "Small Text",
+   "label": "Get Data"
+  },
+  {
+   "fieldname": "width",
+   "fieldtype": "Data",
+   "label": "Width"
+  },
+  {
+   "columns": 1,
+   "fieldname": "condition",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Condition",
+   "options": "=\nin\nnot in\nlike\nnot like\n!=\n>\n<\n>=\n<=",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "query_fieldname",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Query Field Name"
+  },
+  {
+   "fieldname": "column_break_3ley",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "disabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Disabled"
+  },
+  {
+   "default": "0",
+   "fieldname": "ignore_report_filters",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Ignore Report Filters"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-07-04 12:14:59.479615",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Report Custom Filters",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

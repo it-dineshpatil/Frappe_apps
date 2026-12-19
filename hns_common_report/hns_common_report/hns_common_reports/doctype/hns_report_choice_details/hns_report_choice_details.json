@@ -1,0 +1,354 @@
+{
+ "actions": [],
+ "creation": "2024-04-25 13:56:21.468839",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "report_name",
+  "report_choice",
+  "report_mode",
+  "remove_zero_row_total",
+  "remove_zero_col_total",
+  "variant",
+  "allow_all_users",
+  "select_allowed_user",
+  "allowed_user_list",
+  "select_allowed_role",
+  "allowed_role_list",
+  "valied_parameters",
+  "column_break_kiqj",
+  "enabled",
+  "group_page_eject",
+  "report_list_separator",
+  "hide_report_total",
+  "report_id",
+  "sort_order",
+  "additional_fields",
+  "join_table",
+  "get_base_query",
+  "section_break_2ri9",
+  "show_columns",
+  "items",
+  "aging_details_section",
+  "aging_range",
+  "value_field_for_aging",
+  "date_field_for_aging",
+  "reference_date",
+  "column_break_3xhp",
+  "aging_days_field",
+  "aging_column_prefix",
+  "insert_after_aging",
+  "enable_aging",
+  "additional_details_tab",
+  "section_break_pmid",
+  "report_parameters",
+  "formatting_parameters",
+  "preset_filters",
+  "report_columns",
+  "default_columns",
+  "description"
+ ],
+ "fields": [
+  {
+   "fieldname": "report_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Report Name",
+   "options": "Report",
+   "reqd": 1
+  },
+  {
+   "fieldname": "report_choice",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Report Choice",
+   "reqd": 1
+  },
+  {
+   "fieldname": "report_mode",
+   "fieldtype": "Select",
+   "label": "Report Mode",
+   "options": "Details\nDetails+Summary\nOnly Summary\nPivot\nCross Tab"
+  },
+  {
+   "fieldname": "variant",
+   "fieldtype": "Data",
+   "label": "Variant",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "allow_all_users",
+   "fieldtype": "Check",
+   "hidden": 1,
+   "label": "Allow All Users"
+  },
+  {
+   "fieldname": "select_allowed_user",
+   "fieldtype": "Table MultiSelect",
+   "label": "Select Allowed User",
+   "options": "User Rule"
+  },
+  {
+   "fieldname": "allowed_user_list",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Allowed User List",
+   "read_only": 1
+  },
+  {
+   "fieldname": "valied_parameters",
+   "fieldtype": "Small Text",
+   "hidden": 1,
+   "label": "Valied Parameters"
+  },
+  {
+   "default": "0",
+   "fieldname": "group_page_eject",
+   "fieldtype": "Check",
+   "label": "Group Wise Eject"
+  },
+  {
+   "default": "0",
+   "fieldname": "report_list_separator",
+   "fieldtype": "Check",
+   "label": "Report List Separator"
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "preset_filters",
+   "fieldtype": "Small Text",
+   "label": "Preset Filters"
+  },
+  {
+   "fieldname": "additional_fields",
+   "fieldtype": "Small Text",
+   "label": "Additional Fields"
+  },
+  {
+   "fieldname": "column_break_kiqj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "report_parameters",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Report Parameters"
+  },
+  {
+   "fieldname": "formatting_parameters",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Formatting Parameters"
+  },
+  {
+   "description": "Comma separted List of the Report Column Lables ",
+   "fieldname": "report_columns",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Report Columns"
+  },
+  {
+   "fieldname": "default_columns",
+   "fieldtype": "Small Text",
+   "label": "Default Columns"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "report_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Report Id",
+   "unique": 1
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Data",
+   "label": "Sort Order"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Column Details",
+   "options": "Hns Report Choice Details Items"
+  },
+  {
+   "default": "1",
+   "depends_on": "eval:doc.report_mode == \"Pivot\"",
+   "fieldname": "remove_zero_row_total",
+   "fieldtype": "Check",
+   "label": "Remove Zero Row Total"
+  },
+  {
+   "default": "1",
+   "depends_on": "eval:doc.report_mode == \"Pivot\"",
+   "fieldname": "remove_zero_col_total",
+   "fieldtype": "Check",
+   "label": "Remove Zero Column Total"
+  },
+  {
+   "fieldname": "select_allowed_role",
+   "fieldtype": "Table MultiSelect",
+   "label": "Select Allowed Role",
+   "options": "User Role"
+  },
+  {
+   "fieldname": "allowed_role_list",
+   "fieldtype": "Long Text",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Allowed Role List",
+   "read_only": 1
+  },
+  {
+   "fieldname": "join_table",
+   "fieldtype": "Small Text",
+   "label": "Join Table"
+  },
+  {
+   "fieldname": "get_base_query",
+   "fieldtype": "Button",
+   "label": "Get Base Query"
+  },
+  {
+   "default": "0",
+   "fieldname": "show_columns",
+   "fieldtype": "Check",
+   "label": "Show Columns"
+  },
+  {
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:doc.aging_rang",
+   "fieldname": "aging_details_section",
+   "fieldtype": "Tab Break",
+   "label": "Aging Details"
+  },
+  {
+   "fieldname": "insert_after_aging",
+   "fieldtype": "Data",
+   "label": "Insert After Aging"
+  },
+  {
+   "fieldname": "column_break_3xhp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_field_for_aging",
+   "fieldtype": "Data",
+   "label": "Date Field for Aging"
+  },
+  {
+   "fieldname": "reference_date",
+   "fieldtype": "Data",
+   "label": "Reference Date"
+  },
+  {
+   "fieldname": "aging_column_prefix",
+   "fieldtype": "Data",
+   "label": "Aging Column Prefix"
+  },
+  {
+   "fieldname": "section_break_2ri9",
+   "fieldtype": "Tab Break",
+   "label": "Column Details"
+  },
+  {
+   "fieldname": "aging_range",
+   "fieldtype": "Data",
+   "label": "Aging Range"
+  },
+  {
+   "fieldname": "value_field_for_aging",
+   "fieldtype": "Data",
+   "label": "Value Field for Aging"
+  },
+  {
+   "fieldname": "aging_days_field",
+   "fieldtype": "Data",
+   "label": "Aging Days Field"
+  },
+  {
+   "default": "0",
+   "fieldname": "enable_aging",
+   "fieldtype": "Check",
+   "label": "Enable Aging"
+  },
+  {
+   "fieldname": "additional_details_tab",
+   "fieldtype": "Tab Break",
+   "label": "Additional Details"
+  },
+  {
+   "fieldname": "section_break_pmid",
+   "fieldtype": "Section Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "hide_report_total",
+   "fieldtype": "Check",
+   "label": "Hide Report Total"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-10-05 16:19:56.985606",
+ "modified_by": "hns.rinkita@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Report Choice Details",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "report_choice",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

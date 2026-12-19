@@ -1,0 +1,191 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-07-23 15:02:06.123677",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "dashboard_name",
+  "dashboard_type",
+  "inactive",
+  "theme",
+  "color_depth_number",
+  "set_color",
+  "set_icon",
+  "developer_flds",
+  "data_flds",
+  "frequency",
+  "column_break_tqaf",
+  "header_line1",
+  "header_line2",
+  "header_line3",
+  "css_text1",
+  "css_text2",
+  "css_text3",
+  "column_break_tmzw",
+  "css_list_table_header",
+  "css_list_table_rows",
+  "sort_order",
+  "last_execution",
+  "section_break_siso",
+  "details"
+ ],
+ "fields": [
+  {
+   "fieldname": "dashboard_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Dashboard Name"
+  },
+  {
+   "fieldname": "dashboard_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Dashboard Type",
+   "options": "Number Cards\nTable\nChart"
+  },
+  {
+   "default": "0",
+   "fieldname": "inactive",
+   "fieldtype": "Check",
+   "label": "Inactive"
+  },
+  {
+   "fieldname": "column_break_tqaf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "theme",
+   "fieldtype": "Select",
+   "label": "Theme"
+  },
+  {
+   "fieldname": "color_depth_number",
+   "fieldtype": "Select",
+   "label": "Color Depth Number"
+  },
+  {
+   "fieldname": "set_color",
+   "fieldtype": "Button",
+   "label": "Set Color"
+  },
+  {
+   "fieldname": "section_break_siso",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "details",
+   "fieldtype": "Table",
+   "label": "Details",
+   "options": "Hns Dashboard Master Details"
+  },
+  {
+   "fieldname": "header_line1",
+   "fieldtype": "Data",
+   "label": "Header Line1"
+  },
+  {
+   "fieldname": "header_line2",
+   "fieldtype": "Data",
+   "label": "Header Line2"
+  },
+  {
+   "fieldname": "header_line3",
+   "fieldtype": "Data",
+   "label": "Header Line3"
+  },
+  {
+   "fieldname": "css_text1",
+   "fieldtype": "Data",
+   "label": "Css Text1"
+  },
+  {
+   "fieldname": "css_text2",
+   "fieldtype": "Data",
+   "label": "Css Text2"
+  },
+  {
+   "fieldname": "css_text3",
+   "fieldtype": "Data",
+   "label": "Css Text3"
+  },
+  {
+   "fieldname": "set_icon",
+   "fieldtype": "Button",
+   "label": "Set Icon"
+  },
+  {
+   "default": "0",
+   "fieldname": "developer_flds",
+   "fieldtype": "Check",
+   "label": "Developer Fields"
+  },
+  {
+   "default": "0",
+   "fieldname": "data_flds",
+   "fieldtype": "Check",
+   "label": "Data Fields"
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Data",
+   "label": "Sort Order"
+  },
+  {
+   "fieldname": "frequency",
+   "fieldtype": "Select",
+   "label": "Frequency",
+   "options": "1 Minute\n5 Minute\n10 Minute\n30 Minute\n1 Hour\n1 Day"
+  },
+  {
+   "fieldname": "last_execution",
+   "fieldtype": "Datetime",
+   "label": "Last Execution"
+  },
+  {
+   "fieldname": "column_break_tmzw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.dashboard_type == \"Table\";",
+   "fieldname": "css_list_table_header",
+   "fieldtype": "Data",
+   "label": "Css List Table Header"
+  },
+  {
+   "depends_on": "eval:doc.dashboard_type == \"Table\";",
+   "fieldname": "css_list_table_rows",
+   "fieldtype": "Data",
+   "label": "Css List Table Rows"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-08-12 14:29:51.968980",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Dashboard Master",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "dashboard_name"
+}

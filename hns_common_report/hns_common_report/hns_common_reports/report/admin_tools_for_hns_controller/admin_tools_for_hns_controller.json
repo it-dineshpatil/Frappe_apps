@@ -1,0 +1,36 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2025-02-13 11:57:22.570604",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "javascript": "frappe.query_reports[\"Admin Tools For Hns Controller\"] = {\r\n    \"filters\": [\r\n        {\r\n            \"fieldname\": \"fcheck\",\r\n            \"label\": __(\"Show Mode Filter\"),\r\n            \"fieldtype\": \"Check\",\r\n            \"default\": 0,\r\n            \"hidden\": 1\r\n        },\r\n        {\r\n            \"fieldname\": \"mode\",\r\n            \"label\": __(\"Mode\"),\r\n            \"fieldtype\": \"Select\",\r\n            \"options\": [\"\", \"Enable Hns user\", \"Disable Hns User\",\"Test Site Setup\"],\r\n            \"default\": \"\",\r\n            \"depends_on\": \"eval:doc.fcheck == 1\",\r\n            \"mandatory_depends_on\": \"eval:doc.fcheck == 1\",\r\n        }\r\n    ],\r\n    onload: function () {\r\n        console.log(\"line 22\",frappe.query_report.get_filter_value(\"fcheck\"))\r\n        console.log(\"line 23\",frappe.query_report.get_filter_value(\"mode\"))\r\n        frappe.query_report.set_filter_value(\"fcheck\", 0);\r\n        frappe.query_report.set_filter_value(\"mode\", \"\");\r\n        frappe.query_report.refresh();\r\n        \r\n        frappe.prompt([\r\n            {\r\n                fieldtype: \"HTML\",\r\n                options: \"<p style='font-size:16px; font-weight:bold;'>Who are you?</p>\"\r\n            },\r\n            {\r\n                label: 'Password',\r\n                fieldname: 'password',\r\n                fieldtype: 'Password',\r\n                reqd: 1\r\n            }\r\n        ], (values) => {\r\n            const pass = \"Rajeev\";\r\n\r\n            if (values.password === pass) {\r\n                frappe.query_report.set_filter_value(\"fcheck\", 1);\r\n\r\n            } else {\r\n                frappe.msgprint({\r\n                    title: __(\"\"),\r\n                    message: __(\"Incorrect Password\"),\r\n                    indicator: \"red\"\r\n                });\r\n                \r\n                frappe.query_report.filters.forEach(filter => {\r\n                    frappe.query_report.set_filter_value(filter.df.fieldname, null);\r\n                });\r\n                \r\n                frappe.query_report.refresh();\r\n            }\r\n        }, __(\"Authentication Required\"), __(\"Submit\"));\r\n    }\r\n};",
+ "letter_head": "",
+ "letterhead": null,
+ "modified": "2025-02-22 12:08:07.400758",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Admin Tools For Hns Controller",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "User",
+ "report_name": "Admin Tools For Hns Controller",
+ "report_script": "mfilt_fcheck = filters.fcheck\r\nif mfilt_fcheck == 1:\r\n    \r\n    users = frappe.db.get_all(\"User\", fields=[\"name\", \"email\"])\r\n    hns_users = [user[\"name\"] for user in users if user[\"email\"].startswith(\"hns\") or user[\"email\"].startswith(\"erp\")]\r\n    ##frappe.msgprint(f\"line 7: {hns_users}\")\r\n    \r\n    gst_setting = frappe.db.get_single_value('GST Settings', 'sandbox_mode')\r\n    ###frappe.msgprint(f\"line 6: {gst_setting}\")\r\n    \r\n    email_account = frappe.db.get_all(\"Email Account\", or_filters={\"default_outgoing\": 1, \"default_incoming\": 1}, fields=[\"name\",\"enable_incoming\",\"default_incoming\",\"enable_outgoing\",\"default_outgoing\"])\r\n    \r\n    update_query_flag = False\r\n    status = 0\r\n    conditions = \" and 1=1\"\r\n    mfilt_mode = filters.mode\r\n    \r\n    if mfilt_mode == \"Enable Hns user\":\r\n        update_query_flag = True\r\n        status = 1\r\n        conditions = conditions + \" and enabled = 0\"\r\n        frappe.msgprint(f\"{len(hns_users)} Hns User Enabled successfully\")\r\n        \r\n    elif mfilt_mode == \"Disable Hns User\":\r\n        update_query_flag = True\r\n        status = 0\r\n        conditions = conditions + \" and enabled = 1\"\r\n        frappe.msgprint(f\"{len(hns_users)} Hns User Disabled successfully\")\r\n        \r\n    elif mfilt_mode == \"Test Site Setup\":\r\n        frappe.db.set_value(\"GST Settings\", None, \"sandbox_mode\", 1)\r\n        data = []\r\n        for email in email_account:\r\n            if email[\"enable_incoming\"] == 0 and email[\"default_incoming\"] == 0 and email[\"enable_outgoing\"] == 0 and email[\"default_outgoing\"] == 0:\r\n                continue\r\n            frappe.db.set_value(\"Email Account\", email[\"name\"], {\"enable_incoming\": 0,\"default_incoming\": 0,\"enable_outgoing\": 0,\"default_outgoing\": 0})\r\n        frappe.db.commit()\r\n        frappe.msgprint(f\"Validate HSN/SAC Code in Sales Items and Transactions Enabled And Email Account Disabled successfully\")\r\n    else:\r\n        frappe.throw(\"Please Select Mode\")\r\n    \r\n    \r\n    if update_query_flag == True:\r\n        update_query = f\"\"\"UPDATE `tabUser`\r\n                            SET enabled = {status}\r\n                            WHERE name in {tuple(hns_users)}\r\n                            {conditions}\r\n                        \"\"\"\r\n        ###frappe.msgprint(f\"line 31: {update_query}\")\r\n         \r\n        frappe.db.sql(update_query)\r\n        frappe.db.commit()",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "All"
+  },
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Employee Self Service"
+  }
+ ],
+ "timeout": 0
+}

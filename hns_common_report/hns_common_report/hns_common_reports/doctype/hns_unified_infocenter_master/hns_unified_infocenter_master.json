@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-12-29 13:40:15.604432",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_zui5",
+  "info_mode",
+  "query_name",
+  "query_base",
+  "join_doctype",
+  "company_field",
+  "date_field",
+  "main_filter_field",
+  "where_cond",
+  "select_field",
+  "field_name_label",
+  "sort_order"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_zui5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "info_mode",
+   "fieldtype": "Select",
+   "label": "Information Mode",
+   "options": "Customer\nSupplier\nEmployee\nAccount\nUser\nItem\nItem Group\nProject"
+  },
+  {
+   "fieldname": "query_name",
+   "fieldtype": "Data",
+   "label": "Query Name"
+  },
+  {
+   "fieldname": "query_base",
+   "fieldtype": "Link",
+   "label": "Query Base",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "join_doctype",
+   "fieldtype": "Long Text",
+   "label": " Join Doctype"
+  },
+  {
+   "fieldname": "company_field",
+   "fieldtype": "Data",
+   "label": "Company Field"
+  },
+  {
+   "fieldname": "date_field",
+   "fieldtype": "Data",
+   "label": "Date Field"
+  },
+  {
+   "fieldname": "main_filter_field",
+   "fieldtype": "Data",
+   "label": "Main Filter Field"
+  },
+  {
+   "fieldname": "where_cond",
+   "fieldtype": "Long Text",
+   "label": "Where Condition"
+  },
+  {
+   "fieldname": "select_field",
+   "fieldtype": "Long Text",
+   "label": "Select Fields"
+  },
+  {
+   "fieldname": "field_name_label",
+   "fieldtype": "Long Text",
+   "label": "Field Name Label"
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "Sort Order"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-29 13:49:54.654804",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Unified Infocenter Master",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "query_name"
+}

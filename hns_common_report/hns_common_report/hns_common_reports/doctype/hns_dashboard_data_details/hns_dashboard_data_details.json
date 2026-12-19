@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-10 14:34:34.783999",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "column_1",
+  "data_1",
+  "column_break_lb07",
+  "column_2",
+  "data_2",
+  "column_break_vpaj",
+  "column_3",
+  "data_3",
+  "column_break_gsen",
+  "column_4",
+  "data_4"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "column_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Column 1"
+  },
+  {
+   "columns": 1,
+   "fieldname": "data_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Data 1"
+  },
+  {
+   "fieldname": "column_break_lb07",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "column_2",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Column 2"
+  },
+  {
+   "columns": 1,
+   "fieldname": "data_2",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": " Data 2"
+  },
+  {
+   "fieldname": "column_break_vpaj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "column_3",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Column 3"
+  },
+  {
+   "columns": 1,
+   "fieldname": "data_3",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": " column_3"
+  },
+  {
+   "fieldname": "column_break_gsen",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 1,
+   "fieldname": "column_4",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Column 4"
+  },
+  {
+   "columns": 1,
+   "fieldname": "data_4",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Data 4"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2024-08-10 17:15:56.641153",
+ "modified_by": "hns.banerjee@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Dashboard Data Details",
+ "owner": "hns.banerjee@gmail.com",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

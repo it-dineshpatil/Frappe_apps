@@ -1,0 +1,31 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-06-16 11:08:18.874160",
+ "disable_prepared_report_automation": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "javascript": "frappe.query_reports['Script - Tool for report name updater in ReportChoice - HnsTools'] = {\n    \"filters\": [\n        {\n            fieldname: \"select_newreport_name\",\n            label: \"Select new report name (Blank for all) \",\n            fieldtype: \"MultiSelectList\",\n            options: \"Report\",\n \t\t\tget_data: function(txt) {\n\t\t\t\treturn frappe.db.get_link_options(\"Report\", txt)\n\t\t\t}           \n        },\n  \n\n        {\n            fieldname: \"filt_execute\",\n            label: \"Execute Report\",\n            fieldtype: \"Check\",\n            default: 0,\n            reqd : 1,\n            //depends_on: 'eval:doc.new_value||doc.new_value_user_defined ' ,\n        },         \n        {\n            fieldname: \"data_update\",\n            label: \"Update Data\",\n            fieldtype: \"Check\",\n            default: 0,\n            //reqd : 1,\n            //depends_on: 'eval:doc.new_value||doc.new_value_user_defined ' ,\n        },         \n        \n    ],    \n\n}\n\n//=================================================================================\n/*\n        frappe.ui.form.on('Report', {\n            refresh: function(frm) {\n                var fields = frappe.meta.get_docfields('Report');\n                if (fields) {\n                    var fieldnames = fields.map(field => field.fieldname);\n                    console.log(fieldnames);\n                    // Use fieldnames array as needed\n                }\n            }\n});\n*/\n//=================================================================================",
+ "letter_head": null,
+ "modified": "2026-06-16 11:08:18.874160",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Tool for report name updater in ReportChoice - HnsTools",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "Hns Old and New Report Name Link Reference",
+ "report_name": "Tool for report name updater in ReportChoice - HnsTools",
+ "report_script": "\n#============================================================\n# Version 01 Jun 26\n# Developmente started\n#============================================================\n###----------------------------------------------------------\nreport_name = \"Script - Tool for report name updater in ReportChoice - HnsTools\"\nreport_columns = None\nreport_data = None\nreport_header = 'Script - Tool for report name updater in ReportChoice - HnsTools'\nreport_graph = None\nreport_card_summary= None\n###----------------------------------------------------------\nglobal api_token, headers,dev_api_urlm_filt , hns_numeric,cstr,mbold_on,mbold_off,create_cols,create_pivot_header_cols\n#---\nmselect_newreport_name = '' if filters.select_newreport_name == None else filters.select_newreport_name\nmselect_newreport_name = \", \".join([f\"'{code}'\" for code in mselect_newreport_name])\nwhr_newreport_name =  f\" and  new_name in ({mselect_newreport_name}) \" if mselect_newreport_name else \"\"\n\nsql = f\" Select * from `tabHns Old and New Report Name Link Reference` where 1=1 {whr_newreport_name} \"\n\n#frappe.msgprint(msg=f\" tmp : {sql} \",title='debug ' ) \nsql_data = frappe.db.sql(sql,as_dict=1);\n\n# print(sql_data)\n\nfor row in sql_data :\n    mo_name = row.get('old_name')\n    mn_name = row.get('new_name')\n    if filters.data_update == 1 :\n        frappe.db.set_value(\"Hns System Performance Log\",{'report_name': mo_name},'report_name',mn_name)\n#       frappe.db.commit()\n\n    sql_a = f\" select * from `tabHns Report Choice Details` where 1=1 and report_name = '{mo_name}' \"\n    \n    sql_data_a = frappe.db.sql(sql_a,as_dict=1);\n\n    if sql_data_a :\n        for row_a in sql_data_a :\n            m_id = row_a.get('report_id')\n\n            if row_a.get('report_name') == mo_name :\n                m_id = m_id.replace(mo_name,mn_name)\n                if filters.data_update == 1 :\n                    frappe.db.set_value(\"Hns Report Choice Details\",{'report_name': mo_name},'report_name',mn_name)\n                    frappe.db.set_value(\"Hns Report Choice Details\",{'report_name': mo_name},'report_id',m_id)\n                    frappe.db.commit()   \n\n\n\n\ncol_string = []\ncol_string = col_string+hns.set_df_column(\"old_name\",\"Old Report Name\",\"Data\",'left',350)\ncol_string =col_string+ hns.set_df_column(\"new_name\",\"New Report Name\",\"Link\",'left',350,0,\"Report\")\n\n#frappe.msgprint(msg=f\" tmp : {col_string} \",title='debug ' ) \n\ndata = col_string,sql_data\n\n\n\n\n\n\n\n\n",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "Website Manager"
+  }
+ ],
+ "timeout": 0
+}

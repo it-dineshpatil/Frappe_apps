@@ -1,0 +1,153 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:fav_report",
+ "creation": "2025-09-09 12:04:35.708278",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "favourite_report_name",
+  "report_group",
+  "user",
+  "filter",
+  "column_break_oeue",
+  "fav_report",
+  "report",
+  "dynamic_filter_fields",
+  "enabled",
+  "report_filters_section",
+  "filter_display",
+  "dynamic_report_filters_section",
+  "from_date_field",
+  "to_date_field",
+  "column_break_mspx",
+  "period"
+ ],
+ "fields": [
+  {
+   "fieldname": "favourite_report_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Favourite Report Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "report_group",
+   "fieldtype": "Link",
+   "label": "Report Group",
+   "options": "Hns Fav Reports Group Master"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "User",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "filter",
+   "fieldtype": "Text",
+   "label": "Filter",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_oeue",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "fav_report",
+   "fieldtype": "Data",
+   "label": "Fav Report",
+   "read_only": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "report",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Report",
+   "options": "Report"
+  },
+  {
+   "default": "0",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "report_filters_section",
+   "fieldtype": "Section Break",
+   "label": "Report Filters"
+  },
+  {
+   "fieldname": "filter_display",
+   "fieldtype": "HTML",
+   "label": "Filter Display"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "dynamic_report_filters_section",
+   "fieldtype": "Section Break",
+   "label": "Dynamic Report Filters"
+  },
+  {
+   "fieldname": "from_date_field",
+   "fieldtype": "Select",
+   "label": "From Date Field"
+  },
+  {
+   "fieldname": "to_date_field",
+   "fieldtype": "Select",
+   "label": "To Date Field"
+  },
+  {
+   "fieldname": "column_break_mspx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "period",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Period",
+   "options": "Hns Period Master"
+  },
+  {
+   "fieldname": "dynamic_filter_fields",
+   "fieldtype": "Long Text",
+   "label": "Dynamic Filter Fields"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-10-28 12:12:55.792822",
+ "modified_by": "hns.komal@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Fav Report Config",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

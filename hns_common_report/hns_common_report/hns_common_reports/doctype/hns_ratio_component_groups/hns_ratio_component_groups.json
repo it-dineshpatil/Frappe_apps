@@ -1,0 +1,83 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2026-04-01 12:41:19.750975",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ratio_group",
+  "account_group",
+  "numerator__enumerator",
+  "amount_type",
+  "add_in_accounts",
+  "remove_from_account"
+ ],
+ "fields": [
+  {
+   "fieldname": "ratio_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ratio Group",
+   "link_filters": "[[\"Hns Ratio Multi Masters\",\"master_mode\",\"=\",\"Component Groups Master\"]]",
+   "options": "Hns Ratio Multi Masters"
+  },
+  {
+   "fieldname": "account_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "COA Group",
+   "options": "Account"
+  },
+  {
+   "default": "Numerator",
+   "fieldname": "numerator__enumerator",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Num / Denom",
+   "options": "Numerator\nDenominator"
+  },
+  {
+   "default": "Closing Balance",
+   "fieldname": "amount_type",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Amount type",
+   "options": "Opening Balance\nOpening Debit\nOpening Credit\nPeriod Balance\nPeriod Debit\nPeriod Credit\nClosing Balance\nClosing Debit\nClosing Credit"
+  },
+  {
+   "fieldname": "add_in_accounts",
+   "fieldtype": "Button",
+   "in_list_view": 1,
+   "label": "ADD"
+  },
+  {
+   "fieldname": "remove_from_account",
+   "fieldtype": "Button",
+   "in_list_view": 1,
+   "label": "REMOVE"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-04-01 12:41:19.750975",
+ "modified_by": "Administrator",
+ "module": "Hns Common Reports",
+ "name": "Hns Ratio Component Groups",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

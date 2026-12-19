@@ -1,0 +1,197 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-08-13 17:58:39.298019",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "label",
+  "fieldname",
+  "fieldtype",
+  "show_column",
+  "total",
+  "width",
+  "align",
+  "group",
+  "options",
+  "decimal",
+  "group_show_on",
+  "sort",
+  "sort_by",
+  "ref_doctype",
+  "link_field",
+  "pivot_area",
+  "summary_type",
+  "date_format",
+  "is_unique_pivot_col",
+  "color",
+  "running_balance_based_on",
+  "expression_editor"
+ ],
+ "fields": [
+  {
+   "columns": 1,
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Label",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "fieldname",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "label": "Field Name",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "fieldname": "fieldtype",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Field Type",
+   "options": "Data\nFloat\nInt\nLink\nDate\nCurrency\nPercent\nDynamic Link\nCheck\nDatetime\nDuration\nFold\nLink\nSelect\nTime\nHTML",
+   "reqd": 1
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "show_column",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Show Column"
+  },
+  {
+   "columns": 1,
+   "default": "0",
+   "fieldname": "total",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Total"
+  },
+  {
+   "columns": 1,
+   "fieldname": "width",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Width"
+  },
+  {
+   "columns": 1,
+   "default": "left",
+   "fieldname": "align",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "label": "Text Align",
+   "options": "left\nright\ncenter"
+  },
+  {
+   "columns": 1,
+   "fieldname": "group",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Group",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10"
+  },
+  {
+   "depends_on": "eval:[\"Link\",\"Dynamic Link\"].includes(doc.fieldtype)",
+   "fieldname": "options",
+   "fieldtype": "Data",
+   "label": "Options",
+   "length": 500
+  },
+  {
+   "depends_on": "eval:doc.fieldtype == \"Float\";",
+   "fieldname": "decimal",
+   "fieldtype": "Int",
+   "label": "Precision"
+  },
+  {
+   "depends_on": "eval:doc.group != \"\"",
+   "fieldname": "group_show_on",
+   "fieldtype": "Data",
+   "label": "Group Show On"
+  },
+  {
+   "fieldname": "sort",
+   "fieldtype": "Select",
+   "label": "sort",
+   "options": "\n1\n2\n3\n4\n5\n6\n7\n8\n9"
+  },
+  {
+   "default": "ascending",
+   "fieldname": "sort_by",
+   "fieldtype": "Select",
+   "label": "sort_by",
+   "options": "ascending\ndescending"
+  },
+  {
+   "fieldname": "ref_doctype",
+   "fieldtype": "Link",
+   "label": "Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "link_field",
+   "fieldtype": "Data",
+   "label": "Link Field"
+  },
+  {
+   "fieldname": "pivot_area",
+   "fieldtype": "Select",
+   "label": "Pivot Area",
+   "options": "\nRow\nColumn\nValue"
+  },
+  {
+   "fieldname": "summary_type",
+   "fieldtype": "Select",
+   "label": "Summary Type",
+   "options": "\nsum\nmin\nmax\navg\ncount"
+  },
+  {
+   "fieldname": "date_format",
+   "fieldtype": "Select",
+   "label": "Date Format",
+   "options": "\nDay\nWeek\nMonth\nQuarter\nYear\nMonth of Year\nMonth(Short Name) of Year\nMonth(Full Name) of Year\nQuarter of Year\nWeek of Year\nDay-Month-Year"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_unique_pivot_col",
+   "fieldtype": "Check",
+   "label": "Pivot Column Unique Show"
+  },
+  {
+   "fieldname": "color",
+   "fieldtype": "Color",
+   "label": "Colour"
+  },
+  {
+   "fieldname": "expression_editor",
+   "fieldtype": "Code",
+   "label": "Expression Editor"
+  },
+  {
+   "fieldname": "running_balance_based_on",
+   "fieldtype": "Data",
+   "label": "Running Balance Based On",
+   "length": 30
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-08-20 17:13:46.300700",
+ "modified_by": "hns.jagruti@gmail.com",
+ "module": "Hns Common Reports",
+ "name": "Hns Report Choice Details Items",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
